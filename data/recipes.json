@@ -1,0 +1,1627 @@
+[
+  {
+    "id": "fruehstueck-standard",
+    "name": "Standardfrühstück",
+    "kind": "fruehstueck",
+    "minutes": 5,
+    "ingredients": [
+      { "id": "sojajoghurt", "g": 200 },
+      { "id": "mandeldrink", "g": 22 },
+      { "id": "baumnuesse", "g": 12 },
+      { "id": "whey-strawberry", "g": 17 },
+      { "id": "chiasamen", "g": 15 },
+      { "id": "flohsamenschalen", "g": 5 }
+    ],
+    "steps": [
+      "Sojajoghurt in eine Schale geben, Mandeldrink und Proteinpulver glatt rühren.",
+      "Chiasamen und Flohsamenschalen einrühren und kurz quellen lassen.",
+      "Baumnüsse grob hacken und darüberstreuen."
+    ]
+  },
+  {
+    "id": "poulet-kokos-curry",
+    "name": "Poulet-Kokos-Curry mit Spinat",
+    "kind": "hauptgericht",
+    "minutes": 30,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "pouletbrust", "g": 180 },
+      { "id": "kokosmilch", "g": 150 },
+      { "id": "spinat", "g": 120 },
+      { "id": "zwiebel", "g": 40 },
+      { "id": "knoblauch", "g": 5 },
+      { "id": "ingwer", "g": 5 },
+      { "id": "curry", "g": 4 },
+      { "id": "tomatenpueree", "g": 10 },
+      { "id": "rapsoel", "g": 10 }
+    ],
+    "steps": [
+      "Poulet in mundgerechte Stücke schneiden. Zwiebel fein hacken, Knoblauch und Ingwer reiben.",
+      "Öl in einer weiten Pfanne erhitzen, Poulet rundum anbraten, salzen und herausnehmen.",
+      "Zwiebel, Knoblauch und Ingwer im Bratfett andünsten. Curry und Tomatenpüree kurz mitrösten.",
+      "Kokosmilch dazugiessen und 5 Minuten köcheln lassen.",
+      "Poulet und Spinat beigeben, 3 Minuten ziehen lassen, bis der Spinat zusammengefallen ist. Mit Salz abschmecken."
+    ]
+  },
+  {
+    "id": "poulet-piccata",
+    "name": "Poulet-Piccata mit Peperoni-Tomaten-Gemüse",
+    "kind": "hauptgericht",
+    "minutes": 30,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "pouletbrust", "g": 170 },
+      { "id": "eier", "g": 55 },
+      { "id": "parmesan", "g": 30 },
+      { "id": "olivenoel", "g": 20 },
+      { "id": "peperoni", "g": 120 },
+      { "id": "tomaten", "g": 120 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "oregano", "g": 1 }
+    ],
+    "steps": [
+      "Pouletbrust quer halbieren, flach klopfen, salzen und pfeffern.",
+      "Ei verquirlen und den Parmesan untermischen. Fleisch darin wenden.",
+      "Die Hälfte des Öls erhitzen, Piccata bei mittlerer Hitze pro Seite 3 bis 4 Minuten goldbraun braten.",
+      "Peperoni in Streifen, Zwiebel in Ringe, Tomaten in Würfel schneiden.",
+      "Restliches Öl erhitzen, Zwiebel und Peperoni 5 Minuten dünsten, Tomaten und Oregano dazugeben und 3 Minuten mitdünsten. Würzen und zur Piccata servieren."
+    ]
+  },
+  {
+    "id": "poulet-rohschinken-bohnen",
+    "name": "Pouletbrust im Rohschinkenmantel mit Mozzarella und Bohnen",
+    "kind": "hauptgericht",
+    "minutes": 35,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "pouletbrust", "g": 170 },
+      { "id": "rohschinken", "g": 30 },
+      { "id": "mozzarella", "g": 60 },
+      { "id": "bohnen", "g": 200 },
+      { "id": "butter", "g": 15 },
+      { "id": "olivenoel", "g": 10 },
+      { "id": "knoblauch", "g": 3 }
+    ],
+    "steps": [
+      "Ofen auf 200 Grad vorheizen. In die Pouletbrust seitlich eine Tasche schneiden und mit Mozzarella füllen.",
+      "Pouletbrust pfeffern und mit dem Rohschinken umwickeln.",
+      "Öl in einer ofenfesten Pfanne erhitzen, Fleisch rundum anbraten und 15 bis 18 Minuten im Ofen fertig garen.",
+      "Bohnen in Salzwasser 8 Minuten knackig kochen und abgiessen.",
+      "Butter schmelzen, Knoblauch fein hacken und kurz darin dünsten, Bohnen darin schwenken."
+    ]
+  },
+  {
+    "id": "poulet-caprese-ofen",
+    "name": "Ofen-Poulet Caprese mit Pesto und Rucola",
+    "kind": "hauptgericht",
+    "minutes": 30,
+    "meals": ["mittag", "abend"],
+    "ingredients": [
+      { "id": "pouletbrust", "g": 170 },
+      { "id": "pesto", "g": 25 },
+      { "id": "tomaten", "g": 150 },
+      { "id": "mozzarella", "g": 80 },
+      { "id": "rucola", "g": 40 },
+      { "id": "olivenoel", "g": 10 }
+    ],
+    "steps": [
+      "Ofen auf 200 Grad vorheizen. Pouletbrust salzen, pfeffern und in eine Gratinform legen.",
+      "Pesto auf dem Fleisch verteilen. Tomaten und Mozzarella in Scheiben schneiden und darauf schichten.",
+      "20 bis 25 Minuten im Ofen backen, bis das Poulet gar ist.",
+      "Rucola mit dem Öl und etwas Salz mischen und dazu servieren."
+    ]
+  },
+  {
+    "id": "pouletschenkel-ofen-feta",
+    "name": "Pouletschenkel mit Peperoni, Oliven und Feta aus dem Ofen",
+    "kind": "hauptgericht",
+    "minutes": 45,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "pouletschenkel", "g": 180 },
+      { "id": "peperoni", "g": 150 },
+      { "id": "zwiebel", "g": 50 },
+      { "id": "oliven", "g": 25 },
+      { "id": "feta", "g": 50 },
+      { "id": "olivenoel", "g": 15 },
+      { "id": "oregano", "g": 1 }
+    ],
+    "steps": [
+      "Ofen auf 200 Grad vorheizen.",
+      "Peperoni in breite Streifen, Zwiebel in Schnitze schneiden. Mit Oliven, Öl, Oregano, Salz und Pfeffer auf einem Blech mischen.",
+      "Pouletschenkel salzen und pfeffern und auf das Gemüse legen.",
+      "35 Minuten backen. Feta darüberbröckeln und 5 Minuten weiterbacken."
+    ]
+  },
+  {
+    "id": "poulet-geschnetzeltes-champignon",
+    "name": "Poulet-Geschnetzeltes an Champignonrahm mit Spinat",
+    "kind": "hauptgericht",
+    "minutes": 25,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "pouletbrust", "g": 170 },
+      { "id": "champignons", "g": 150 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "vollrahm", "g": 80 },
+      { "id": "bouillon", "g": 50 },
+      { "id": "butter", "g": 10 },
+      { "id": "spinat", "g": 100 }
+    ],
+    "steps": [
+      "Poulet in Streifen schneiden, Champignons in Scheiben, Zwiebel fein hacken.",
+      "Die Hälfte der Butter erhitzen, Poulet portionenweise kurz anbraten, salzen und herausnehmen.",
+      "Restliche Butter erhitzen, Zwiebel und Champignons 5 Minuten braten.",
+      "Bouillon und Rahm dazugiessen, 3 Minuten einköcheln lassen. Poulet wieder beigeben und heiss werden lassen.",
+      "Spinat in der Pfanne zusammenfallen lassen oder separat dünsten. Mit Salz und Pfeffer abschmecken."
+    ]
+  },
+  {
+    "id": "poulet-avocado-salat",
+    "name": "Poulet-Avocado-Salat mit Speck und Ei",
+    "kind": "hauptgericht",
+    "minutes": 20,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "pouletbrust", "g": 140 },
+      { "id": "avocado", "g": 100 },
+      { "id": "lattich", "g": 100 },
+      { "id": "tomaten", "g": 80 },
+      { "id": "speckwuerfeli", "g": 30 },
+      { "id": "eier", "g": 55 },
+      { "id": "olivenoel", "g": 15 },
+      { "id": "essig", "g": 10 },
+      { "id": "senf", "g": 5 }
+    ],
+    "steps": [
+      "Ei 9 Minuten hart kochen, abschrecken, schälen und vierteln.",
+      "Pouletbrust salzen und in einer beschichteten Pfanne pro Seite 5 bis 6 Minuten braten, kurz ruhen lassen und in Streifen schneiden.",
+      "Speckwürfeli in derselben Pfanne knusprig braten.",
+      "Lattich in Streifen, Tomaten und Avocado in Würfel schneiden.",
+      "Öl, Essig, Senf, Salz und Pfeffer verrühren und alles mischen. Zum Mitnehmen die Sauce separat einpacken."
+    ]
+  },
+  {
+    "id": "poulet-fajita-pfanne",
+    "name": "Poulet-Fajita-Pfanne mit Avocado und Sauerrahm",
+    "kind": "hauptgericht",
+    "minutes": 25,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "pouletbrust", "g": 160 },
+      { "id": "peperoni", "g": 120 },
+      { "id": "zwiebel", "g": 40 },
+      { "id": "paprika", "g": 3 },
+      { "id": "rapsoel", "g": 15 },
+      { "id": "gruyere", "g": 20 },
+      { "id": "saurer-halbrahm", "g": 60 },
+      { "id": "avocado", "g": 70 }
+    ],
+    "steps": [
+      "Poulet, Peperoni und Zwiebel in Streifen schneiden.",
+      "Öl stark erhitzen, Poulet 4 Minuten anbraten. Peperoni und Zwiebel dazugeben und 5 Minuten mitbraten.",
+      "Mit Paprika, Salz und Pfeffer würzen. Käse darüberreiben und kurz schmelzen lassen.",
+      "Avocado in Würfel schneiden und mit dem sauren Halbrahm dazu servieren."
+    ]
+  },
+  {
+    "id": "poulet-erdnuss-spiessli",
+    "name": "Poulet-Spiessli mit Erdnusssauce und Gurkensalat",
+    "kind": "hauptgericht",
+    "minutes": 30,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "pouletbrust", "g": 170 },
+      { "id": "erdnussbutter", "g": 35 },
+      { "id": "sojasauce", "g": 10 },
+      { "id": "kokosmilch", "g": 50 },
+      { "id": "zitrone", "g": 10 },
+      { "id": "gurke", "g": 200 },
+      { "id": "essig", "g": 10 },
+      { "id": "sesam", "g": 5 },
+      { "id": "rapsoel", "g": 10 }
+    ],
+    "steps": [
+      "Poulet in Würfel schneiden und auf Spiessli stecken.",
+      "Erdnussbutter, Kokosmilch, Sojasauce und Zitronensaft in einer kleinen Pfanne glatt rühren und kurz aufkochen.",
+      "Öl erhitzen und die Spiessli rundum 8 bis 10 Minuten braten.",
+      "Gurke in dünne Scheiben hobeln, mit Essig, Salz und Sesam mischen.",
+      "Spiessli mit der Erdnusssauce und dem Gurkensalat servieren."
+    ]
+  },
+  {
+    "id": "pouletschenkel-zitrone-spargel",
+    "name": "Zitronen-Pouletschenkel mit grünem Spargel",
+    "kind": "hauptgericht",
+    "minutes": 35,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "pouletschenkel", "g": 180 },
+      { "id": "spargel", "g": 200 },
+      { "id": "zitrone", "g": 30 },
+      { "id": "knoblauch", "g": 5 },
+      { "id": "olivenoel", "g": 15 },
+      { "id": "butter", "g": 10 },
+      { "id": "parmesan", "g": 15 }
+    ],
+    "steps": [
+      "Ofen auf 200 Grad vorheizen. Pouletschenkel mit Öl, gehacktem Knoblauch, abgeriebener Zitronenschale, Salz und Pfeffer einreiben.",
+      "In einer Form 25 Minuten im Ofen braten.",
+      "Holzige Enden vom Spargel abschneiden. Spargel nach 15 Minuten neben das Poulet legen und mitbraten.",
+      "Butter schmelzen, mit Zitronensaft mischen und über Poulet und Spargel träufeln. Mit Parmesan bestreuen."
+    ]
+  },
+  {
+    "id": "pouletschenkel-kartoffeln-blech",
+    "name": "Pouletschenkel vom Blech mit Kartoffeln und Peperoni",
+    "kind": "hauptgericht",
+    "minutes": 50,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "pouletschenkel", "g": 180 },
+      { "id": "kartoffeln", "g": 110 },
+      { "id": "peperoni", "g": 100 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "olivenoel", "g": 20 },
+      { "id": "paprika", "g": 3 },
+      { "id": "knoblauch", "g": 5 },
+      { "id": "saurer-halbrahm", "g": 40 }
+    ],
+    "steps": [
+      "Ofen auf 200 Grad vorheizen. Kartoffeln ungeschält in Schnitze schneiden.",
+      "Peperoni in Streifen, Zwiebel in Schnitze schneiden, Knoblauch andrücken.",
+      "Alles mit Öl, Paprika, Salz und Pfeffer auf einem Blech mischen. Pouletschenkel darauflegen und ebenfalls würzen.",
+      "40 Minuten backen, bis Poulet und Kartoffeln goldbraun sind.",
+      "Sauren Halbrahm mit Salz und Pfeffer verrühren und dazu servieren."
+    ]
+  },
+  {
+    "id": "entrecote-kraeuterbutter-bohnen",
+    "name": "Entrecôte mit Kräuterbutter und Speckbohnen",
+    "kind": "hauptgericht",
+    "minutes": 25,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "rindsentrecote", "g": 200 },
+      { "id": "butter", "g": 20 },
+      { "id": "petersilie", "g": 5 },
+      { "id": "knoblauch", "g": 3 },
+      { "id": "bohnen", "g": 200 },
+      { "id": "speckwuerfeli", "g": 25 },
+      { "id": "rapsoel", "g": 10 }
+    ],
+    "steps": [
+      "Fleisch 30 Minuten vorher aus dem Kühlschrank nehmen.",
+      "Butter weich rühren, Petersilie und Knoblauch fein hacken und untermischen, salzen und kühl stellen.",
+      "Bohnen in Salzwasser 8 Minuten kochen und abgiessen. Speck in einer Pfanne knusprig braten und die Bohnen darin schwenken.",
+      "Öl in einer Bratpfanne stark erhitzen, Entrecôte pro Seite 2 bis 3 Minuten braten, salzen, pfeffern und 5 Minuten ruhen lassen.",
+      "Mit der Kräuterbutter und den Speckbohnen servieren."
+    ]
+  },
+  {
+    "id": "entrecote-pfefferrahm-kartoffeln",
+    "name": "Entrecôte an Pfefferrahmsauce mit Ofenkartoffeln",
+    "kind": "hauptgericht",
+    "minutes": 40,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "rindsentrecote", "g": 180 },
+      { "id": "kartoffeln", "g": 120 },
+      { "id": "vollrahm", "g": 60 },
+      { "id": "bouillon", "g": 30 },
+      { "id": "rapsoel", "g": 10 },
+      { "id": "nuesslisalat", "g": 50 },
+      { "id": "olivenoel", "g": 8 },
+      { "id": "essig", "g": 5 }
+    ],
+    "steps": [
+      "Ofen auf 220 Grad vorheizen. Kartoffeln in Schnitze schneiden, mit der Hälfte des Rapsöls und Salz mischen und 30 Minuten backen.",
+      "Restliches Öl stark erhitzen, Entrecôte pro Seite 2 bis 3 Minuten braten, salzen und warm stellen.",
+      "Bratsatz mit Bouillon lösen, Rahm und reichlich grob zerstossenen Pfeffer dazugeben und 3 Minuten einköcheln lassen.",
+      "Nüsslisalat mit Olivenöl, Essig und Salz anmachen.",
+      "Fleisch in Tranchen schneiden und mit Sauce, Kartoffeln und Salat servieren."
+    ]
+  },
+  {
+    "id": "rinds-stroganoff",
+    "name": "Rindsgeschnetzeltes Stroganoff mit Champignons",
+    "kind": "hauptgericht",
+    "minutes": 25,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "rindsgeschnetzeltes", "g": 180 },
+      { "id": "champignons", "g": 150 },
+      { "id": "zwiebel", "g": 50 },
+      { "id": "saurer-halbrahm", "g": 80 },
+      { "id": "creme-fraiche", "g": 40 },
+      { "id": "paprika", "g": 3 },
+      { "id": "butter", "g": 15 },
+      { "id": "senf", "g": 5 }
+    ],
+    "steps": [
+      "Champignons in Scheiben schneiden, Zwiebel fein hacken.",
+      "Die Hälfte der Butter stark erhitzen, Fleisch portionenweise kurz anbraten, salzen und herausnehmen.",
+      "Restliche Butter in die Pfanne geben, Zwiebel und Champignons 5 Minuten braten. Paprika darüberstäuben.",
+      "Sauren Halbrahm, Crème fraîche und Senf einrühren und aufkochen.",
+      "Fleisch zurück in die Sauce geben, nur noch heiss werden lassen und abschmecken."
+    ]
+  },
+  {
+    "id": "rind-peperoni-pfanne",
+    "name": "Rindfleisch-Peperoni-Pfanne mit Ingwer und Sesam",
+    "kind": "hauptgericht",
+    "minutes": 25,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "rindsgeschnetzeltes", "g": 200 },
+      { "id": "peperoni", "g": 120 },
+      { "id": "champignons", "g": 100 },
+      { "id": "zwiebel", "g": 40 },
+      { "id": "sojasauce", "g": 20 },
+      { "id": "ingwer", "g": 10 },
+      { "id": "knoblauch", "g": 5 },
+      { "id": "sesam", "g": 15 },
+      { "id": "rapsoel", "g": 25 }
+    ],
+    "steps": [
+      "Peperoni in Streifen, Champignons in Scheiben, Zwiebel in Schnitze schneiden. Ingwer und Knoblauch fein hacken.",
+      "Sesam in einer trockenen Pfanne hellbraun rösten und beiseitestellen.",
+      "Die Hälfte des Öls sehr heiss werden lassen, Fleisch 2 Minuten scharf anbraten und herausnehmen.",
+      "Restliches Öl erhitzen, Gemüse, Ingwer und Knoblauch 4 Minuten unter Rühren braten.",
+      "Fleisch und Sojasauce dazugeben, alles gut mischen und mit Sesam bestreuen."
+    ]
+  },
+  {
+    "id": "rindsgulasch",
+    "name": "Rindsgulasch mit Peperoni und Sauerrahm",
+    "kind": "hauptgericht",
+    "minutes": 120,
+    "meals": ["abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "rindsvoressen", "g": 200 },
+      { "id": "zwiebel", "g": 50 },
+      { "id": "peperoni", "g": 60 },
+      { "id": "pelati", "g": 80 },
+      { "id": "paprika", "g": 4 },
+      { "id": "bouillon", "g": 150 },
+      { "id": "rapsoel", "g": 15 },
+      { "id": "saurer-halbrahm", "g": 60 },
+      { "id": "butter", "g": 10 }
+    ],
+    "steps": [
+      "Fleisch in Würfel schneiden, Zwiebel fein hacken, Peperoni in Streifen schneiden.",
+      "Öl in einem Schmortopf erhitzen, Fleisch portionenweise kräftig anbraten und herausnehmen.",
+      "Butter in den Topf geben, Zwiebel andünsten. Paprika kurz mitrösten.",
+      "Fleisch, Pelati und Bouillon dazugeben, zugedeckt bei kleiner Hitze 90 Minuten schmoren.",
+      "Peperoni 15 Minuten vor Schluss dazugeben. Abschmecken und mit saurem Halbrahm servieren."
+    ]
+  },
+  {
+    "id": "cheeseburger-salatblatt",
+    "name": "Cheeseburger im Salatblatt mit Tomaten und Gurke",
+    "kind": "hauptgericht",
+    "minutes": 25,
+    "meals": ["mittag", "abend"],
+    "ingredients": [
+      { "id": "rindshackfleisch", "g": 180 },
+      { "id": "gruyere", "g": 30 },
+      { "id": "eisbergsalat", "g": 80 },
+      { "id": "tomaten", "g": 80 },
+      { "id": "gurke", "g": 60 },
+      { "id": "zwiebel", "g": 20 },
+      { "id": "mayonnaise", "g": 15 },
+      { "id": "senf", "g": 5 }
+    ],
+    "steps": [
+      "Hackfleisch mit Salz und Pfeffer würzen und zu einem flachen Burger formen.",
+      "In einer heissen Pfanne pro Seite 3 bis 4 Minuten braten. Käse darauflegen und zugedeckt schmelzen lassen.",
+      "Tomaten, Gurke und Zwiebel in Scheiben schneiden. Mayonnaise und Senf verrühren.",
+      "Grosse Eisbergsalatblätter als Brötchen nutzen: Burger, Sauce und Gemüse darauf verteilen und einwickeln."
+    ]
+  },
+  {
+    "id": "moussaka",
+    "name": "Auberginen-Moussaka mit Hackfleisch",
+    "kind": "hauptgericht",
+    "minutes": 80,
+    "meals": ["abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "aubergine", "g": 200 },
+      { "id": "rindshackfleisch", "g": 130 },
+      { "id": "zwiebel", "g": 40 },
+      { "id": "pelati", "g": 80 },
+      { "id": "tomatenpueree", "g": 10 },
+      { "id": "olivenoel", "g": 10 },
+      { "id": "zimt", "g": 0.5 },
+      { "id": "eier", "g": 55 },
+      { "id": "rahmquark", "g": 60 },
+      { "id": "parmesan", "g": 20 }
+    ],
+    "steps": [
+      "Ofen auf 220 Grad vorheizen. Auberginen in 1 cm dicke Scheiben schneiden, auf ein Blech legen, mit Öl bepinseln, salzen und 15 Minuten backen.",
+      "Zwiebel hacken, mit dem Hackfleisch krümelig anbraten. Tomatenpüree, Pelati und Zimt dazugeben, salzen und 10 Minuten köcheln lassen.",
+      "Ei, Rahmquark und die Hälfte des Parmesans verrühren.",
+      "Auberginen und Hackfleisch abwechselnd in eine Form schichten, Quarkmasse darüber verteilen und mit restlichem Parmesan bestreuen.",
+      "Ofen auf 180 Grad zurückschalten und 35 Minuten backen. 10 Minuten ruhen lassen."
+    ]
+  },
+  {
+    "id": "chili-con-carne-mais",
+    "name": "Chili con Carne mit Mais und Sauerrahm",
+    "kind": "hauptgericht",
+    "minutes": 35,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "rindshackfleisch", "g": 160 },
+      { "id": "zwiebel", "g": 50 },
+      { "id": "peperoni", "g": 100 },
+      { "id": "pelati", "g": 120 },
+      { "id": "tomatenpueree", "g": 15 },
+      { "id": "mais", "g": 50 },
+      { "id": "paprika", "g": 4 },
+      { "id": "rapsoel", "g": 10 },
+      { "id": "saurer-halbrahm", "g": 50 }
+    ],
+    "steps": [
+      "Zwiebel hacken, Peperoni in Würfel schneiden.",
+      "Öl erhitzen, Hackfleisch krümelig anbraten. Zwiebel und Peperoni 3 Minuten mitbraten.",
+      "Tomatenpüree und Paprika einrühren, Pelati dazugeben. Nach Belieben mit Chilipulver schärfen.",
+      "15 Minuten köcheln lassen, Mais in den letzten 5 Minuten beigeben. Salzen.",
+      "Mit einem Löffel saurem Halbrahm servieren."
+    ]
+  },
+  {
+    "id": "hackbaellchen-tomatensauce",
+    "name": "Hackbällchen in Tomatensauce mit Mozzarella",
+    "kind": "hauptgericht",
+    "minutes": 35,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "rindshackfleisch", "g": 150 },
+      { "id": "eier", "g": 20 },
+      { "id": "parmesan", "g": 15 },
+      { "id": "pelati", "g": 150 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "knoblauch", "g": 5 },
+      { "id": "olivenoel", "g": 10 },
+      { "id": "mozzarella", "g": 50 },
+      { "id": "basilikum", "g": 5 }
+    ],
+    "steps": [
+      "Hackfleisch mit Ei, Parmesan, Salz und Pfeffer mischen und baumnussgrosse Bällchen formen.",
+      "Öl in einer weiten Pfanne erhitzen und die Bällchen rundum anbraten.",
+      "Zwiebel und Knoblauch hacken, kurz mitdünsten. Pelati dazugeben und zugedeckt 15 Minuten köcheln lassen.",
+      "Mozzarella in Stücke zupfen, auf die Bällchen legen und zugedeckt schmelzen lassen. Mit Basilikum bestreuen."
+    ]
+  },
+  {
+    "id": "gefuellte-peperoni",
+    "name": "Gefüllte Peperoni mit Hackfleisch und Feta",
+    "kind": "hauptgericht",
+    "minutes": 50,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "peperoni", "g": 160 },
+      { "id": "rindshackfleisch", "g": 150 },
+      { "id": "feta", "g": 40 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "pelati", "g": 60 },
+      { "id": "olivenoel", "g": 10 },
+      { "id": "oregano", "g": 1 },
+      { "id": "gruyere", "g": 15 }
+    ],
+    "steps": [
+      "Ofen auf 200 Grad vorheizen. Peperoni längs halbieren und entkernen.",
+      "Zwiebel hacken und im Öl andünsten. Hackfleisch dazugeben und krümelig braten.",
+      "Pelati und Oregano dazugeben, 5 Minuten köcheln lassen, salzen und pfeffern. Feta darunterbröckeln.",
+      "Peperonihälften in eine Form legen, mit der Masse füllen und mit Käse bestreuen.",
+      "25 bis 30 Minuten backen."
+    ]
+  },
+  {
+    "id": "kaese-lauch-suppe-hackfleisch",
+    "name": "Käse-Lauch-Suppe mit Hackfleisch",
+    "kind": "hauptgericht",
+    "minutes": 35,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "rindshackfleisch", "g": 130 },
+      { "id": "lauch", "g": 150 },
+      { "id": "frischkaese", "g": 40 },
+      { "id": "bouillon", "g": 250 },
+      { "id": "vollrahm", "g": 30 },
+      { "id": "gruyere", "g": 20 },
+      { "id": "rapsoel", "g": 5 }
+    ],
+    "steps": [
+      "Lauch längs halbieren, waschen und in feine Ringe schneiden.",
+      "Öl in einem Topf erhitzen, Hackfleisch krümelig anbraten und salzen.",
+      "Lauch dazugeben und 5 Minuten mitdünsten.",
+      "Bouillon dazugiessen und 10 Minuten köcheln lassen.",
+      "Frischkäse, Rahm und geriebenen Gruyère einrühren, bis alles geschmolzen ist. Mit Pfeffer und Muskat abschmecken."
+    ]
+  },
+  {
+    "id": "taco-salat",
+    "name": "Taco-Salat mit Hackfleisch, Avocado und Sauerrahm",
+    "kind": "hauptgericht",
+    "minutes": 25,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "rindshackfleisch", "g": 140 },
+      { "id": "paprika", "g": 3 },
+      { "id": "rapsoel", "g": 5 },
+      { "id": "lattich", "g": 100 },
+      { "id": "tomaten", "g": 100 },
+      { "id": "avocado", "g": 70 },
+      { "id": "zwiebel", "g": 20 },
+      { "id": "gruyere", "g": 20 },
+      { "id": "saurer-halbrahm", "g": 40 }
+    ],
+    "steps": [
+      "Öl erhitzen, Hackfleisch krümelig braten und mit Paprika, Salz und Pfeffer würzen.",
+      "Lattich in Streifen, Tomaten und Avocado in Würfel, Zwiebel in feine Ringe schneiden.",
+      "Salat auf einem Teller anrichten, Hackfleisch darauf verteilen und Käse darüberreiben.",
+      "Mit saurem Halbrahm servieren. Zum Mitnehmen Hackfleisch und Sauerrahm separat einpacken."
+    ]
+  },
+  {
+    "id": "hackbraten-speck",
+    "name": "Hackbraten im Speckmantel mit grünen Bohnen",
+    "kind": "hauptgericht",
+    "minutes": 75,
+    "meals": ["abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "rindshackfleisch", "g": 170 },
+      { "id": "eier", "g": 25 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "senf", "g": 5 },
+      { "id": "parmesan", "g": 15 },
+      { "id": "bratspeck", "g": 20 },
+      { "id": "bohnen", "g": 150 },
+      { "id": "butter", "g": 10 }
+    ],
+    "steps": [
+      "Ofen auf 180 Grad vorheizen. Zwiebel fein hacken.",
+      "Hackfleisch mit Ei, Zwiebel, Senf, Parmesan, Salz und Pfeffer gut verkneten und zu einem Laib formen.",
+      "Mit den Specktranchen belegen und in einer Form 55 bis 60 Minuten braten.",
+      "Bohnen in Salzwasser 8 Minuten kochen, abgiessen und in der Butter schwenken.",
+      "Hackbraten 5 Minuten ruhen lassen und in Scheiben schneiden. Schmeckt auch kalt."
+    ]
+  },
+  {
+    "id": "schweinsfilet-speck-champignon",
+    "name": "Schweinsfilet im Speckmantel mit Champignonrahm",
+    "kind": "hauptgericht",
+    "minutes": 35,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "schweinsfilet", "g": 180 },
+      { "id": "bratspeck", "g": 30 },
+      { "id": "champignons", "g": 150 },
+      { "id": "vollrahm", "g": 60 },
+      { "id": "zwiebel", "g": 20 },
+      { "id": "rapsoel", "g": 10 },
+      { "id": "nuesslisalat", "g": 60 },
+      { "id": "olivenoel", "g": 5 }
+    ],
+    "steps": [
+      "Ofen auf 180 Grad vorheizen. Filet pfeffern und mit dem Speck umwickeln.",
+      "Rapsöl in einer ofenfesten Pfanne erhitzen, Filet rundum anbraten und 15 bis 20 Minuten im Ofen fertig garen.",
+      "Champignons in Scheiben schneiden, Zwiebel hacken. Beides im Bratfett 5 Minuten braten.",
+      "Rahm dazugiessen, 3 Minuten köcheln lassen und würzen.",
+      "Nüsslisalat mit Olivenöl und Salz anmachen. Filet in Tranchen schneiden und mit Sauce und Salat servieren."
+    ]
+  },
+  {
+    "id": "schweinshals-peperonata",
+    "name": "Schweinshalssteak mit Peperonata",
+    "kind": "hauptgericht",
+    "minutes": 30,
+    "meals": ["mittag", "abend"],
+    "ingredients": [
+      { "id": "schweinshalssteak", "g": 200 },
+      { "id": "peperoni", "g": 150 },
+      { "id": "zwiebel", "g": 40 },
+      { "id": "olivenoel", "g": 15 },
+      { "id": "knoblauch", "g": 5 }
+    ],
+    "steps": [
+      "Peperoni in Streifen, Zwiebel in Ringe schneiden, Knoblauch hacken.",
+      "Die Hälfte des Öls erhitzen, Peperoni, Zwiebel und Knoblauch zugedeckt bei mittlerer Hitze 15 Minuten weich dünsten. Salzen.",
+      "Steak salzen und pfeffern. Restliches Öl in einer Grillpfanne erhitzen, Steak pro Seite 4 bis 5 Minuten braten.",
+      "Kurz ruhen lassen und mit der Peperonata servieren."
+    ]
+  },
+  {
+    "id": "zuercher-geschnetzeltes-roesti",
+    "name": "Geschnetzeltes Zürcher Art mit kleiner Rösti",
+    "kind": "hauptgericht",
+    "minutes": 35,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "schweinsgeschnetzeltes", "g": 170 },
+      { "id": "champignons", "g": 100 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "vollrahm", "g": 60 },
+      { "id": "bouillon", "g": 50 },
+      { "id": "butter", "g": 8 },
+      { "id": "kartoffeln", "g": 130 },
+      { "id": "rapsoel", "g": 10 },
+      { "id": "petersilie", "g": 3 }
+    ],
+    "steps": [
+      "Kartoffeln schälen, an der Röstiraffel reiben und salzen.",
+      "Rapsöl in einer kleinen Bratpfanne erhitzen, Kartoffeln flach hineindrücken und pro Seite 8 bis 10 Minuten goldbraun braten.",
+      "Champignons in Scheiben schneiden, Zwiebel hacken.",
+      "Butter erhitzen, Fleisch portionenweise kurz anbraten, salzen und herausnehmen. Zwiebel und Champignons 4 Minuten braten.",
+      "Bouillon und Rahm dazugiessen, 3 Minuten einköcheln lassen, Fleisch wieder beigeben. Mit Petersilie bestreut zur Rösti servieren."
+    ]
+  },
+  {
+    "id": "schweinsfilet-gorgonzola-spinat",
+    "name": "Schweinsfilet-Medaillons an Gorgonzolasauce mit Spinat",
+    "kind": "hauptgericht",
+    "minutes": 25,
+    "meals": ["mittag", "abend"],
+    "ingredients": [
+      { "id": "schweinsfilet", "g": 170 },
+      { "id": "gorgonzola", "g": 40 },
+      { "id": "vollrahm", "g": 50 },
+      { "id": "spinat", "g": 150 },
+      { "id": "butter", "g": 10 },
+      { "id": "knoblauch", "g": 3 }
+    ],
+    "steps": [
+      "Filet in 3 cm dicke Medaillons schneiden, leicht flach drücken, salzen und pfeffern.",
+      "Die Hälfte der Butter erhitzen, Medaillons pro Seite 3 Minuten braten und warm stellen.",
+      "Rahm in die Pfanne giessen, Gorgonzola darin schmelzen und kurz einköcheln lassen.",
+      "Restliche Butter in einer zweiten Pfanne erhitzen, Knoblauch kurz andünsten, Spinat zusammenfallen lassen und salzen.",
+      "Medaillons mit Sauce und Spinat anrichten."
+    ]
+  },
+  {
+    "id": "bratwurst-zwiebelsauce-stock",
+    "name": "Kalbsbratwurst mit Zwiebelsauce und wenig Kartoffelstock",
+    "kind": "hauptgericht",
+    "minutes": 35,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "kalbsbratwurst", "g": 130 },
+      { "id": "zwiebel", "g": 80 },
+      { "id": "butter", "g": 15 },
+      { "id": "bouillon", "g": 80 },
+      { "id": "kartoffeln", "g": 120 },
+      { "id": "vollrahm", "g": 30 },
+      { "id": "nuesslisalat", "g": 50 },
+      { "id": "olivenoel", "g": 5 }
+    ],
+    "steps": [
+      "Kartoffeln schälen, in Stücke schneiden und in Salzwasser 15 Minuten weich kochen.",
+      "Bratwurst in einer Bratpfanne bei mittlerer Hitze rundum 10 Minuten braten und warm stellen.",
+      "Zwiebel in feine Ringe schneiden, in der Hälfte der Butter goldbraun dünsten. Bouillon dazugiessen und 5 Minuten einkochen lassen.",
+      "Kartoffeln abgiessen, mit Rahm und restlicher Butter zu Stock stampfen, mit Salz und Muskat würzen.",
+      "Nüsslisalat mit Öl und Salz anmachen und zu Wurst, Sauce und Stock servieren."
+    ]
+  },
+  {
+    "id": "cervelat-kaese-salat",
+    "name": "Cervelat-Käse-Salat",
+    "kind": "hauptgericht",
+    "minutes": 15,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "cervelat", "g": 120 },
+      { "id": "emmentaler", "g": 50 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "gurke", "g": 100 },
+      { "id": "radieschen", "g": 50 },
+      { "id": "schnittlauch", "g": 5 },
+      { "id": "rapsoel", "g": 15 },
+      { "id": "essig", "g": 15 },
+      { "id": "senf", "g": 5 }
+    ],
+    "steps": [
+      "Cervelat häuten und in Streifen schneiden, Käse in Streifen schneiden.",
+      "Zwiebel in feine Ringe, Gurke in Würfel, Radieschen in Scheiben schneiden.",
+      "Öl, Essig, Senf, Salz und Pfeffer zu einer Sauce verrühren.",
+      "Alles mischen, mit Schnittlauch bestreuen und 10 Minuten ziehen lassen."
+    ]
+  },
+  {
+    "id": "lauch-speck-quiche",
+    "name": "Lauch-Speck-Quiche ohne Boden",
+    "kind": "hauptgericht",
+    "minutes": 55,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "lauch", "g": 150 },
+      { "id": "speckwuerfeli", "g": 40 },
+      { "id": "eier", "g": 110 },
+      { "id": "vollrahm", "g": 50 },
+      { "id": "gruyere", "g": 40 },
+      { "id": "butter", "g": 5 }
+    ],
+    "steps": [
+      "Ofen auf 180 Grad vorheizen. Form mit Butter einfetten.",
+      "Lauch in feine Ringe schneiden. Speck in einer Pfanne anbraten, Lauch dazugeben und 5 Minuten dünsten.",
+      "Eier, Rahm und geriebenen Gruyère verquirlen, mit Pfeffer und Muskat würzen.",
+      "Lauch und Speck in die Form geben, Eiermasse darübergiessen.",
+      "30 bis 35 Minuten backen, bis die Masse gestockt ist. Schmeckt warm und kalt."
+    ]
+  },
+  {
+    "id": "spargel-schinken-ruehrei",
+    "name": "Grüner Spargel mit Schinken und Rührei",
+    "kind": "hauptgericht",
+    "minutes": 20,
+    "meals": ["mittag", "abend"],
+    "ingredients": [
+      { "id": "spargel", "g": 250 },
+      { "id": "hinterschinken", "g": 80 },
+      { "id": "eier", "g": 110 },
+      { "id": "butter", "g": 20 },
+      { "id": "vollrahm", "g": 20 },
+      { "id": "parmesan", "g": 15 }
+    ],
+    "steps": [
+      "Holzige Enden vom Spargel abschneiden. Spargel in Salzwasser 5 bis 7 Minuten knapp weich kochen.",
+      "Eier mit Rahm, Salz und Pfeffer verquirlen.",
+      "Die Hälfte der Butter in einer Pfanne schmelzen, Eier bei kleiner Hitze unter Rühren cremig stocken lassen.",
+      "Spargel abtropfen lassen, in der restlichen Butter schwenken und mit Parmesan bestreuen.",
+      "Mit Schinken und Rührei anrichten."
+    ]
+  },
+  {
+    "id": "lammkoteletts-bohnen-feta",
+    "name": "Lammkoteletts mit Knoblauch, Bohnen und Feta",
+    "kind": "hauptgericht",
+    "minutes": 30,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "lammkoteletts", "g": 200 },
+      { "id": "bohnen", "g": 150 },
+      { "id": "feta", "g": 40 },
+      { "id": "olivenoel", "g": 15 },
+      { "id": "knoblauch", "g": 5 },
+      { "id": "zitrone", "g": 10 }
+    ],
+    "steps": [
+      "Koteletts mit wenig Öl, gehacktem Knoblauch und Pfeffer einreiben.",
+      "Bohnen in Salzwasser 8 Minuten kochen und abgiessen.",
+      "Restliches Öl in einer Grillpfanne stark erhitzen, Koteletts pro Seite 2 bis 3 Minuten braten und salzen.",
+      "Bohnen mit Zitronensaft mischen, Feta darüberbröckeln und zu den Koteletts servieren."
+    ]
+  },
+  {
+    "id": "lammnierstueck-aubergine-joghurt",
+    "name": "Lammnierstück mit Ofenaubergine und Joghurtsauce",
+    "kind": "hauptgericht",
+    "minutes": 40,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "lammnierstueck", "g": 180 },
+      { "id": "aubergine", "g": 250 },
+      { "id": "olivenoel", "g": 25 },
+      { "id": "joghurt-nature", "g": 80 },
+      { "id": "knoblauch", "g": 3 },
+      { "id": "pinienkerne", "g": 10 }
+    ],
+    "steps": [
+      "Ofen auf 220 Grad vorheizen. Aubergine in Würfel schneiden, mit zwei Dritteln des Öls und Salz mischen und 25 Minuten backen.",
+      "Joghurt mit gepresstem Knoblauch und Salz verrühren.",
+      "Pinienkerne in einer trockenen Pfanne goldbraun rösten.",
+      "Restliches Öl erhitzen, Lamm rundum 6 bis 8 Minuten braten, salzen und 5 Minuten ruhen lassen.",
+      "Lamm in Tranchen schneiden, mit Aubergine, Joghurtsauce und Pinienkernen anrichten."
+    ]
+  },
+  {
+    "id": "hackfleisch-koefte-tzatziki",
+    "name": "Hackfleisch-Köfte mit Tzatziki und Tomatensalat",
+    "kind": "hauptgericht",
+    "minutes": 35,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "rindshackfleisch", "g": 150 },
+      { "id": "zwiebel", "g": 20 },
+      { "id": "petersilie", "g": 5 },
+      { "id": "paprika", "g": 2 },
+      { "id": "joghurt-nature", "g": 100 },
+      { "id": "gurke", "g": 100 },
+      { "id": "knoblauch", "g": 3 },
+      { "id": "tomaten", "g": 100 },
+      { "id": "olivenoel", "g": 15 },
+      { "id": "feta", "g": 30 }
+    ],
+    "steps": [
+      "Zwiebel und Petersilie fein hacken, mit Hackfleisch, Paprika, Salz und Pfeffer verkneten. Längliche Köfte formen.",
+      "Gurke an der Bircherraffel reiben, leicht ausdrücken und mit Joghurt, gepresstem Knoblauch und Salz mischen.",
+      "Tomaten in Würfel schneiden, mit Feta und der Hälfte des Öls mischen.",
+      "Restliches Öl erhitzen und die Köfte rundum 8 bis 10 Minuten braten.",
+      "Mit Tzatziki und Tomatensalat servieren."
+    ]
+  },
+  {
+    "id": "lammcurry",
+    "name": "Lammcurry mit Kokosmilch und Spinat",
+    "kind": "hauptgericht",
+    "minutes": 75,
+    "meals": ["abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "lammgigot", "g": 180 },
+      { "id": "kokosmilch", "g": 120 },
+      { "id": "spinat", "g": 100 },
+      { "id": "zwiebel", "g": 50 },
+      { "id": "pelati", "g": 60 },
+      { "id": "curry", "g": 5 },
+      { "id": "ingwer", "g": 5 },
+      { "id": "knoblauch", "g": 5 },
+      { "id": "rapsoel", "g": 10 }
+    ],
+    "steps": [
+      "Fleisch in Würfel schneiden. Zwiebel hacken, Ingwer und Knoblauch reiben.",
+      "Öl in einem Schmortopf erhitzen, Fleisch portionenweise anbraten und herausnehmen.",
+      "Zwiebel, Ingwer und Knoblauch andünsten, Curry kurz mitrösten.",
+      "Fleisch, Pelati und Kokosmilch dazugeben, salzen und zugedeckt bei kleiner Hitze 45 bis 50 Minuten schmoren.",
+      "Spinat unterrühren und zusammenfallen lassen. Abschmecken."
+    ]
+  },
+  {
+    "id": "shakshuka-feta",
+    "name": "Shakshuka mit Feta",
+    "kind": "hauptgericht",
+    "minutes": 30,
+    "meals": ["mittag", "abend"],
+    "ingredients": [
+      { "id": "eier", "g": 165 },
+      { "id": "pelati", "g": 150 },
+      { "id": "peperoni", "g": 80 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "knoblauch", "g": 5 },
+      { "id": "olivenoel", "g": 20 },
+      { "id": "feta", "g": 40 },
+      { "id": "paprika", "g": 2 }
+    ],
+    "steps": [
+      "Zwiebel und Knoblauch hacken, Peperoni in Würfel schneiden.",
+      "Öl in einer Bratpfanne erhitzen, Zwiebel und Peperoni 5 Minuten dünsten. Knoblauch und Paprika kurz mitdünsten.",
+      "Pelati dazugeben, salzen und 10 Minuten köcheln lassen, bis die Sauce etwas eindickt.",
+      "Mit einem Löffel Mulden formen, Eier hineinschlagen und zugedeckt 6 bis 8 Minuten stocken lassen.",
+      "Feta darüberbröckeln und direkt aus der Pfanne servieren."
+    ]
+  },
+  {
+    "id": "spinat-feta-frittata",
+    "name": "Spinat-Feta-Frittata mit Cherrytomaten",
+    "kind": "hauptgericht",
+    "minutes": 25,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "eier", "g": 165 },
+      { "id": "spinat", "g": 150 },
+      { "id": "feta", "g": 50 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "olivenoel", "g": 15 },
+      { "id": "vollrahm", "g": 30 },
+      { "id": "cherrytomaten", "g": 80 }
+    ],
+    "steps": [
+      "Zwiebel hacken und in einer ofenfesten Pfanne im Öl andünsten. Spinat dazugeben und zusammenfallen lassen.",
+      "Eier mit Rahm, Salz und Pfeffer verquirlen und über den Spinat giessen.",
+      "Feta darüberbröckeln, Cherrytomaten halbieren und darauf verteilen.",
+      "Bei kleiner Hitze zugedeckt 10 Minuten stocken lassen, dann kurz unter den heissen Ofengrill stellen.",
+      "Warm oder kalt servieren."
+    ]
+  },
+  {
+    "id": "omelette-schinken-champignon",
+    "name": "Omelette mit Schinken, Champignons und Gruyère",
+    "kind": "hauptgericht",
+    "minutes": 15,
+    "meals": ["mittag", "abend"],
+    "ingredients": [
+      { "id": "eier", "g": 165 },
+      { "id": "hinterschinken", "g": 60 },
+      { "id": "champignons", "g": 80 },
+      { "id": "gruyere", "g": 30 },
+      { "id": "butter", "g": 15 },
+      { "id": "nuesslisalat", "g": 50 },
+      { "id": "olivenoel", "g": 8 },
+      { "id": "essig", "g": 5 }
+    ],
+    "steps": [
+      "Champignons in Scheiben, Schinken in Streifen schneiden. Käse reiben.",
+      "Die Hälfte der Butter erhitzen und die Champignons 4 Minuten braten. Schinken kurz mitbraten und herausnehmen.",
+      "Eier mit Salz und Pfeffer verquirlen. Restliche Butter erhitzen, Eier hineingiessen und bei mittlerer Hitze stocken lassen.",
+      "Füllung und Käse auf eine Hälfte geben, Omelette zusammenklappen.",
+      "Nüsslisalat mit Öl, Essig und Salz anmachen und dazu servieren."
+    ]
+  },
+  {
+    "id": "eiersalat-speck",
+    "name": "Eiersalat mit Speck, Avocado und Nüsslisalat",
+    "kind": "hauptgericht",
+    "minutes": 20,
+    "meals": ["mittag"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "eier", "g": 165 },
+      { "id": "speckwuerfeli", "g": 30 },
+      { "id": "mayonnaise", "g": 25 },
+      { "id": "joghurt-nature", "g": 30 },
+      { "id": "senf", "g": 5 },
+      { "id": "avocado", "g": 40 },
+      { "id": "nuesslisalat", "g": 60 },
+      { "id": "schnittlauch", "g": 5 },
+      { "id": "radieschen", "g": 50 }
+    ],
+    "steps": [
+      "Eier 10 Minuten hart kochen, abschrecken, schälen und hacken.",
+      "Speck in einer Pfanne knusprig braten und auf Küchenpapier abtropfen lassen.",
+      "Mayonnaise, Joghurt und Senf verrühren, Eier und Schnittlauch untermischen, salzen und pfeffern.",
+      "Avocado in Würfel, Radieschen in Scheiben schneiden.",
+      "Eiersalat auf Nüsslisalat anrichten, mit Speck, Avocado und Radieschen garnieren."
+    ]
+  },
+  {
+    "id": "eier-senfsauce-spinat",
+    "name": "Eier an Senfsauce mit Spinat und Gschwellti",
+    "kind": "hauptgericht",
+    "minutes": 30,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "eier", "g": 165 },
+      { "id": "senf", "g": 20 },
+      { "id": "vollrahm", "g": 60 },
+      { "id": "bouillon", "g": 60 },
+      { "id": "butter", "g": 10 },
+      { "id": "spinat", "g": 150 },
+      { "id": "kartoffeln", "g": 120 }
+    ],
+    "steps": [
+      "Kartoffeln in der Schale 20 Minuten weich kochen.",
+      "Eier 8 Minuten wachsweich kochen, abschrecken und schälen.",
+      "Bouillon und Rahm aufkochen, Senf einrühren und 3 Minuten einköcheln lassen. Salzen.",
+      "Butter erhitzen und den Spinat darin zusammenfallen lassen, salzen.",
+      "Eier halbieren, in die Senfsauce legen und mit Spinat und Gschwellti servieren."
+    ]
+  },
+  {
+    "id": "halloumi-ofengemuese",
+    "name": "Halloumi mit Ofengemüse",
+    "kind": "hauptgericht",
+    "minutes": 40,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "halloumi", "g": 120 },
+      { "id": "peperoni", "g": 100 },
+      { "id": "aubergine", "g": 120 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "olivenoel", "g": 20 },
+      { "id": "oregano", "g": 1 }
+    ],
+    "steps": [
+      "Ofen auf 220 Grad vorheizen.",
+      "Peperoni, Aubergine und Zwiebel in Stücke schneiden, mit Öl, Oregano, Salz und Pfeffer mischen.",
+      "Auf einem Blech 20 Minuten backen.",
+      "Halloumi in Scheiben schneiden, auf das Gemüse legen und weitere 10 Minuten backen, bis er goldbraun ist."
+    ]
+  },
+  {
+    "id": "auberginen-parmigiana",
+    "name": "Auberginen-Parmigiana",
+    "kind": "hauptgericht",
+    "minutes": 60,
+    "meals": ["abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "aubergine", "g": 300 },
+      { "id": "pelati", "g": 150 },
+      { "id": "mozzarella", "g": 100 },
+      { "id": "parmesan", "g": 25 },
+      { "id": "olivenoel", "g": 20 },
+      { "id": "basilikum", "g": 5 },
+      { "id": "knoblauch", "g": 3 }
+    ],
+    "steps": [
+      "Ofen auf 200 Grad vorheizen. Auberginen längs in Scheiben schneiden, mit der Hälfte des Öls bepinseln, salzen und 15 Minuten backen.",
+      "Knoblauch hacken, im restlichen Öl andünsten, Pelati dazugeben und 10 Minuten köcheln lassen. Salzen und Basilikum dazugeben.",
+      "Auberginen, Tomatensauce und Mozzarellascheiben abwechselnd in eine Form schichten.",
+      "Mit Parmesan bestreuen und 25 Minuten backen."
+    ]
+  },
+  {
+    "id": "raclette-pfanne",
+    "name": "Raclette aus der Pfanne mit Gschwellti und Champignons",
+    "kind": "hauptgericht",
+    "minutes": 30,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "raclettekaese", "g": 130 },
+      { "id": "kartoffeln", "g": 130 },
+      { "id": "champignons", "g": 100 },
+      { "id": "butter", "g": 5 },
+      { "id": "lattich", "g": 60 },
+      { "id": "olivenoel", "g": 5 },
+      { "id": "essig", "g": 5 }
+    ],
+    "steps": [
+      "Kartoffeln in der Schale 20 Minuten weich kochen.",
+      "Champignons in Scheiben schneiden und in der Butter 5 Minuten braten. Salzen und pfeffern.",
+      "Kartoffeln halbieren, mit den Champignons in eine Bratpfanne geben und mit dem Raclettekäse belegen.",
+      "Zugedeckt bei kleiner Hitze schmelzen lassen und mit Pfeffer bestreuen.",
+      "Lattich mit Öl, Essig und Salz anmachen und dazu servieren."
+    ]
+  },
+  {
+    "id": "griechischer-salat",
+    "name": "Griechischer Bauernsalat mit Feta",
+    "kind": "hauptgericht",
+    "minutes": 15,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "feta", "g": 120 },
+      { "id": "gurke", "g": 150 },
+      { "id": "tomaten", "g": 150 },
+      { "id": "peperoni", "g": 50 },
+      { "id": "zwiebel", "g": 20 },
+      { "id": "oliven", "g": 30 },
+      { "id": "olivenoel", "g": 20 },
+      { "id": "essig", "g": 5 },
+      { "id": "oregano", "g": 1 }
+    ],
+    "steps": [
+      "Gurke, Tomaten und Peperoni in grobe Stücke schneiden, Zwiebel in feine Ringe.",
+      "Gemüse und Oliven in einer Schüssel mischen, mit Salz, Pfeffer, Essig und Öl anmachen.",
+      "Feta als ganzes Stück darauflegen und mit Oregano bestreuen."
+    ]
+  },
+  {
+    "id": "caprese-avocado-salat",
+    "name": "Caprese mit Avocado und Pinienkernen",
+    "kind": "hauptgericht",
+    "minutes": 10,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "mozzarella", "g": 150 },
+      { "id": "tomaten", "g": 150 },
+      { "id": "avocado", "g": 80 },
+      { "id": "pinienkerne", "g": 10 },
+      { "id": "olivenoel", "g": 10 },
+      { "id": "basilikum", "g": 5 },
+      { "id": "balsamico", "g": 5 }
+    ],
+    "steps": [
+      "Pinienkerne in einer trockenen Pfanne goldbraun rösten.",
+      "Mozzarella, Tomaten und Avocado in Scheiben schneiden und abwechselnd anrichten.",
+      "Mit Salz und Pfeffer würzen, Öl und Balsamico darüberträufeln.",
+      "Mit Basilikum und Pinienkernen bestreuen."
+    ]
+  },
+  {
+    "id": "gefuellte-auberginen-feta",
+    "name": "Gefüllte Auberginen mit Feta, Tomaten und Pinienkernen",
+    "kind": "hauptgericht",
+    "minutes": 45,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "aubergine", "g": 250 },
+      { "id": "feta", "g": 70 },
+      { "id": "cherrytomaten", "g": 100 },
+      { "id": "zwiebel", "g": 20 },
+      { "id": "knoblauch", "g": 3 },
+      { "id": "pinienkerne", "g": 15 },
+      { "id": "olivenoel", "g": 20 },
+      { "id": "petersilie", "g": 5 },
+      { "id": "parmesan", "g": 10 }
+    ],
+    "steps": [
+      "Ofen auf 200 Grad vorheizen. Aubergine längs halbieren, das Fruchtfleisch kreuzweise einschneiden, mit der Hälfte des Öls bepinseln und 20 Minuten backen.",
+      "Fruchtfleisch mit einem Löffel herauslösen, die Schalen in der Form lassen.",
+      "Zwiebel und Knoblauch hacken, im restlichen Öl andünsten. Fruchtfleisch und halbierte Cherrytomaten 3 Minuten mitdünsten.",
+      "Feta, Pinienkerne und Petersilie untermischen, würzen und in die Schalen füllen.",
+      "Mit Parmesan bestreuen und 15 Minuten backen."
+    ]
+  },
+  {
+    "id": "crevetten-knoblauchbutter-spargel",
+    "name": "Crevetten in Knoblauchbutter mit grünem Spargel",
+    "kind": "hauptgericht",
+    "minutes": 20,
+    "meals": ["mittag", "abend"],
+    "ingredients": [
+      { "id": "crevetten", "g": 200 },
+      { "id": "butter", "g": 30 },
+      { "id": "knoblauch", "g": 8 },
+      { "id": "spargel", "g": 200 },
+      { "id": "olivenoel", "g": 10 },
+      { "id": "zitrone", "g": 15 },
+      { "id": "petersilie", "g": 5 },
+      { "id": "parmesan", "g": 15 }
+    ],
+    "steps": [
+      "Holzige Enden vom Spargel abschneiden. Spargel im Öl 6 bis 8 Minuten braten, salzen und mit Parmesan bestreuen.",
+      "Crevetten trocken tupfen. Knoblauch und Petersilie fein hacken.",
+      "Butter in einer Pfanne aufschäumen lassen, Crevetten pro Seite 1 bis 2 Minuten braten, bis sie rosa sind.",
+      "Knoblauch kurz mitbraten, mit Zitronensaft ablöschen, salzen und Petersilie darüberstreuen.",
+      "Mit dem Spargel anrichten und die Knoblauchbutter darüberträufeln."
+    ]
+  },
+  {
+    "id": "crevetten-avocado-salat",
+    "name": "Crevetten-Avocado-Salat mit Ei",
+    "kind": "hauptgericht",
+    "minutes": 15,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "crevetten", "g": 150 },
+      { "id": "avocado", "g": 100 },
+      { "id": "lattich", "g": 80 },
+      { "id": "gurke", "g": 80 },
+      { "id": "eier", "g": 55 },
+      { "id": "mayonnaise", "g": 15 },
+      { "id": "joghurt-nature", "g": 30 },
+      { "id": "zitrone", "g": 10 },
+      { "id": "olivenoel", "g": 10 }
+    ],
+    "steps": [
+      "Ei 9 Minuten hart kochen, abschrecken, schälen und vierteln.",
+      "Öl erhitzen und die Crevetten 2 bis 3 Minuten braten, salzen und abkühlen lassen.",
+      "Mayonnaise, Joghurt und Zitronensaft zu einer Sauce verrühren, salzen und pfeffern.",
+      "Lattich in Streifen, Gurke und Avocado in Würfel schneiden.",
+      "Alles anrichten und mit der Sauce servieren. Zum Mitnehmen die Sauce separat einpacken."
+    ]
+  },
+  {
+    "id": "crevetten-kokos-curry",
+    "name": "Crevetten-Kokos-Curry mit Peperoni",
+    "kind": "hauptgericht",
+    "minutes": 25,
+    "meals": ["mittag", "abend"],
+    "ingredients": [
+      { "id": "crevetten", "g": 180 },
+      { "id": "kokosmilch", "g": 150 },
+      { "id": "peperoni", "g": 80 },
+      { "id": "zwiebel", "g": 20 },
+      { "id": "curry", "g": 4 },
+      { "id": "ingwer", "g": 5 },
+      { "id": "knoblauch", "g": 5 },
+      { "id": "rapsoel", "g": 10 },
+      { "id": "spinat", "g": 50 }
+    ],
+    "steps": [
+      "Peperoni in Streifen schneiden, Zwiebel hacken, Ingwer und Knoblauch reiben.",
+      "Öl erhitzen, Zwiebel, Ingwer und Knoblauch andünsten. Curry kurz mitrösten.",
+      "Peperoni dazugeben und 3 Minuten dünsten. Kokosmilch dazugiessen und 5 Minuten köcheln lassen.",
+      "Crevetten und Spinat beigeben und 3 bis 4 Minuten ziehen lassen, bis die Crevetten rosa sind. Salzen."
+    ]
+  },
+  {
+    "id": "crevetten-tomaten-feta",
+    "name": "Crevetten-Pfanne mit Tomaten, Oliven und Feta",
+    "kind": "hauptgericht",
+    "minutes": 25,
+    "meals": ["abend"],
+    "ingredients": [
+      { "id": "crevetten", "g": 180 },
+      { "id": "pelati", "g": 150 },
+      { "id": "feta", "g": 80 },
+      { "id": "oliven", "g": 20 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "knoblauch", "g": 5 },
+      { "id": "olivenoel", "g": 20 },
+      { "id": "oregano", "g": 1 }
+    ],
+    "steps": [
+      "Ofen auf 200 Grad vorheizen. Zwiebel und Knoblauch hacken.",
+      "Öl in einer ofenfesten Pfanne erhitzen, Zwiebel und Knoblauch andünsten.",
+      "Pelati, Oliven und Oregano dazugeben, 8 Minuten köcheln lassen und würzen.",
+      "Crevetten in die Sauce legen, Feta darüberbröckeln und 8 bis 10 Minuten im Ofen backen."
+    ]
+  },
+  {
+    "id": "crevetten-speck-spiessli",
+    "name": "Crevetten-Speck-Spiessli mit Rucola und Parmesan",
+    "kind": "hauptgericht",
+    "minutes": 25,
+    "meals": ["mittag", "abend"],
+    "ingredients": [
+      { "id": "crevetten", "g": 180 },
+      { "id": "bratspeck", "g": 40 },
+      { "id": "rucola", "g": 60 },
+      { "id": "cherrytomaten", "g": 100 },
+      { "id": "parmesan", "g": 20 },
+      { "id": "olivenoel", "g": 20 },
+      { "id": "balsamico", "g": 5 }
+    ],
+    "steps": [
+      "Speckscheiben halbieren, jede Crevette mit einem Stück Speck umwickeln und auf Spiessli stecken.",
+      "Die Hälfte des Öls erhitzen und die Spiessli rundum 4 bis 5 Minuten braten, bis der Speck knusprig ist.",
+      "Cherrytomaten halbieren und mit Rucola mischen.",
+      "Restliches Öl und Balsamico darüberträufeln, Parmesan darüberhobeln. Spiessli darauf anrichten."
+    ]
+  },
+  {
+    "id": "paella-pfanne-erbsen",
+    "name": "Paella-Pfanne mit Crevetten, Poulet und Erbsen",
+    "kind": "hauptgericht",
+    "minutes": 35,
+    "meals": ["mittag", "abend"],
+    "takeaway": true,
+    "ingredients": [
+      { "id": "crevetten", "g": 100 },
+      { "id": "pouletschenkel", "g": 120 },
+      { "id": "erbsen", "g": 60 },
+      { "id": "peperoni", "g": 80 },
+      { "id": "zwiebel", "g": 30 },
+      { "id": "pelati", "g": 80 },
+      { "id": "knoblauch", "g": 5 },
+      { "id": "olivenoel", "g": 25 },
+      { "id": "paprika", "g": 3 },
+      { "id": "bouillon", "g": 50 }
+    ],
+    "steps": [
+      "Poulet in Würfel schneiden, Peperoni in Streifen, Zwiebel und Knoblauch hacken.",
+      "Öl in einer weiten Pfanne erhitzen, Poulet rundum anbraten und salzen.",
+      "Zwiebel, Knoblauch und Peperoni dazugeben und 5 Minuten mitbraten. Paprika darüberstäuben.",
+      "Pelati und Bouillon dazugeben und 10 Minuten köcheln lassen.",
+      "Crevetten und Erbsen beigeben und zugedeckt 5 Minuten garen. Mit Salz abschmecken."
+    ]
+  },
+  {
+    "id": "crevetten-zitronenrahm-spinat",
+    "name": "Crevetten an Zitronenrahm mit Blattspinat",
+    "kind": "hauptgericht",
+    "minutes": 20,
+    "meals": ["mittag", "abend"],
+    "ingredients": [
+      { "id": "crevetten", "g": 180 },
+      { "id": "vollrahm", "g": 80 },
+      { "id": "spinat", "g": 150 },
+      { "id": "zitrone", "g": 15 },
+      { "id": "knoblauch", "g": 5 },
+      { "id": "butter", "g": 10 },
+      { "id": "parmesan", "g": 15 }
+    ],
+    "steps": [
+      "Knoblauch fein hacken. Butter erhitzen und die Crevetten 2 Minuten braten, herausnehmen.",
+      "Knoblauch kurz andünsten, Rahm dazugiessen und 3 Minuten einköcheln lassen.",
+      "Abgeriebene Zitronenschale, Zitronensaft und Parmesan einrühren.",
+      "Spinat dazugeben und zusammenfallen lassen. Crevetten wieder beigeben und heiss werden lassen. Salzen und pfeffern."
+    ]
+  },
+  {
+    "id": "champignon-rahmpfanne-spiegelei",
+    "name": "Champignon-Rahmpfanne mit Spiegeleiern und Gruyère",
+    "kind": "hauptgericht",
+    "minutes": 20,
+    "meals": ["mittag", "abend"],
+    "ingredients": [
+      { "id": "champignons", "g": 250 },
+      { "id": "frischkaese", "g": 40 },
+      { "id": "eier", "g": 110 },
+      { "id": "butter", "g": 15 },
+      { "id": "gruyere", "g": 30 },
+      { "id": "spinat", "g": 80 },
+      { "id": "schnittlauch", "g": 5 }
+    ],
+    "steps": [
+      "Champignons in Scheiben schneiden.",
+      "Zwei Drittel der Butter in einer Bratpfanne erhitzen, Champignons 6 bis 8 Minuten kräftig braten, salzen und pfeffern.",
+      "Spinat dazugeben und zusammenfallen lassen. Frischkäse einrühren, bis eine cremige Sauce entsteht.",
+      "Restliche Butter in einer zweiten Pfanne erhitzen und die Eier als Spiegeleier braten.",
+      "Gruyère über die Champignons reiben, Spiegeleier darauflegen und mit Schnittlauch bestreuen."
+    ]
+  },
+  {
+    "id": "schoggimousse",
+    "name": "Schoggimousse",
+    "kind": "dessert",
+    "minutes": 15,
+    "ingredients": [
+      { "id": "vollrahm", "g": 50 },
+      { "id": "kakaopulver", "g": 6 },
+      { "id": "erythrit", "g": 10 },
+      { "id": "schokolade-85", "g": 8 }
+    ],
+    "steps": [
+      "Schokolade über dem Wasserbad schmelzen und kurz abkühlen lassen.",
+      "Rahm mit Erythrit und Kakaopulver steif schlagen.",
+      "Schokolade sorgfältig unterziehen, in Gläser füllen und mindestens 1 Stunde kühl stellen."
+    ]
+  },
+  {
+    "id": "panna-cotta-himbeeren",
+    "name": "Panna cotta mit Himbeeren",
+    "kind": "dessert",
+    "minutes": 20,
+    "ingredients": [
+      { "id": "vollrahm", "g": 60 },
+      { "id": "mandeldrink", "g": 30 },
+      { "id": "gelatine", "g": 1.5 },
+      { "id": "erythrit", "g": 8 },
+      { "id": "himbeeren", "g": 50 }
+    ],
+    "steps": [
+      "Gelatine in kaltem Wasser 5 Minuten einweichen.",
+      "Rahm, Mandeldrink und Erythrit aufkochen, vom Herd nehmen.",
+      "Gelatine ausdrücken und in der warmen Masse auflösen. In Gläser füllen und mindestens 4 Stunden kühl stellen.",
+      "Himbeeren auftauen lassen, mit einer Gabel zerdrücken und auf der Panna cotta verteilen."
+    ]
+  },
+  {
+    "id": "quarkcreme-erdbeeren",
+    "name": "Quarkcrème mit Erdbeeren",
+    "kind": "dessert",
+    "minutes": 10,
+    "ingredients": [
+      { "id": "rahmquark", "g": 80 },
+      { "id": "vollrahm", "g": 20 },
+      { "id": "erythrit", "g": 8 },
+      { "id": "erdbeeren", "g": 60 },
+      { "id": "zitrone", "g": 3 }
+    ],
+    "steps": [
+      "Rahmquark mit Erythrit und einem Spritzer Zitronensaft glatt rühren.",
+      "Rahm steif schlagen und unter den Quark ziehen.",
+      "Erdbeeren in Stücke schneiden und auf der Crème verteilen."
+    ]
+  },
+  {
+    "id": "kokosmakronen",
+    "name": "Kokosmakronen mit Schoggiboden",
+    "kind": "dessert",
+    "minutes": 30,
+    "ingredients": [
+      { "id": "kokosraspeln", "g": 25 },
+      { "id": "eier", "g": 12 },
+      { "id": "erythrit", "g": 10 },
+      { "id": "schokolade-85", "g": 5 }
+    ],
+    "steps": [
+      "Ofen auf 160 Grad vorheizen. Blech mit Backpapier belegen.",
+      "Ei mit Erythrit schaumig schlagen und die Kokosraspeln untermischen. 5 Minuten quellen lassen.",
+      "Mit zwei Teelöffeln kleine Häufchen aufs Blech setzen und 15 bis 18 Minuten goldgelb backen.",
+      "Auskühlen lassen. Schokolade schmelzen und die Unterseite der Makronen eintauchen."
+    ]
+  },
+  {
+    "id": "zitronen-kaesekuchen",
+    "name": "Zitronen-Käsekuchen ohne Boden",
+    "kind": "dessert",
+    "minutes": 70,
+    "ingredients": [
+      { "id": "frischkaese", "g": 50 },
+      { "id": "rahmquark", "g": 40 },
+      { "id": "eier", "g": 25 },
+      { "id": "erythrit", "g": 12 },
+      { "id": "zitrone", "g": 10 }
+    ],
+    "steps": [
+      "Ofen auf 160 Grad vorheizen. Eine kleine Springform mit Backpapier auslegen.",
+      "Frischkäse, Quark und Erythrit glatt rühren. Abgeriebene Zitronenschale und Saft dazugeben.",
+      "Eier einzeln unterrühren, nur so lange, bis die Masse glatt ist.",
+      "In die Form füllen und 45 bis 50 Minuten backen. Im ausgeschalteten Ofen bei leicht geöffneter Tür auskühlen lassen, dann kühl stellen."
+    ]
+  },
+  {
+    "id": "mandel-brownie",
+    "name": "Mandel-Schoggi-Brownie",
+    "kind": "dessert",
+    "minutes": 35,
+    "ingredients": [
+      { "id": "mandeln-gemahlen", "g": 20 },
+      { "id": "butter", "g": 12 },
+      { "id": "eier", "g": 15 },
+      { "id": "kakaopulver", "g": 6 },
+      { "id": "erythrit", "g": 12 },
+      { "id": "schokolade-85", "g": 5 },
+      { "id": "backpulver", "g": 0.5 }
+    ],
+    "steps": [
+      "Ofen auf 175 Grad vorheizen. Eine kleine Form mit Backpapier auslegen.",
+      "Butter und Schokolade zusammen schmelzen.",
+      "Eier mit Erythrit schaumig rühren, Schokoladenbutter einrühren.",
+      "Gemahlene Mandeln, Kakaopulver und Backpulver mischen und unterrühren.",
+      "In die Form streichen und 18 bis 20 Minuten backen. Der Kern soll noch feucht sein."
+    ]
+  },
+  {
+    "id": "heidelbeer-mascarpone-creme",
+    "name": "Heidelbeer-Mascarpone-Crème",
+    "kind": "dessert",
+    "minutes": 10,
+    "ingredients": [
+      { "id": "mascarpone", "g": 40 },
+      { "id": "joghurt-nature", "g": 30 },
+      { "id": "erythrit", "g": 8 },
+      { "id": "heidelbeeren", "g": 40 }
+    ],
+    "steps": [
+      "Mascarpone, Joghurt und Erythrit glatt rühren.",
+      "Die Hälfte der Heidelbeeren mit einer Gabel zerdrücken und marmoriert unterziehen.",
+      "In Gläser füllen und mit den restlichen Beeren garnieren."
+    ]
+  },
+  {
+    "id": "mandel-zimt-guetzli",
+    "name": "Mandel-Zimt-Guetzli",
+    "kind": "dessert",
+    "minutes": 30,
+    "ingredients": [
+      { "id": "mandeln-gemahlen", "g": 25 },
+      { "id": "eier", "g": 8 },
+      { "id": "erythrit", "g": 12 },
+      { "id": "zimt", "g": 1 }
+    ],
+    "steps": [
+      "Ofen auf 170 Grad vorheizen. Blech mit Backpapier belegen.",
+      "Gemahlene Mandeln, Erythrit und Zimt mischen. Ei dazugeben und zu einem festen Teig kneten.",
+      "Teig zwischen Backpapier 5 mm dick auswallen und Sterne oder Kreise ausstechen.",
+      "10 bis 12 Minuten hellbraun backen und auf dem Blech auskühlen lassen."
+    ]
+  },
+  {
+    "id": "tiramisu-glas",
+    "name": "Tiramisu im Glas",
+    "kind": "dessert",
+    "minutes": 15,
+    "ingredients": [
+      { "id": "mascarpone", "g": 40 },
+      { "id": "vollrahm", "g": 20 },
+      { "id": "kaffee", "g": 20 },
+      { "id": "kakaopulver", "g": 2 },
+      { "id": "erythrit", "g": 8 }
+    ],
+    "steps": [
+      "Espresso kochen und abkühlen lassen.",
+      "Mascarpone mit Erythrit und der Hälfte des Espressos glatt rühren.",
+      "Rahm steif schlagen und unterziehen.",
+      "Restlichen Espresso in ein Glas geben, Crème daraufschichten und mit Kakaopulver bestäuben. 1 Stunde kühl stellen."
+    ]
+  },
+  {
+    "id": "schoggi-chia-pudding",
+    "name": "Schoggi-Chia-Pudding",
+    "kind": "dessert",
+    "minutes": 10,
+    "ingredients": [
+      { "id": "chiasamen", "g": 15 },
+      { "id": "mandeldrink", "g": 100 },
+      { "id": "kakaopulver", "g": 5 },
+      { "id": "erythrit", "g": 8 },
+      { "id": "vollrahm", "g": 20 }
+    ],
+    "steps": [
+      "Mandeldrink, Kakaopulver und Erythrit glatt rühren.",
+      "Chiasamen einrühren, nach 10 Minuten nochmals umrühren.",
+      "Zugedeckt mindestens 2 Stunden oder über Nacht kühl stellen.",
+      "Rahm steif schlagen und auf den Pudding geben."
+    ]
+  },
+  {
+    "id": "baumnuesse-schoggi",
+    "name": "Baumnüsse mit dunkler Schoggi",
+    "kind": "snack",
+    "minutes": 1,
+    "ingredients": [
+      { "id": "baumnuesse", "g": 20 },
+      { "id": "schokolade-85", "g": 10 }
+    ],
+    "steps": [
+      "Baumnüsse und Schokolade in ein Schälchen geben."
+    ]
+  },
+  {
+    "id": "kaesewuerfel-oliven",
+    "name": "Gruyère-Würfel mit Oliven",
+    "kind": "snack",
+    "minutes": 3,
+    "ingredients": [
+      { "id": "gruyere", "g": 40 },
+      { "id": "oliven", "g": 20 }
+    ],
+    "steps": [
+      "Käse in Würfel schneiden und mit den Oliven anrichten."
+    ]
+  },
+  {
+    "id": "gurke-frischkaese",
+    "name": "Gurkenschiffli mit Frischkäse",
+    "kind": "snack",
+    "minutes": 5,
+    "ingredients": [
+      { "id": "gurke", "g": 150 },
+      { "id": "frischkaese", "g": 40 },
+      { "id": "schnittlauch", "g": 3 }
+    ],
+    "steps": [
+      "Gurke längs halbieren und die Kerne mit einem Löffel herauskratzen.",
+      "Frischkäse mit gehacktem Schnittlauch, Salz und Pfeffer verrühren und in die Gurke füllen."
+    ]
+  },
+  {
+    "id": "mozzarella-rohschinken",
+    "name": "Mozzarella im Rohschinken",
+    "kind": "snack",
+    "minutes": 3,
+    "ingredients": [
+      { "id": "mozzarella", "g": 60 },
+      { "id": "rohschinken", "g": 20 }
+    ],
+    "steps": [
+      "Mozzarella in Stücke schneiden, mit Rohschinken umwickeln und pfeffern."
+    ]
+  },
+  {
+    "id": "gefuellte-eier",
+    "name": "Gefüllte Eier",
+    "kind": "snack",
+    "minutes": 15,
+    "ingredients": [
+      { "id": "eier", "g": 110 },
+      { "id": "mayonnaise", "g": 10 },
+      { "id": "senf", "g": 3 },
+      { "id": "paprika", "g": 0.5 }
+    ],
+    "steps": [
+      "Eier 10 Minuten hart kochen, abschrecken und schälen.",
+      "Längs halbieren, Eigelb herauslösen und mit Mayonnaise und Senf glatt rühren. Salzen.",
+      "Masse in die Eiweisshälften füllen und mit Paprika bestäuben."
+    ]
+  },
+  {
+    "id": "salami-frischkaese-roellchen",
+    "name": "Salami-Röllchen mit Frischkäse und Radieschen",
+    "kind": "snack",
+    "minutes": 5,
+    "ingredients": [
+      { "id": "salami", "g": 30 },
+      { "id": "frischkaese", "g": 20 },
+      { "id": "radieschen", "g": 50 }
+    ],
+    "steps": [
+      "Salamischeiben mit Frischkäse bestreichen und aufrollen.",
+      "Radieschen halbieren und dazu servieren."
+    ]
+  },
+  {
+    "id": "paprika-mandeln",
+    "name": "Geröstete Paprika-Mandeln",
+    "kind": "snack",
+    "minutes": 10,
+    "ingredients": [
+      { "id": "mandeln", "g": 30 },
+      { "id": "olivenoel", "g": 2 },
+      { "id": "paprika", "g": 1 }
+    ],
+    "steps": [
+      "Mandeln in einer trockenen Pfanne unter Rühren 5 Minuten rösten.",
+      "Vom Herd nehmen, mit Öl, Paprika und einer Prise Salz mischen und auskühlen lassen."
+    ]
+  }
+]

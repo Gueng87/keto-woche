@@ -1,0 +1,86 @@
+// Reine Hilfen für Zustandsänderungen der Oberfläche (ohne DOM, einzeln testbar).
+import { defaultDays, setDayType } from "./planner.js";
+import { applyFactors } from "./plan-factors.js";
+import { weekday, addDays } from "./dates.js";
+
+export const MAX_PERSONS = 8;
+
+// Id in der Abhak-Liste hinzufügen oder entfernen.
+export function toggleChecked(list, id) {
+  return list.includes(id) ? list.filter((x) => x !== id) : [...list, id];
+}
+
+// Personenzahl eines Platzes um delta ändern, begrenzt auf 0 bis MAX_PERSONS.
+export function stepPersons(persons, slot, delta) {
+  return { ...persons, [slot]: Math.min(MAX_PERSONS, Math.max(0, persons[slot] + delta)) };
+}
+
+// Neuestes checkedAt der Zutaten (ISO-Datum) oder null.
+export function newestDate(ingredients) {
+  return ingredients.map((i) => i.checkedAt).filter(Boolean).sort().pop() ?? null;
+}
+
+export function takeSnack(snacksTaken, recipeId, todayIso) {
+  return [...snacksTaken, { date: todayIso, recipeId }];
+}
+
+export function freshDays(startIso, persons) {
+  return defaultDays(startIso).map((d) => ({ ...d, persons: { ...persons } }));
+}
+
+// Gespeicherte Eingabetage, solange sie heute oder später beginnen, sonst frische.
+export function startDays(days, todayIso, persons) {
+  return days && days.length && days[0].date >= todayIso ? days : freshDays(todayIso, persons);
+}
+
+// Neue Woche ab startIso: nur Tagesart und Mitnehmen vom gleichen Wochentag der letzten Eingabe übernehmen.
+// Die Personen kommen immer aus den Standard-Personen (bei Spätdienst Abend minus 1).
+export function carryOverDays(prevDays, startIso, persons) {
+  const prev = prevDays ?? [];
+  return freshDays(startIso, persons).map((d) => {
+    const p = prev.find((x) => weekday(x.date) === weekday(d.date));
+    return p ? { ...setDayType(d, p.type), takeaway: p.takeaway } : d;
+  });
+}
+
+// Startdatum ändern: 7 neue Daten, jeder Wochentag behält seine Einstellungen.
+export function shiftStart(days, startIso) {
+  return days.map((_, i) => {
+    const date = addDays(startIso, i);
+    const old = days.find((x) => weekday(x.date) === weekday(date)) ?? days[i];
+    return { date, type: old.type, persons: { ...old.persons }, takeaway: old.takeaway };
+  });
+}
+
+const PERSON_SLOTS = ["mittag", "abend", "dessert"];
+
+// Personen einer geplanten Mahlzeit ändern (1 bis MAX_PERSONS); beim Abend zieht das Dessert mit.
+// Faktoren des Tages werden neu berechnet, Rezepte bleiben. Leere Plätze bleiben unverändert.
+export function stepMealPersons(day, slot, delta, nutr) {
+  const target = day.meals.find((m) => m.slot === slot);
+  if (!PERSON_SLOTS.includes(slot) || !target || target.empty || !target.recipeId) return day;
+  const persons = Math.min(MAX_PERSONS, Math.max(1, target.persons + delta));
+  const meals = day.meals.map((m) => {
+    const follows = slot === "abend" && m.slot === "dessert" && !m.empty && m.recipeId;
+    return m === target || follows ? { ...m, persons } : m;
+  });
+  return { ...day, meals: applyFactors(meals, nutr) };
+}
+
+// Hauptgerichte, die im neuen Plan an einem Platz stehen, an dem vorher etwas anderes (oder nichts) stand.
+export function newMains(before, after) {
+  const out = [];
+  for (const day of after.days) {
+    const old = before.days.find((d) => d.date === day.date);
+    for (const m of day.meals) {
+      if ((m.slot !== "mittag" && m.slot !== "abend") || !m.recipeId) continue;
+      if (old?.meals.find((o) => o.slot === m.slot)?.recipeId !== m.recipeId) out.push({ date: day.date, recipeId: m.recipeId });
+    }
+  }
+  return out;
+}
+
+// Zustand ohne Plan (nach einem Ladefehler); Einstellungen und Verlauf bleiben.
+export function dropPlan(state) {
+  return { ...state, plan: null, checked: [] };
+}

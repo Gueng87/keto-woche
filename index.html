@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#5b8a6b">
+  <title>Keto-Woche</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="kopf">
+    <h1>Keto-Woche</h1>
+    <div class="kopf-knoepfe">
+      <button type="button" id="btn-zahlen">Zahlen</button>
+      <button type="button" id="btn-snack">Lust auf etwas?</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="woche" class="ansicht" aria-label="Woche"></section>
+    <section id="einkauf" class="ansicht" aria-label="Einkauf" hidden></section>
+    <section id="einstellungen" class="ansicht" aria-label="Einstellungen" hidden></section>
+  </main>
+
+  <nav class="leiste" aria-label="Ansichten">
+    <button type="button" data-ansicht="woche" aria-pressed="true">Woche</button>
+    <button type="button" data-ansicht="einkauf" aria-pressed="false">Einkauf</button>
+    <button type="button" data-ansicht="einstellungen" aria-pressed="false">Einstellungen</button>
+  </nav>
+
+  <dialog id="dlg-zahlen" aria-label="Zahlen"></dialog>
+  <dialog id="dlg-rezept" aria-label="Rezept"></dialog>
+  <dialog id="dlg-snack" aria-label="Snack-Ideen"></dialog>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
