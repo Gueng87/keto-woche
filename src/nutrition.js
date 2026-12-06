@@ -13,10 +13,15 @@ export function recipeNutrition(recipe, ingById) {
   return { kcal: round1(sum.kcal), protein: round1(sum.protein), fat: round1(sum.fat), carbs: round1(sum.carbs) };
 }
 
-// Map recipeId → Nährwerte der Grundportion.
-export function nutritionIndex(recipes, ingredients) {
+// Map recipeId → Nährwerte der Grundportion; Pausenprodukte kommen mit ihren Packungswerten unter ihrer id dazu.
+export function nutritionIndex(recipes, ingredients, products = []) {
   const ingById = new Map(ingredients.map((i) => [i.id, i]));
-  return new Map(recipes.map((r) => [r.id, recipeNutrition(r, ingById)]));
+  const index = new Map(recipes.map((r) => [r.id, recipeNutrition(r, ingById)]));
+  for (const p of products) {
+    if (index.has(p.id)) throw new Error(`Produkt-ID «${p.id}» kollidiert mit einem Rezept`);
+    index.set(p.id, { kcal: p.kcal, carbs: p.carbsG, protein: p.proteinG, fat: p.fatG });
+  }
+  return index;
 }
 
 // ---- Tages- und Wochenzahlen (nur die Portion des Nutzers) ----
@@ -37,13 +42,14 @@ function rawTotals(day, snacksTaken, nutr) {
 
 const whole = (t) => ({ kcal: Math.round(t.kcal), carbs: Math.round(t.carbs) });
 
-export function dayTotals(day, snacksTaken, recipes, ingredients) {
-  return whole(rawTotals(day, snacksTaken ?? [], nutritionIndex(recipes, ingredients)));
+// products: Pausenprodukte, damit Körbe mitgezählt werden.
+export function dayTotals(day, snacksTaken, recipes, ingredients, products = []) {
+  return whole(rawTotals(day, snacksTaken ?? [], nutritionIndex(recipes, ingredients, products)));
 }
 
-export function numbersFor(plan, snacksTaken, todayIso, recipes, ingredients) {
+export function numbersFor(plan, snacksTaken, todayIso, recipes, ingredients, products = []) {
   if (!plan || !plan.days?.length) return { today: null, weekAvg: null };
-  const nutr = nutritionIndex(recipes, ingredients);
+  const nutr = nutritionIndex(recipes, ingredients, products);
   const snacks = snacksTaken ?? [];
   const totals = plan.days.map((d) => ({ date: d.date, ...rawTotals(d, snacks, nutr) }));
   const todayRaw = totals.find((t) => t.date === todayIso);

@@ -1,5 +1,5 @@
 // Datenmodell: Validierung von ingredients.json und recipes.json.
-import { CATEGORIES, EXCLUDED_TAGS, STARCH_TAG } from "./rules.js";
+import { CATEGORIES, EXCLUDED_TAGS, STARCH_TAG, STORES, PAUSE_ROLES } from "./rules.js";
 
 const KINDS = ["fruehstueck", "hauptgericht", "dessert", "snack"];
 const MEALS = ["mittag", "abend"];
@@ -124,6 +124,75 @@ export function validateRecipes(recipes, ingredients) {
     if (typeof r?.id === "string") {
       if (seen.has(r.id)) errors.push(`${r.id}: id ist doppelt vorhanden`);
       seen.add(r.id);
+    }
+  });
+  return errors;
+}
+
+const GROUP_RE = /^[a-z]+(-[a-z]+)*$/; // Sorte eines Produkts (optional): gleiche Sorte nie im selben Korb
+const PREPS = ["kalt", "mikrowelle"];
+const PHOTO_URL_PREFIXES = ["https://www.coop.ch/img/", "https://image.migros.ch/"];
+
+function validatePauseProduct(p, index) {
+  const label = labelOf(p, "Produkt", index);
+  if (p === null || typeof p !== "object") return [`${label}: kein gültiges Produkt`];
+
+  const required = ["id", "store", "name", "pack", "kcal", "proteinG", "fatG", "carbsG", "role", "prep",
+    "microwaveMin", "tags", "source", "checkedAt"];
+  const missing = required.filter((f) => p[f] === undefined);
+  if (missing.length) return missing.map((f) => `${label}: Pflichtfeld ${f} fehlt`);
+
+  const errors = [];
+  for (const f of ["id", "name", "pack"]) {
+    if (!isText(p[f])) errors.push(`${label}: ${f} muss ein Text sein`);
+  }
+  if (!STORES.includes(p.store)) errors.push(`${label}: unbekannter Laden «${p.store}»`);
+  if (!PAUSE_ROLES.includes(p.role)) errors.push(`${label}: unbekannte Rolle «${p.role}»`);
+  for (const f of ["kcal", "proteinG", "fatG", "carbsG"]) {
+    if (!isNumber(p[f])) errors.push(`${label}: ${f} muss eine Zahl sein`);
+    else if (p[f] < 0) errors.push(`${label}: ${f} darf nicht negativ sein`);
+  }
+  if (!PREPS.includes(p.prep)) {
+    errors.push(`${label}: unbekannte Zubereitung «${p.prep}»`);
+  } else if (!isNumber(p.microwaveMin)) {
+    errors.push(`${label}: microwaveMin muss eine Zahl sein`);
+  } else if (p.prep === "mikrowelle" && p.microwaveMin <= 0) {
+    errors.push(`${label}: microwaveMin muss bei mikrowelle über 0 sein`);
+  } else if (p.prep === "kalt" && p.microwaveMin !== 0) {
+    errors.push(`${label}: microwaveMin muss bei kalt 0 sein`);
+  }
+  if (!Array.isArray(p.tags) || p.tags.some((t) => typeof t !== "string")) {
+    errors.push(`${label}: tags muss eine Liste von Texten sein`);
+  } else {
+    const bad = p.tags.filter((t) => EXCLUDED_TAGS.includes(t));
+    if (bad.length) errors.push(`${label}: ausgeschlossen (${bad.join(", ")})`);
+  }
+  if (typeof p.source !== "string" || !(p.source.startsWith("OFF:") || p.source.startsWith("https://"))) {
+    errors.push(`${label}: source muss mit OFF: oder https:// beginnen`);
+  }
+  if (typeof p.checkedAt !== "string" || !DATE_RE.test(p.checkedAt)) {
+    errors.push(`${label}: checkedAt muss ein Datum wie 2026-12-05 sein`);
+  }
+  if (p.group !== undefined && !(typeof p.group === "string" && GROUP_RE.test(p.group))) {
+    errors.push(`${label}: group muss aus a–z und Bindestrichen bestehen`);
+  }
+  if (p.imageUrl !== undefined && !(typeof p.imageUrl === "string" && PHOTO_URL_PREFIXES.some((x) => p.imageUrl.startsWith(x)))) {
+    errors.push(`${label}: imageUrl muss mit ${PHOTO_URL_PREFIXES.join(" oder ")} beginnen`);
+  }
+  // image (frueher: eigene Fotodatei) wird nicht mehr gebraucht; nur null bleibt erlaubt
+  if (p.image !== undefined && p.image !== null) errors.push(`${label}: image muss fehlen oder null sein`);
+  return errors;
+}
+
+export function validatePauseProducts(list) {
+  if (!Array.isArray(list)) return ["Die Produktliste fehlt oder ist keine Liste"];
+  const errors = [];
+  const seen = new Set();
+  list.forEach((p, i) => {
+    errors.push(...validatePauseProduct(p, i));
+    if (typeof p?.id === "string") {
+      if (seen.has(p.id)) errors.push(`${p.id}: id ist doppelt vorhanden`);
+      seen.add(p.id);
     }
   });
   return errors;

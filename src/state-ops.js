@@ -107,6 +107,18 @@ export function newMains(before, after) {
   return out;
 }
 
+// Produkte, die im neuen Plan in einem Korb stehen, an dessen Tag sie vorher nicht im Korb standen.
+export function newBasketProducts(before, after) {
+  const out = [];
+  for (const day of after.days) {
+    const old = new Set(before?.days?.find((d) => d.date === day.date)?.meals.flatMap((m) => m.basket?.items ?? []));
+    for (const m of day.meals) {
+      for (const productId of m.basket?.items ?? []) if (!old.has(productId)) out.push({ date: day.date, productId });
+    }
+  }
+  return out;
+}
+
 // Zustand ohne Plan (nach einem Ladefehler); Einstellungen und Verlauf bleiben.
 export function dropPlan(state) {
   return { ...state, plan: null, checked: [] };

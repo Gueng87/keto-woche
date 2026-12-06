@@ -6,15 +6,20 @@ const MAX_ENTRIES = 200;
 const SLOTS = ["fruehstueck", "mittag", "pause", "abend", "dessert", "snack"];
 
 export function defaultState() {
-  return { persons: { ...DEFAULT_PERSONS }, dislikes: [], days: null, plan: null, history: [], snacksTaken: [], checked: [] };
+  return { persons: { ...DEFAULT_PERSONS }, dislikes: [], productDislikes: [], days: null, plan: null, history: [], snacksTaken: [], checked: [] };
 }
 
 const isObj = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
 const isCount = (v) => Number.isInteger(v) && v >= 0;
 const isIso = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v);
 const strings = (v) => (Array.isArray(v) ? v.filter((x) => typeof x === "string") : []);
-const validDated = (e) => isObj(e) && isIso(e.date) && typeof e.recipeId === "string";
-const lastDated = (v) => (Array.isArray(v) ? v.filter(validDated).map((e) => ({ date: e.date, recipeId: e.recipeId })).slice(-MAX_ENTRIES) : []);
+// Verlaufseintrag: { date, recipeId } oder { date, productId }.
+const validDated = (e) => isObj(e) && isIso(e.date) && (typeof e.recipeId === "string" || typeof e.productId === "string");
+const lastDated = (v) =>
+  Array.isArray(v)
+    ? v.filter(validDated).map((e) => (typeof e.recipeId === "string" ? { date: e.date, recipeId: e.recipeId } : { date: e.date, productId: e.productId })).slice(-MAX_ENTRIES)
+    : [];
+const validBasket = (b) => isObj(b) && typeof b.store === "string" && Array.isArray(b.items) && b.items.every((x) => typeof x === "string");
 
 function validPersons(p) {
   return isObj(p) && isCount(p.mittag) && isCount(p.abend);
@@ -28,19 +33,24 @@ function validPlan(p) {
   return (
     isObj(p) &&
     Array.isArray(p.days) &&
-    p.days.every((d) => isObj(d) && isIso(d.date) && DAY_TYPES.includes(d.type) && Array.isArray(d.meals) && d.meals.every((m) => isObj(m) && SLOTS.includes(m.slot)))
+    p.days.every((d) => isObj(d) && isIso(d.date) && DAY_TYPES.includes(d.type) && Array.isArray(d.meals) && d.meals.every((m) => isObj(m) && SLOTS.includes(m.slot) && (m.basket === undefined || validBasket(m.basket))))
   );
 }
 
-function markStale(plan, recipeIds) {
+// Unbekannte Rezepte werden leer + stale; ein Korb mit unbekanntem Produkt (nur wenn productIds bekannt) bleibt, wird aber stale.
+function markStale(plan, recipeIds, productIds) {
+  const staleBasket = (m) => productIds && m.basket && m.basket.items.some((id) => !productIds.has(id));
   const days = plan.days.map((d) => ({
     ...d,
-    meals: d.meals.map((m) => (m.recipeId != null && !recipeIds.has(m.recipeId) ? { ...m, recipeId: null, stale: true } : m)),
+    meals: d.meals.map((m) => {
+      if (m.recipeId != null && recipeIds && !recipeIds.has(m.recipeId)) return { ...m, recipeId: null, stale: true };
+      return staleBasket(m) ? { ...m, stale: true } : m;
+    }),
   }));
   return { ...plan, days };
 }
 
-function normalize(raw, recipeIds) {
+function normalize(raw, recipeIds, productIds) {
   const st = defaultState();
   if (!isObj(raw)) return st;
   if (isObj(raw.persons)) {
@@ -50,20 +60,21 @@ function normalize(raw, recipeIds) {
     };
   }
   st.dislikes = strings(raw.dislikes);
+  st.productDislikes = strings(raw.productDislikes);
   if (Array.isArray(raw.days) && raw.days.every(validDayInput)) st.days = raw.days;
-  if (validPlan(raw.plan)) st.plan = recipeIds ? markStale(raw.plan, recipeIds) : raw.plan;
+  if (validPlan(raw.plan)) st.plan = recipeIds || productIds ? markStale(raw.plan, recipeIds, productIds) : raw.plan;
   st.history = lastDated(raw.history);
   st.snacksTaken = lastDated(raw.snacksTaken);
   st.checked = strings(raw.checked);
   return st;
 }
 
-export function loadState(store, recipeIds) {
+export function loadState(store, recipeIds, productIds) {
   try {
     const s = store === undefined ? globalThis.localStorage : store;
     const text = s.getItem(KEY);
     if (text == null) return defaultState();
-    return normalize(JSON.parse(text), recipeIds);
+    return normalize(JSON.parse(text), recipeIds, productIds);
   } catch {
     return defaultState();
   }

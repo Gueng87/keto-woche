@@ -790,49 +790,6 @@
     ]
   },
   {
-    "id": "lammkoteletts-bohnen-feta",
-    "name": "Lammkoteletts mit Knoblauch, Bohnen und Feta",
-    "kind": "hauptgericht",
-    "minutes": 30,
-    "meals": ["abend"],
-    "ingredients": [
-      { "id": "lammkoteletts", "g": 200 },
-      { "id": "bohnen", "g": 150 },
-      { "id": "feta", "g": 40 },
-      { "id": "olivenoel", "g": 15 },
-      { "id": "knoblauch", "g": 5 },
-      { "id": "zitrone", "g": 10 }
-    ],
-    "steps": [
-      "Koteletts mit wenig Öl, gehacktem Knoblauch und Pfeffer einreiben.",
-      "Bohnen in Salzwasser 8 Minuten kochen und abgiessen.",
-      "Restliches Öl in einer Grillpfanne stark erhitzen, Koteletts pro Seite 2 bis 3 Minuten braten und salzen.",
-      "Bohnen mit Zitronensaft mischen, Feta darüberbröckeln und zu den Koteletts servieren."
-    ]
-  },
-  {
-    "id": "lammnierstueck-aubergine-joghurt",
-    "name": "Lammnierstück mit Ofenaubergine und Joghurtsauce",
-    "kind": "hauptgericht",
-    "minutes": 40,
-    "meals": ["abend"],
-    "ingredients": [
-      { "id": "lammnierstueck", "g": 180 },
-      { "id": "aubergine", "g": 250 },
-      { "id": "olivenoel", "g": 25 },
-      { "id": "joghurt-nature", "g": 80 },
-      { "id": "knoblauch", "g": 3 },
-      { "id": "pinienkerne", "g": 10 }
-    ],
-    "steps": [
-      "Ofen auf 220 Grad vorheizen. Aubergine in Würfel schneiden, mit zwei Dritteln des Öls und Salz mischen und 25 Minuten backen.",
-      "Joghurt mit gepresstem Knoblauch und Salz verrühren.",
-      "Pinienkerne in einer trockenen Pfanne goldbraun rösten.",
-      "Restliches Öl erhitzen, Lamm rundum 6 bis 8 Minuten braten, salzen und 5 Minuten ruhen lassen.",
-      "Lamm in Tranchen schneiden, mit Aubergine, Joghurtsauce und Pinienkernen anrichten."
-    ]
-  },
-  {
     "id": "hackfleisch-koefte-tzatziki",
     "name": "Hackfleisch-Köfte mit Tzatziki und Tomatensalat",
     "kind": "hauptgericht",
@@ -857,32 +814,6 @@
       "Tomaten in Würfel schneiden, mit Feta und der Hälfte des Öls mischen.",
       "Restliches Öl erhitzen und die Köfte rundum 8 bis 10 Minuten braten.",
       "Mit Tzatziki und Tomatensalat servieren."
-    ]
-  },
-  {
-    "id": "lammcurry",
-    "name": "Lammcurry mit Kokosmilch und Spinat",
-    "kind": "hauptgericht",
-    "minutes": 30,
-    "meals": ["abend"],
-    "takeaway": true,
-    "ingredients": [
-      { "id": "lammnierstueck", "g": 180 },
-      { "id": "kokosmilch", "g": 120 },
-      { "id": "spinat", "g": 100 },
-      { "id": "zwiebel", "g": 50 },
-      { "id": "pelati", "g": 60 },
-      { "id": "curry", "g": 5 },
-      { "id": "ingwer", "g": 5 },
-      { "id": "knoblauch", "g": 5 },
-      { "id": "rapsoel", "g": 10 }
-    ],
-    "steps": [
-      "Lammnierstück in Würfel schneiden. Zwiebel hacken, Ingwer und Knoblauch reiben.",
-      "Öl in einer Pfanne erhitzen, Fleisch rundum 2 Minuten scharf anbraten und herausnehmen.",
-      "Zwiebel, Ingwer und Knoblauch andünsten, Curry kurz mitrösten.",
-      "Pelati und Kokosmilch dazugeben, salzen und 10 Minuten offen köcheln lassen.",
-      "Spinat unterrühren und zusammenfallen lassen. Fleisch wieder beigeben, 2 Minuten ziehen lassen und abschmecken."
     ]
   },
   {

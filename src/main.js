@@ -1,14 +1,15 @@
 // Einstieg der App: lädt Daten, verwaltet Zustand und Ansichten.
-import { validateIngredients, validateRecipes } from "./model.js";
+import { validateIngredients, validateRecipes, validatePauseProducts } from "./model.js";
 import { loadState, saveState } from "./storage.js";
 import { planWeek, swapMeal, suggestSnacks } from "./planner.js";
 import { shoppingList } from "./shopping.js";
 import { numbersFor, nutritionIndex } from "./nutrition.js";
 import { todayIso } from "./dates.js";
+import { swapBasket, setBasketStore, dislikeProduct } from "./pause-ops.js";
 import { pauseSource } from "./plan-factors.js";
 import { repairStale, dislikeSlot, slotRecipeId } from "./stale.js";
-import { toggleChecked, stepPersons, newestDate, takeSnack, startDays, carryOverDays, setDayTypeAt, nightBeforeOf, shiftStart, stepMealPersons, newMains, dropPlan } from "./state-ops.js";
-import { el, renderDayForm, renderPlanDay, renderRecipe, renderShoppingList, renderNumbers, renderSnackIdeas, renderSettings, NO_PLAN, LOAD_FAILED, DATA_BROKEN, PLAN_LOST } from "./ui.js";
+import { toggleChecked, stepPersons, newestDate, takeSnack, startDays, carryOverDays, setDayTypeAt, nightBeforeOf, shiftStart, stepMealPersons, newMains, newBasketProducts, dropPlan } from "./state-ops.js";
+import { el, renderDayForm, renderPlanDay, renderProductPhoto, renderRecipe, renderShoppingList, renderNumbers, renderSnackIdeas, renderSettings, NO_PLAN, LOAD_FAILED, DATA_BROKEN, PLAN_LOST } from "./ui.js";
 
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js").catch(() => {});
@@ -46,14 +47,15 @@ async function start() {
   setupNav();
   let recipes;
   let ingredients;
+  let products;
   try {
-    [ingredients, recipes] = await Promise.all([loadJson("data/ingredients.json"), loadJson("data/recipes.json")]);
+    [ingredients, recipes, products] = await Promise.all([loadJson("data/ingredients.json"), loadJson("data/recipes.json"), loadJson("data/pause-products.json")]);
   } catch {
     showMessage(woche, LOAD_FAILED);
     return;
   }
   try {
-    if (validateIngredients(ingredients).length || validateRecipes(recipes, ingredients).length) throw new Error("ungültig");
+    if (validateIngredients(ingredients).length || validateRecipes(recipes, ingredients).length || validatePauseProducts(products).length) throw new Error("ungültig");
   } catch {
     showMessage(woche, DATA_BROKEN);
     return;
@@ -61,9 +63,10 @@ async function start() {
 
   const recipesById = new Map(recipes.map((r) => [r.id, r]));
   const ingById = new Map(ingredients.map((i) => [i.id, i]));
-  const state = loadState(undefined, new Set(recipesById.keys()));
-  const ctx = () => ({ recipes, ingredients, dislikes: state.dislikes, history: state.history, rng: Math.random });
-  const nutr = nutritionIndex(recipes, ingredients);
+  const productsById = new Map(products.map((p) => [p.id, p]));
+  const state = loadState(undefined, new Set(recipesById.keys()), new Set(productsById.keys()));
+  const ctx = () => ({ recipes, ingredients, products, dislikes: state.dislikes, productDislikes: state.productDislikes, history: state.history, rng: Math.random });
+  const nutr = nutritionIndex(recipes, ingredients, products);
   let formDays = null; // null: Plan zeigen
   // Nachtdienst am Tag vor dem ersten Formulartag (aus dem zuvor gespeicherten Plan).
   const nightBefore = () => (formDays && formDays.length ? nightBeforeOf(state.plan, formDays[0].date) : false);
@@ -92,7 +95,7 @@ async function start() {
     }
   };
   // Neue Hauptgerichte im Plan (Tausch, Reparatur) in den Verlauf schreiben.
-  const remember = (before, after) => state.history.push(...newMains(before, after));
+  const remember = (before, after) => state.history.push(...newMains(before, after), ...newBasketProducts(before, after));
 
   try {
     if (state.plan && state.plan.days.some((d) => d.meals.some((m) => m.stale))) {
@@ -113,6 +116,14 @@ async function start() {
     dlg.showModal();
   });
 
+  const openPhoto = safe((product) => {
+    const dlg = document.getElementById("dlg-foto");
+    const close = el("button", { type: "button", onclick: () => dlg.close() }, "Schliessen");
+    dlg.replaceChildren(renderProductPhoto(product), close);
+    dlg.showModal();
+  });
+
+  const basketKey = (plan, date) => [...(plan.days.find((d) => d.date === date)?.meals.find((m) => m.basket)?.basket.items ?? [])].sort().join("|");
   let note = null; // kurzer Hinweis «Keine andere Idee», nicht gespeichert
   const draw = () => {
     if (formDays) {
@@ -143,6 +154,33 @@ async function start() {
     }
     const handlers = {
       onOpen: openRecipe,
+      products: productsById,
+      onPhoto: openPhoto,
+      onStore: safe((date, store) => {
+        const old = state.plan;
+        state.plan = setBasketStore(old, date, store, ctx());
+        remember(old, state.plan);
+        note = null;
+        persist();
+        render();
+      }),
+      onBasketOther: safe((date) => {
+        const old = state.plan;
+        state.plan = swapBasket(old, date, ctx());
+        remember(old, state.plan);
+        note = basketKey(old, date) === basketKey(state.plan, date) ? { date, slot: "pause" } : null;
+        persist();
+        render();
+      }),
+      onProductDislike: safe((date, productId) => {
+        const old = state.plan;
+        if (!state.productDislikes.includes(productId)) state.productDislikes.push(productId);
+        state.plan = dislikeProduct(old, date, productId, ctx(), todayIso());
+        remember(old, state.plan);
+        note = null;
+        persist();
+        render();
+      }),
       get note() { return note; },
       onOther: safe((date, slot) => {
         const old = state.plan;
@@ -204,6 +242,7 @@ async function start() {
 
   const renderSettingsView = () => {
     const dataDate = newestDate(ingredients);
+    const productsDate = newestDate(products);
     const handlers = {
       onPersons: (slot, delta) => {
         state.persons = stepPersons(state.persons, slot, delta);
@@ -211,8 +250,9 @@ async function start() {
         renderSettingsView();
       },
       onAllow: (id) => { state.dislikes = state.dislikes.filter((x) => x !== id); persist(); renderSettingsView(); },
+      onAllowProduct: (id) => { state.productDislikes = state.productDislikes.filter((x) => x !== id); persist(); renderSettingsView(); },
     };
-    document.getElementById("einstellungen").replaceChildren(renderSettings(state, handlers, { names: new Map(recipes.map((r) => [r.id, r.name])), dataDate }));
+    document.getElementById("einstellungen").replaceChildren(renderSettings(state, handlers, { names: new Map(recipes.map((r) => [r.id, r.name])), products: productsById, dataDate, productsDate }));
   };
 
   onShow = (name) => {
@@ -223,7 +263,7 @@ async function start() {
   document.getElementById("btn-zahlen").addEventListener("click", safe(() => {
     const dlg = document.getElementById("dlg-zahlen");
     const content = state.plan
-      ? renderNumbers(numbersFor(state.plan, state.snacksTaken, todayIso(), recipes, ingredients))
+      ? renderNumbers(numbersFor(state.plan, state.snacksTaken, todayIso(), recipes, ingredients, products))
       : el("p", { class: "leer" }, NO_PLAN);
     dlg.replaceChildren(content, closeButton(dlg));
     dlg.showModal();

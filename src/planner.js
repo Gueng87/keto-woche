@@ -1,8 +1,9 @@
 // Wochenplaner: wählt nach festen Regeln Rezepte für jeden Tag und berechnet die Portionen.
-import { BREAKFAST_ID, DEFAULT_PERSONS, MAX_MINUTES_QUICK, MAX_MINUTES_WORKDAY, STARCH_TAG } from "./rules.js";
+import { BREAKFAST_ID, DEFAULT_PERSONS, DEFAULT_STORE, PAUSE_KCAL_MAX_NACHT, MAX_MINUTES_QUICK, MAX_MINUTES_WORKDAY, STARCH_TAG } from "./rules.js";
 import { nutritionIndex } from "./nutrition.js";
 import { addDays, isWeekend } from "./dates.js";
 import { applyFactors, baseValues, carbTarget, pauseSource, userDayTotals } from "./plan-factors.js";
+import { pickBasket, eiweissKey } from "./pause-basket.js";
 
 export { carbTarget };
 
@@ -38,29 +39,58 @@ export function setDayType(day, type) {
 
 // ---- Hilfen ----
 
-function prepare(ctx, firstDate) {
+export function prepare(ctx, firstDate) {
   const starchIngredients = new Set(ctx.ingredients.filter((i) => (i.tags ?? []).includes(STARCH_TAG)).map((i) => i.id));
-  const nutr = nutritionIndex(ctx.recipes, ctx.ingredients);
+  const products = ctx.products ?? [];
+  const nutr = nutritionIndex(ctx.recipes, ctx.ingredients, products);
   const starch = new Set();
   for (const r of ctx.recipes) {
     if (r.ingredients.some((l) => starchIngredients.has(l.id))) starch.add(r.id);
   }
   const from = addDays(firstDate, -HISTORY_DAYS);
-  const recent = new Set((ctx.history ?? []).filter((h) => h.date >= from && h.date < firstDate).map((h) => h.recipeId));
-  return { recipes: ctx.recipes, rng: ctx.rng, dislikes: new Set(ctx.dislikes ?? []), nutr, starch, recent };
+  const lately = (ctx.history ?? []).filter((h) => h.date >= from && h.date < firstDate);
+  const recent = new Set(lately.filter((h) => h.recipeId).map((h) => h.recipeId));
+  const recentProducts = new Set(lately.filter((h) => h.productId).map((h) => h.productId));
+  return {
+    recipes: ctx.recipes, rng: ctx.rng, dislikes: new Set(ctx.dislikes ?? []), nutr, starch, recent,
+    products, productById: new Map(products.map((p) => [p.id, p])),
+    productDislikes: new Set(ctx.productDislikes ?? []), recentProducts,
+  };
 }
 
 const emptyMeal = (slot, persons) => ({ slot, recipeId: null, factor: 1, persons, counts: false, empty: true });
-const placeholderPause = () => ({ slot: "pause", recipeId: null, factor: 1, persons: 1, counts: true, placeholder: true });
+export const placeholderPause = () => ({ slot: "pause", recipeId: null, factor: 1, persons: 1, counts: true, placeholder: true });
 const recipeMeal = (slot, recipeId, persons, counts) => ({ slot, recipeId, factor: 1, persons, counts });
 const isActive = (m) => m.counts && !m.empty;
+
+// Zählt die Eiweiss-Produkte eines Korbs in counts (Map Sorte bzw. productId → Anzahl, siehe eiweissKey).
+export function countEiweiss(meal, env, counts) {
+  for (const id of meal.basket?.items ?? []) {
+    const p = env.productById.get(id);
+    if (p?.role === "eiweiss") counts.set(eiweissKey(p), (counts.get(eiweissKey(p)) ?? 0) + 1);
+  }
+}
+
+// Nachtdienst: Frühstück, Mittag, Pause und Abend; schon mit kleinstem Faktor hätte ein grosser Korb den Tag gesprengt.
+export const pauseKcalCap = (dayType) => (dayType === "nacht" ? PAUSE_KCAL_MAX_NACHT : undefined);
+
+// Gekaufte Pause: Korb im Laden store; ohne möglichen Korb der Platzhalter.
+// meals = übrige Mahlzeiten des Tages (ohne diese Pause); avoid = Korb, der nicht noch einmal kommen soll.
+// maxKcal (optional) senkt die Obergrenze des Korbs, wenn der Tag sonst zu voll würde.
+export function boughtPause(env, meals, { store, target, eiweissCount, avoid, maxKcal }) {
+  const basket = pickBasket(env.products, {
+    store, rng: env.rng, dislikes: env.productDislikes, avoid, recent: env.recentProducts,
+    eiweissCount, carbBase: dayLoad(meals, env).carbs, carbTarget: target, maxKcal,
+  });
+  return basket ? { slot: "pause", recipeId: null, basket, persons: 1, counts: true, factor: 1 } : placeholderPause();
+}
 
 function breakfast(env) {
   return env.nutr.has(BREAKFAST_ID) ? recipeMeal("fruehstueck", BREAKFAST_ID, 1, true) : emptyMeal("fruehstueck", 1);
 }
 
 // Kohlenhydrate (Grundportion) und Stärke der Mahlzeiten, die für den Nutzer zählen.
-function dayLoad(meals, env) {
+export function dayLoad(meals, env) {
   const active = meals.filter(isActive);
   return {
     carbs: active.reduce((s, m) => s + baseValues(m, env.nutr).carbs, 0),
@@ -154,8 +184,13 @@ function planDay(input, env, week, prevCarbs, withDessert, afterNight) {
   const target = carbTarget(prevCarbs);
   // Nach dem Nachtdienst fällt das Frühstück weg.
   const meals = afterNight ? [] : [breakfast(env)];
+  const buy = () => {
+    const pause = boughtPause(env, meals, { store: DEFAULT_STORE, target, eiweissCount: week.eiweiss, maxKcal: pauseKcalCap(type) });
+    countEiweiss(pause, env, week.eiweiss);
+    return pause;
+  };
   if (type === "frueh" || type === "mittel" || ((type === "spaet" || type === "nacht") && !input.takeaway)) {
-    meals.push(placeholderPause());
+    meals.push(buy());
   }
 
   // soft: ohne passendes Rezept keinen leeren Platz anlegen (der Aufrufer versucht einen Ersatz).
@@ -176,7 +211,7 @@ function planDay(input, env, week, prevCarbs, withDessert, afterNight) {
   // Mittag zu Hause: Spät, Nacht, frei unter der Woche, am Tag nach der Nacht auch am freien Wochenende.
   if (type === "spaet") {
     const lunch = addMain("mittag", true, { takeawayOnly: fromLunch, times: fromLunch ? 2 : 1 });
-    if (fromLunch) meals.push(lunch ? { ...recipeMeal("pause", lunch.id, 1, true), fromLunch: true } : placeholderPause());
+    if (fromLunch) meals.push(lunch ? { ...recipeMeal("pause", lunch.id, 1, true), fromLunch: true } : buy());
   } else if (type === "nacht" || (type === "frei" && (!weekendFree || afterNight))) {
     addMain("mittag", true);
   }
@@ -191,7 +226,7 @@ function planDay(input, env, week, prevCarbs, withDessert, afterNight) {
     dinner = addMain("abend", type !== "spaet");
   }
   if (fromDinner) {
-    meals.push(takeawayDinner ? { ...recipeMeal("pause", dinner.id, 1, true), fromDinner: true } : placeholderPause());
+    meals.push(takeawayDinner ? { ...recipeMeal("pause", dinner.id, 1, true), fromDinner: true } : buy());
   }
 
   const extra = (kind, n) => {
@@ -212,7 +247,7 @@ export function planWeek(days, ctx) {
   if (days.length === 0) return { createdAt, nightBefore, days: [] };
   const env = prepare(ctx, days[0].date);
   const withDessert = dessertDays(days, env.rng);
-  const week = { mains: new Set(), extras: new Set() };
+  const week = { mains: new Set(), extras: new Set(), eiweiss: new Map() };
   const out = [];
   let prevCarbs = 0;
   days.forEach((input, i) => {

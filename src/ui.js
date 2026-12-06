@@ -8,7 +8,7 @@ const SLOT_LABEL = { fruehstueck: "Frühstück", mittag: "Mittag", pause: "Pause
 const PERSON_SLOTS = ["mittag", "abend", "dessert"];
 const SWAPPABLE = ["mittag", "abend", "dessert", "snack"];
 export const LOAD_FAILED = "Die Rezepte konnten nicht geladen werden. Bitte mit Internet einmal öffnen.";
-export const DATA_BROKEN = "Die Rezeptdaten sind beschädigt.";
+export const DATA_BROKEN = "Die Daten der App sind beschädigt.";
 export const PLAN_LOST = "Der gespeicherte Plan liess sich nicht laden. Plane die Woche bitte neu.";
 export const NO_OTHER = "Keine andere Idee gefunden.";
 export const EMPTY_HINT = "Kein passendes Rezept. Unter Einstellungen kannst du ‹mag ich nicht› zurücksetzen.";
@@ -83,7 +83,56 @@ export function renderDayForm(days, handlers, today, nightBefore = false) {
 
 // ---- Plan ----
 
+const STORE_LABEL = { coop: "Coop", migros: "Migros" };
+
+// Foto als <img>; Migros erlaubt CORS (für den Foto-Cache), Coop nicht.
+function productImg(product) {
+  const props = { src: product.imageUrl, alt: product.name, loading: "lazy", referrerpolicy: "no-referrer" };
+  if (product.imageUrl.startsWith("https://image.migros.ch/")) props.crossorigin = "anonymous";
+  return el("img", props);
+}
+
+// Coop/Migros-Knöpfe; selected: gewählter Laden (null beim Platzhalter, dort ist keiner gewählt).
+function storeButtons(day, selected, handlers) {
+  const stores = el("div", { class: "reihe", role: "group", "aria-label": "Laden" });
+  for (const [store, text] of Object.entries(STORE_LABEL)) {
+    stores.append(el("button", { type: "button", "aria-pressed": String(selected === store), onclick: () => handlers.onStore(day.date, store) }, text));
+  }
+  return stores;
+}
+
+// Gekaufte Pause mit Produktkorb: Laden wählen, Produkte mit Foto, «mag ich nicht» je Produkt, «Anderes».
+function basketRow(day, meal, handlers) {
+  const row = el("div", { class: "mahlzeit korb" }, el("div", { class: "platz" }, "Pause: einkaufen"));
+  row.append(storeButtons(day, meal.basket.store, handlers));
+  for (const id of meal.basket.items) {
+    const product = handlers.products?.get(id);
+    if (!product) continue;
+    const line = el("div", { class: "produkt" });
+    if (product.imageUrl) {
+      line.append(el("button", { type: "button", class: "foto", "aria-label": `Foto von ${product.name} gross anzeigen`, onclick: () => handlers.onPhoto(product) }, productImg(product)));
+    }
+    const mikro = product.microwaveMin > 0 ? ` · ${product.microwaveMin} Min. Mikrowelle` : "";
+    line.append(
+      el("div", { class: "produkt-text" }, el("div", { class: "name-zeile" }, product.name), el("div", { class: "info" }, `${product.pack}${mikro}`)),
+      el("button", { type: "button", "aria-label": `${product.name}: mag ich nicht`, onclick: () => handlers.onProductDislike(day.date, id) }, "mag ich nicht"),
+    );
+    row.append(line);
+  }
+  if (handlers.note && handlers.note.date === day.date && handlers.note.slot === "pause") row.append(el("p", { class: "leer" }, NO_OTHER));
+  row.append(el("div", { class: "reihe" }, el("button", { type: "button", onclick: () => handlers.onBasketOther(day.date) }, "Anderes")));
+  return row;
+}
+
+// Grosses Foto mit Name (für den Dialog; den Schliessen-Knopf setzt der Aufrufer).
+export function renderProductPhoto(product) {
+  const box = el("div", { class: "foto-gross" }, el("h2", {}, product.name));
+  if (product.imageUrl) box.append(productImg(product));
+  return box;
+}
+
 function mealRow(day, meal, recipesById, handlers) {
+  if (meal.slot === "pause" && meal.basket) return basketRow(day, meal, handlers);
   const row = el("div", { class: "mahlzeit" });
   const recipe = meal.recipeId ? recipesById.get(meal.recipeId) : null;
   const isPause = meal.slot === "pause";
@@ -91,6 +140,7 @@ function mealRow(day, meal, recipesById, handlers) {
 
   if (isPause) {
     row.append(el("div", { class: "platz" }, label));
+    if (meal.placeholder && handlers.onStore) row.append(storeButtons(day, null, handlers));
     if (recipe && !meal.placeholder) row.append(el("button", { type: "button", class: "name", onclick: () => handlers.onOpen(recipe, meal, day) }, recipe.name));
     return row;
   }
@@ -226,7 +276,7 @@ export function germanDate(iso) {
   return `${d}.${m}.${y}`;
 }
 
-// info: { names: Map id → Rezeptname, dataDate: ISO-Datum der Rezeptdaten }
+// info: { names: Map id → Rezeptname, products: Map id → Pausenprodukt, dataDate: ISO-Datum der Rezeptdaten, productsDate }
 export function renderSettings(state, handlers, info) {
   const box = el("div", { class: "einstellungen" });
   box.append(el(
@@ -246,6 +296,21 @@ export function renderSettings(state, handlers, info) {
     ));
   }
   box.append(dis);
+  const prod = el("section", { class: "card" }, el("h2", {}, "Pausenprodukte"));
+  const blocked = (state.productDislikes ?? []).map((id) => {
+    const p = info.products?.get(id);
+    return { id, name: p ? `${p.name} (${STORE_LABEL[p.store] ?? p.store})` : `${id} (nicht mehr in der Liste)` };
+  }).sort((a, b) => a.name.localeCompare(b.name, "de-CH"));
+  if (!blocked.length) prod.append(el("p", { class: "leer" }, "Nichts gesperrt."));
+  for (const e of blocked) {
+    prod.append(el(
+      "div", { class: "zeile" },
+      el("span", { class: "zeile-name" }, e.name),
+      el("button", { type: "button", onclick: () => handlers.onAllowProduct(e.id) }, "wieder zulassen"),
+    ));
+  }
+  box.append(prod);
   if (info.dataDate) box.append(el("p", { class: "info" }, `Stand der Rezeptdaten: ${germanDate(info.dataDate)}`));
+  if (info.productsDate) box.append(el("p", { class: "info" }, `Pausenliste vom ${germanDate(info.productsDate)}`));
   return box;
 }

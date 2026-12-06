@@ -27,6 +27,16 @@ const isVariable = (m) => m.slot === "mittag" || m.slot === "abend" || pauseSour
 // Nährwerte einer Mahlzeit in der Grundportion (Faktor 1). nutr: Map recipeId → { kcal, carbs, ... }
 export function baseValues(m, nutr) {
   if (m.placeholder) return PAUSE_PLACEHOLDER;
+  if (m.basket) {
+    // Korb-Pause: Summe der Produkte; unbekannte IDs zählen 0. Ohne fromLunch/fromDinner ist sie fest (Faktor 1).
+    const sum = { kcal: 0, carbs: 0, protein: 0, fat: 0 };
+    for (const id of m.basket.items) {
+      const v = nutr.get(id);
+      if (!v) continue;
+      for (const k of Object.keys(sum)) sum[k] += v[k] ?? 0;
+    }
+    return sum;
+  }
   return nutr.get(m.recipeId) ?? { kcal: 0, carbs: 0 };
 }
 
