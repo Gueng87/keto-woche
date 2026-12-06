@@ -61,7 +61,7 @@
     "category": "fleisch-meeresfruechte",
     "tags": ["rind"],
     "pantry": false,
-    "migrosQuery": "Rindsragout",
+    "migrosQuery": "Rindsvoressen",
     "source": "BLV:351292",
     "checkedAt": "2026-12-05"
   },
@@ -118,17 +118,6 @@
     "pantry": false,
     "migrosQuery": "Lammnierstück",
     "source": "BLV:351303",
-    "checkedAt": "2026-12-05"
-  },
-  {
-    "id": "lammgigot",
-    "name": "Lammgigot ohne Bein",
-    "per100": { "kcal": 155, "protein": 20.2, "fat": 8.2, "carbs": 0 },
-    "category": "fleisch-meeresfruechte",
-    "tags": ["lamm"],
-    "pantry": false,
-    "migrosQuery": "Lamm Gigot ohne Bein",
-    "source": "BLV:351178",
     "checkedAt": "2026-12-05"
   },
   {
@@ -506,7 +495,7 @@
     "category": "gemuese-fruechte",
     "tags": ["gemuese", "tomate"],
     "pantry": false,
-    "migrosQuery": "Tomaten",
+    "migrosQuery": "Tomaten rund",
     "source": "BLV:351677",
     "checkedAt": "2026-12-05",
     "pieceG": 120
@@ -621,7 +610,7 @@
     "category": "gemuese-fruechte",
     "tags": ["gemuese", "knoblauch"],
     "pantry": true,
-    "migrosQuery": "Knoblauch",
+    "migrosQuery": "Knoblauch Migros",
     "source": "BLV:352456",
     "checkedAt": "2026-12-05",
     "pieceG": 5
@@ -644,7 +633,7 @@
     "category": "gemuese-fruechte",
     "tags": ["gewuerz", "ingwer"],
     "pantry": true,
-    "migrosQuery": "Ingwer",
+    "migrosQuery": "Ingwer Bio",
     "source": "BLV:352460",
     "checkedAt": "2026-12-05"
   },
@@ -655,7 +644,7 @@
     "category": "gemuese-fruechte",
     "tags": ["frucht", "zitrone"],
     "pantry": false,
-    "migrosQuery": "Zitronen",
+    "migrosQuery": "Zitronen Migros",
     "source": "BLV:351936",
     "checkedAt": "2026-12-05",
     "pieceG": 100
@@ -669,17 +658,6 @@
     "pantry": false,
     "migrosQuery": "Basilikum",
     "source": "BLV:350888",
-    "checkedAt": "2026-12-05"
-  },
-  {
-    "id": "petersilie",
-    "name": "Petersilie",
-    "per100": { "kcal": 58, "protein": 3.9, "fat": 0.5, "carbs": 7.4 },
-    "category": "gemuese-fruechte",
-    "tags": ["kraeuter"],
-    "pantry": false,
-    "migrosQuery": "Petersilie glatt",
-    "source": "BLV:350926",
     "checkedAt": "2026-12-05"
   },
   {
@@ -865,7 +843,7 @@
     "category": "vorrat",
     "tags": ["essig"],
     "pantry": true,
-    "migrosQuery": "Weissweinessig",
+    "migrosQuery": "M-Classic Weissweinessig",
     "source": "BLV:350889",
     "checkedAt": "2026-12-05"
   },
@@ -920,7 +898,7 @@
     "category": "vorrat",
     "tags": ["gewuerz"],
     "pantry": true,
-    "migrosQuery": "Curry Pulver",
+    "migrosQuery": "Curry mild",
     "source": "OFF:4260431671668",
     "checkedAt": "2026-12-05"
   },
@@ -1063,7 +1041,7 @@
     "category": "vorrat",
     "tags": ["samen"],
     "pantry": true,
-    "migrosQuery": "Sesam",
+    "migrosQuery": "Sesam geschält",
     "source": "BLV:351129",
     "checkedAt": "2026-12-05"
   },

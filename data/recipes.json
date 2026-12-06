@@ -290,7 +290,7 @@
     "ingredients": [
       { "id": "rindsentrecote", "g": 200 },
       { "id": "butter", "g": 20 },
-      { "id": "petersilie", "g": 5 },
+      { "id": "schnittlauch", "g": 5 },
       { "id": "knoblauch", "g": 3 },
       { "id": "bohnen", "g": 200 },
       { "id": "speckwuerfeli", "g": 25 },
@@ -298,7 +298,7 @@
     ],
     "steps": [
       "Fleisch 30 Minuten vorher aus dem Kühlschrank nehmen.",
-      "Butter weich rühren, Petersilie und Knoblauch fein hacken und untermischen, salzen und kühl stellen.",
+      "Butter weich rühren. Schnittlauch fein schneiden, Knoblauch fein hacken, beides untermischen, salzen und kühl stellen.",
       "Bohnen in Salzwasser 8 Minuten kochen und abgiessen. Speck in einer Pfanne knusprig braten und die Bohnen darin schwenken.",
       "Öl in einer Bratpfanne stark erhitzen, Entrecôte pro Seite 2 bis 3 Minuten braten, salzen, pfeffern und 5 Minuten ruhen lassen.",
       "Mit der Kräuterbutter und den Speckbohnen servieren."
@@ -663,14 +663,14 @@
       { "id": "butter", "g": 8 },
       { "id": "kartoffeln", "g": 130 },
       { "id": "rapsoel", "g": 10 },
-      { "id": "petersilie", "g": 3 }
+      { "id": "schnittlauch", "g": 3 }
     ],
     "steps": [
       "Kartoffeln schälen, an der Röstiraffel reiben und salzen.",
       "Rapsöl in einer kleinen Bratpfanne erhitzen, Kartoffeln flach hineindrücken und pro Seite 8 bis 10 Minuten goldbraun braten.",
       "Champignons in Scheiben schneiden, Zwiebel hacken.",
       "Butter erhitzen, Fleisch portionenweise kurz anbraten, salzen und herausnehmen. Zwiebel und Champignons 4 Minuten braten.",
-      "Bouillon und Rahm dazugiessen, 3 Minuten einköcheln lassen, Fleisch wieder beigeben. Mit Petersilie bestreut zur Rösti servieren."
+      "Bouillon und Rahm dazugiessen, 3 Minuten einköcheln lassen, Fleisch wieder beigeben. Mit Schnittlauch bestreut zur Rösti servieren."
     ]
   },
   {
@@ -842,7 +842,7 @@
     "ingredients": [
       { "id": "rindshackfleisch", "g": 150 },
       { "id": "zwiebel", "g": 20 },
-      { "id": "petersilie", "g": 5 },
+      { "id": "schnittlauch", "g": 5 },
       { "id": "paprika", "g": 2 },
       { "id": "joghurt-nature", "g": 100 },
       { "id": "gurke", "g": 100 },
@@ -852,7 +852,7 @@
       { "id": "feta", "g": 30 }
     ],
     "steps": [
-      "Zwiebel und Petersilie fein hacken, mit Hackfleisch, Paprika, Salz und Pfeffer verkneten. Längliche Köfte formen.",
+      "Zwiebel fein hacken, Schnittlauch fein schneiden, beides mit Hackfleisch, Paprika, Salz und Pfeffer verkneten. Längliche Köfte formen.",
       "Gurke an der Bircherraffel reiben, leicht ausdrücken und mit Joghurt, gepresstem Knoblauch und Salz mischen.",
       "Tomaten in Würfel schneiden, mit Feta und der Hälfte des Öls mischen.",
       "Restliches Öl erhitzen und die Köfte rundum 8 bis 10 Minuten braten.",
@@ -863,11 +863,11 @@
     "id": "lammcurry",
     "name": "Lammcurry mit Kokosmilch und Spinat",
     "kind": "hauptgericht",
-    "minutes": 75,
+    "minutes": 30,
     "meals": ["abend"],
     "takeaway": true,
     "ingredients": [
-      { "id": "lammgigot", "g": 180 },
+      { "id": "lammnierstueck", "g": 180 },
       { "id": "kokosmilch", "g": 120 },
       { "id": "spinat", "g": 100 },
       { "id": "zwiebel", "g": 50 },
@@ -878,11 +878,11 @@
       { "id": "rapsoel", "g": 10 }
     ],
     "steps": [
-      "Fleisch in Würfel schneiden. Zwiebel hacken, Ingwer und Knoblauch reiben.",
-      "Öl in einem Schmortopf erhitzen, Fleisch portionenweise anbraten und herausnehmen.",
+      "Lammnierstück in Würfel schneiden. Zwiebel hacken, Ingwer und Knoblauch reiben.",
+      "Öl in einer Pfanne erhitzen, Fleisch rundum 2 Minuten scharf anbraten und herausnehmen.",
       "Zwiebel, Ingwer und Knoblauch andünsten, Curry kurz mitrösten.",
-      "Fleisch, Pelati und Kokosmilch dazugeben, salzen und zugedeckt bei kleiner Hitze 45 bis 50 Minuten schmoren.",
-      "Spinat unterrühren und zusammenfallen lassen. Abschmecken."
+      "Pelati und Kokosmilch dazugeben, salzen und 10 Minuten offen köcheln lassen.",
+      "Spinat unterrühren und zusammenfallen lassen. Fleisch wieder beigeben, 2 Minuten ziehen lassen und abschmecken."
     ]
   },
   {
@@ -1135,14 +1135,14 @@
       { "id": "knoblauch", "g": 3 },
       { "id": "pinienkerne", "g": 15 },
       { "id": "olivenoel", "g": 20 },
-      { "id": "petersilie", "g": 5 },
+      { "id": "schnittlauch", "g": 5 },
       { "id": "parmesan", "g": 10 }
     ],
     "steps": [
       "Ofen auf 200 Grad vorheizen. Aubergine längs halbieren, das Fruchtfleisch kreuzweise einschneiden, mit der Hälfte des Öls bepinseln und 20 Minuten backen.",
       "Fruchtfleisch mit einem Löffel herauslösen, die Schalen in der Form lassen.",
       "Zwiebel und Knoblauch hacken, im restlichen Öl andünsten. Fruchtfleisch und halbierte Cherrytomaten 3 Minuten mitdünsten.",
-      "Feta, Pinienkerne und Petersilie untermischen, würzen und in die Schalen füllen.",
+      "Feta, Pinienkerne und fein geschnittenen Schnittlauch untermischen, würzen und in die Schalen füllen.",
       "Mit Parmesan bestreuen und 15 Minuten backen."
     ]
   },
@@ -1159,14 +1159,14 @@
       { "id": "spargel", "g": 200 },
       { "id": "olivenoel", "g": 10 },
       { "id": "zitrone", "g": 15 },
-      { "id": "petersilie", "g": 5 },
+      { "id": "schnittlauch", "g": 5 },
       { "id": "parmesan", "g": 15 }
     ],
     "steps": [
       "Holzige Enden vom Spargel abschneiden. Spargel im Öl 6 bis 8 Minuten braten, salzen und mit Parmesan bestreuen.",
-      "Crevetten trocken tupfen. Knoblauch und Petersilie fein hacken.",
+      "Crevetten trocken tupfen. Knoblauch fein hacken, Schnittlauch fein schneiden.",
       "Butter in einer Pfanne aufschäumen lassen, Crevetten pro Seite 1 bis 2 Minuten braten, bis sie rosa sind.",
-      "Knoblauch kurz mitbraten, mit Zitronensaft ablöschen, salzen und Petersilie darüberstreuen.",
+      "Knoblauch kurz mitbraten, mit Zitronensaft ablöschen, salzen und Schnittlauch darüberstreuen.",
       "Mit dem Spargel anrichten und die Knoblauchbutter darüberträufeln."
     ]
   },
