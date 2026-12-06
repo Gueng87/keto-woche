@@ -1,12 +1,13 @@
 // Einstieg der App: lädt Daten, verwaltet Zustand und Ansichten.
 import { validateIngredients, validateRecipes } from "./model.js";
 import { loadState, saveState } from "./storage.js";
-import { setDayType, planWeek, swapMeal, suggestSnacks } from "./planner.js";
+import { planWeek, swapMeal, suggestSnacks } from "./planner.js";
 import { shoppingList } from "./shopping.js";
 import { numbersFor, nutritionIndex } from "./nutrition.js";
 import { todayIso } from "./dates.js";
+import { pauseSource } from "./plan-factors.js";
 import { repairStale, dislikeSlot, slotRecipeId } from "./stale.js";
-import { toggleChecked, stepPersons, newestDate, takeSnack, startDays, carryOverDays, shiftStart, stepMealPersons, newMains, dropPlan } from "./state-ops.js";
+import { toggleChecked, stepPersons, newestDate, takeSnack, startDays, carryOverDays, setDayTypeAt, nightBeforeOf, shiftStart, stepMealPersons, newMains, dropPlan } from "./state-ops.js";
 import { el, renderDayForm, renderPlanDay, renderRecipe, renderShoppingList, renderNumbers, renderSnackIdeas, renderSettings, NO_PLAN, LOAD_FAILED, DATA_BROKEN, PLAN_LOST } from "./ui.js";
 
 if ("serviceWorker" in navigator) {
@@ -64,6 +65,8 @@ async function start() {
   const ctx = () => ({ recipes, ingredients, dislikes: state.dislikes, history: state.history, rng: Math.random });
   const nutr = nutritionIndex(recipes, ingredients);
   let formDays = null; // null: Plan zeigen
+  // Nachtdienst am Tag vor dem ersten Formulartag (aus dem zuvor gespeicherten Plan).
+  const nightBefore = () => (formDays && formDays.length ? nightBeforeOf(state.plan, formDays[0].date) : false);
   let lost = false; // der gespeicherte Plan liess sich nicht laden
 
   const persist = () => saveState(state);
@@ -103,7 +106,7 @@ async function start() {
   }
 
   const openRecipe = safe((recipe, meal, day) => {
-    const lunchPlusOne = meal.slot === "mittag" && day.meals.some((m) => m.fromLunch && m.recipeId);
+    const lunchPlusOne = day.meals.some((m) => m.recipeId && pauseSource(m) === meal.slot);
     const dlg = document.getElementById("dlg-rezept");
     const close = el("button", { type: "button", onclick: () => dlg.close() }, "Schliessen");
     dlg.replaceChildren(renderRecipe(recipe, lunchPlusOne ? { ...meal, persons: meal.persons + 1 } : meal, ingById), close);
@@ -116,11 +119,11 @@ async function start() {
       const change = (i, fn) => { formDays = formDays.map((d, j) => (j === i ? fn(d) : d)); state.days = formDays; persist(); render(); };
       const form = renderDayForm(formDays, {
         onStart: (iso) => { formDays = shiftStart(formDays, iso); state.days = formDays; persist(); render(); },
-        onType: (i, type) => change(i, (d) => setDayType(d, type)),
+        onType: (i, type) => { formDays = setDayTypeAt(formDays, i, type); state.days = formDays; persist(); render(); },
         onPersons: (i, slot, delta) => change(i, (d) => ({ ...d, persons: stepPersons(d.persons, slot, delta) })),
         onTakeaway: (i, value) => change(i, (d) => ({ ...d, takeaway: value })),
         onPlan: safe(() => {
-          const plan = planWeek(formDays, ctx());
+          const plan = planWeek(formDays, { ...ctx(), nightBefore: nightBefore() });
           state.days = formDays;
           state.plan = plan;
           remember({ days: [] }, plan);
@@ -131,7 +134,7 @@ async function start() {
           persist();
           render();
         }),
-      }, todayIso());
+      }, todayIso(), nightBefore());
       const head = [el("h2", {}, "Woche planen")];
       if (lost) head.push(el("p", { class: "leer", role: "status" }, PLAN_LOST));
       if (state.plan) head.push(el("button", { type: "button", onclick: () => { formDays = null; render(); } }, "Zurück zum Plan"));
@@ -165,7 +168,7 @@ async function start() {
         render();
       }),
     };
-    const again = el("button", { type: "button", class: "haupt", onclick: () => { formDays = carryOverDays(state.days, todayIso(), state.persons); state.days = formDays; render(); } }, "Neue Woche planen");
+    const again = el("button", { type: "button", class: "haupt", onclick: () => { formDays = carryOverDays(state.days, todayIso(), state.persons, nightBeforeOf(state.plan, todayIso())); state.days = formDays; render(); } }, "Neue Woche planen");
     woche.replaceChildren(again, ...state.plan.days.map((d) => renderPlanDay(d, recipesById, handlers)));
   };
   // Zeichnen schlägt es fehl (z. B. beschädigter Plan), wird der Plan verworfen und das Formular gezeigt.

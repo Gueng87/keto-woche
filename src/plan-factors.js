@@ -14,7 +14,15 @@ export function roundFactor(x) {
 }
 
 const isActive = (m) => m.counts && !m.empty;
-const isVariable = (m) => m.slot === "mittag" || m.slot === "abend" || (m.slot === "pause" && m.fromLunch);
+// Woher die Pause-Portion stammt: "mittag", "abend" oder null (Platzhalter und alles andere).
+export function pauseSource(m) {
+  if (m.slot !== "pause") return null;
+  if (m.fromLunch) return "mittag";
+  if (m.fromDinner) return "abend";
+  return null;
+}
+
+const isVariable = (m) => m.slot === "mittag" || m.slot === "abend" || pauseSource(m) !== null;
 
 // Nährwerte einer Mahlzeit in der Grundportion (Faktor 1). nutr: Map recipeId → { kcal, carbs, ... }
 export function baseValues(m, nutr) {
@@ -24,7 +32,8 @@ export function baseValues(m, nutr) {
 
 // Gibt die Mahlzeiten mit neu berechneten Faktoren zurück (neue Objekte, Eingabe unverändert).
 // Frühstück, Platzhalter, Dessert und Snack zählen mit Faktor 1; den Rest teilen sich Mittag und Abend
-// (LUNCH_SHARE) bzw. bei Spätdienst Mittag und Pause je zur Hälfte. Was nicht zählt, hat Faktor 1.
+// (LUNCH_SHARE) bzw. bei Spätdienst Mittag und Pause je zur Hälfte. Bei Nachtdienst mit Pause vom Abend
+// bekommt das Mittagessen ein Drittel; Abend und Pause haben denselben Faktor. Was nicht zählt, hat Faktor 1.
 export function applyFactors(meals, nutr) {
   const active = meals.filter(isActive);
   let budget = DAY_KCAL;
@@ -32,11 +41,17 @@ export function applyFactors(meals, nutr) {
 
   const lunch = active.find((m) => m.slot === "mittag");
   const dinner = active.find((m) => m.slot === "abend");
-  const pause = active.find((m) => m.slot === "pause" && m.fromLunch);
+  const pause = active.find((m) => pauseSource(m) === "mittag");
+  const dinnerPause = dinner && active.find((m) => pauseSource(m) === "abend");
   const factors = new Map();
   const set = (m, share) => factors.set(m, roundFactor(share / baseValues(m, nutr).kcal));
 
-  if (lunch && pause) {
+  if (dinnerPause) {
+    // Abend und Pause sind dasselbe Rezept: mit Mittag je ein Drittel, sonst je die Hälfte.
+    set(dinner, lunch ? budget / 3 : budget / 2);
+    factors.set(dinnerPause, factors.get(dinner));
+    if (lunch) set(lunch, budget / 3);
+  } else if (lunch && pause) {
     set(lunch, budget / 2);
     factors.set(pause, factors.get(lunch));
   } else if (lunch && dinner) {

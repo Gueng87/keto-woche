@@ -35,12 +35,39 @@ export function startDays(days, todayIso, persons) {
 
 // Neue Woche ab startIso: nur Tagesart und Mitnehmen vom gleichen Wochentag der letzten Eingabe übernehmen.
 // Die Personen kommen immer aus den Standard-Personen (bei Spätdienst Abend minus 1).
-export function carryOverDays(prevDays, startIso, persons) {
+// Nach einem Nachtdienst isst er mittags mit: Mittag + 1 am Folgetag (Tag 0 auch bei nightBefore).
+export function carryOverDays(prevDays, startIso, persons, nightBefore = false) {
   const prev = prevDays ?? [];
-  return freshDays(startIso, persons).map((d) => {
+  const days = freshDays(startIso, persons).map((d) => {
     const p = prev.find((x) => weekday(x.date) === weekday(d.date));
     return p ? { ...setDayType(d, p.type), takeaway: p.takeaway } : d;
   });
+  return days.map((d, i) => {
+    const afterNight = i === 0 ? nightBefore : days[i - 1].type === "nacht";
+    return afterNight ? { ...d, persons: { ...d.persons, mittag: Math.min(MAX_PERSONS, d.persons.mittag + 1) } } : d;
+  });
+}
+
+// Tagesart von Tag i ändern; Nacht gibt dem Folgetag einen Mittagsgast, ihr Verlassen nimmt ihn wieder weg.
+export function setDayTypeAt(days, i, type) {
+  const old = days[i].type;
+  if (old === type) return days;
+  return days.map((d, j) => {
+    if (j === i) return setDayType(d, type);
+    if (j !== i + 1) return d;
+    const delta = (type === "nacht" ? 1 : 0) - (old === "nacht" ? 1 : 0);
+    return { ...d, persons: { ...d.persons, mittag: Math.min(MAX_PERSONS, Math.max(0, d.persons.mittag + delta)) } };
+  });
+}
+
+// Hatte der Plan am Tag vor firstIso einen Nachtdienst?
+// Beginnt der Plan selbst an firstIso (Neuplanung), steht die Antwort im Plan (nightBefore);
+// Pläne älterer Versionen haben das Feld nicht und gelten als "nein".
+export function nightBeforeOf(plan, firstIso) {
+  const prev = addDays(firstIso, -1);
+  const before = plan?.days?.find((d) => d.date === prev);
+  if (before) return before.type === "nacht";
+  return plan?.days?.[0]?.date === firstIso ? !!plan.nightBefore : false;
 }
 
 // Startdatum ändern: 7 neue Daten, jeder Wochentag behält seine Einstellungen.

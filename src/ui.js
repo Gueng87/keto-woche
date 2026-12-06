@@ -1,8 +1,9 @@
 // Oberfläche: baut DOM-Knoten. Text immer als Textknoten, nie als HTML.
 import { weekday, isWeekend, addDays } from "./dates.js";
+import { pauseSource } from "./plan-factors.js";
 
 const WEEKDAYS = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
-const TYPE_LABEL = { frei: "frei", frueh: "Frühdienst", spaet: "Spätdienst" };
+const TYPE_LABEL = { frei: "frei", frueh: "Frühdienst", mittel: "Mitteldienst", spaet: "Spätdienst", nacht: "Nachtdienst" };
 const SLOT_LABEL = { fruehstueck: "Frühstück", mittag: "Mittag", pause: "Pause", abend: "Abend", dessert: "Dessert", snack: "Snack" };
 const PERSON_SLOTS = ["mittag", "abend", "dessert"];
 const SWAPPABLE = ["mittag", "abend", "dessert", "snack"];
@@ -32,8 +33,8 @@ export function dateLabel(iso) {
 
 const personsText = (n) => (n === 1 ? "1 Person" : `${n} Personen`);
 
-// Mittagessen ist geplant: frei Mo–Fr und Spätdienst.
-const hasLunch = (day) => day.type === "spaet" || (day.type === "frei" && !isWeekend(day.date));
+// Mittagessen ist geplant (wie im Planer): Spät, Nacht, frei Mo–Fr, frei am Wochenende nach einem Nachtdienst.
+const hasLunch = (day, afterNight) => day.type === "spaet" || day.type === "nacht" || (day.type === "frei" && (!isWeekend(day.date) || afterNight));
 
 // ---- Formular ----
 
@@ -58,20 +59,20 @@ function startPicker(first, today, onStart) {
   return el("section", { class: "card" }, el("h2", {}, "Start der Woche"), el("div", { class: "reihe", role: "group", "aria-label": "Start" }, ...choices), input);
 }
 
-export function renderDayForm(days, handlers, today) {
+export function renderDayForm(days, handlers, today, nightBefore = false) {
   const form = el("div", { class: "formular" });
   if (today && days.length) form.append(startPicker(days[0].date, today, handlers.onStart));
   days.forEach((day, i) => {
-    const types = [["frei", "frei"], ["frueh", "Früh"], ["spaet", "Spät"]].map(([type, text]) =>
+    const types = [["frei", "frei"], ["frueh", "Früh"], ["mittel", "Mittel"], ["spaet", "Spät"], ["nacht", "Nacht"]].map(([type, text]) =>
       el("button", { type: "button", "aria-pressed": String(day.type === type), onclick: () => handlers.onType(i, type) }, text));
     const card = el(
       "section", { class: "card tag" },
       el("h2", {}, dateLabel(day.date)),
       el("div", { class: "reihe", role: "group", "aria-label": "Tagesart" }, ...types),
     );
-    if (hasLunch(day)) card.append(counter("Mittag", day.persons.mittag, (d) => handlers.onPersons(i, "mittag", d)));
+    if (hasLunch(day, i === 0 ? nightBefore : days[i - 1].type === "nacht")) card.append(counter("Mittag", day.persons.mittag, (d) => handlers.onPersons(i, "mittag", d)));
     card.append(counter("Abend", day.persons.abend, (d) => handlers.onPersons(i, "abend", d)));
-    if (day.type === "spaet") {
+    if (day.type === "spaet" || day.type === "nacht") {
       card.append(el("button", { type: "button", class: "schalter", "aria-pressed": String(day.takeaway), onclick: () => handlers.onTakeaway(i, !day.takeaway) }, "Portion für die Pause mitkochen"));
     }
     form.append(card);
@@ -86,7 +87,7 @@ function mealRow(day, meal, recipesById, handlers) {
   const row = el("div", { class: "mahlzeit" });
   const recipe = meal.recipeId ? recipesById.get(meal.recipeId) : null;
   const isPause = meal.slot === "pause";
-  const label = isPause ? (meal.placeholder || !recipe ? "Pause: unterwegs kaufen" : "Pause: Rest vom Mittag") : SLOT_LABEL[meal.slot];
+  const label = isPause ? (meal.placeholder || !recipe ? "Pause: unterwegs kaufen" : `Pause: Rest vom ${pauseSource(meal) === "abend" ? "Abend" : "Mittag"}`) : SLOT_LABEL[meal.slot];
 
   if (isPause) {
     row.append(el("div", { class: "platz" }, label));
@@ -100,7 +101,7 @@ function mealRow(day, meal, recipesById, handlers) {
   }
   row.append(el("button", { type: "button", class: "name", onclick: () => handlers.onOpen(recipe, meal, day) }, recipe.name));
   if (meal.slot !== "fruehstueck") {
-    const pause = meal.slot === "mittag" && day.meals.some((m) => m.fromLunch && m.recipeId) ? " + Pause" : "";
+    const pause = day.meals.some((m) => m.recipeId && pauseSource(m) === meal.slot) ? " + Pause" : "";
     row.append(el("div", { class: "info" }, `${recipe.minutes} Min. · ${personsText(meal.persons)}${pause}`));
   }
   if (PERSON_SLOTS.includes(meal.slot) && handlers.onPersons) {

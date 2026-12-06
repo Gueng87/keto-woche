@@ -1,10 +1,9 @@
 // Speicher im Handy (localStorage). Nichts verlässt das Gerät.
-import { DEFAULT_PERSONS } from "./rules.js";
+import { DEFAULT_PERSONS, DAY_TYPES } from "./rules.js";
 
 const KEY = "keto-woche:v1";
 const MAX_ENTRIES = 200;
 const SLOTS = ["fruehstueck", "mittag", "pause", "abend", "dessert", "snack"];
-const DAY_TYPES = ["frei", "frueh", "spaet"];
 
 export function defaultState() {
   return { persons: { ...DEFAULT_PERSONS }, dislikes: [], days: null, plan: null, history: [], snacksTaken: [], checked: [] };

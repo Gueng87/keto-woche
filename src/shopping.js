@@ -1,5 +1,6 @@
 // Einkaufsliste: summiert alle Zutaten des Plans und rundet erst am Schluss.
 import { CATEGORIES } from "./rules.js";
+import { pauseSource } from "./plan-factors.js";
 
 // Format am 2026-12-05 im Browser geprüft: Migros Online zeigt die Suchergebnisse unter /de/search?query=...
 export function migrosUrl(query) {
@@ -25,13 +26,15 @@ export function shoppingList(plan, recipes, ingredients) {
   };
 
   for (const day of plan.days) {
-    // Die Pause aus dem Mittagessen wird nicht selbst gezählt: Das Mittagessen wird für eine Person mehr gekocht.
-    // Gibt es kein brauchbares Mittagessen, zählt die Pause als normale Mahlzeit.
+    // Die Pause aus Mittag- oder Abendessen wird nicht selbst gezählt: Die Quelle wird für eine Person mehr gekocht.
+    // Gibt es keine brauchbare Quelle, zählt die Pause als normale Mahlzeit.
     const usable = (m) => !m.empty && !m.placeholder && recById.has(m.recipeId);
-    const lunchPlusOne = day.meals.some((m) => m.slot === "mittag" && usable(m)) && day.meals.some((m) => m.fromLunch && usable(m));
+    const plusOne = new Set(
+      ["mittag", "abend"].filter((slot) => day.meals.some((m) => m.slot === slot && usable(m)) && day.meals.some((m) => pauseSource(m) === slot && usable(m)))
+    );
     for (const meal of day.meals) {
-      if (!usable(meal) || (lunchPlusOne && meal.fromLunch)) continue;
-      const extra = lunchPlusOne && meal.slot === "mittag" ? 1 : 0;
+      if (!usable(meal) || plusOne.has(pauseSource(meal))) continue;
+      const extra = plusOne.has(meal.slot) ? 1 : 0;
       add(recById.get(meal.recipeId), meal.factor * (meal.persons + extra));
     }
   }

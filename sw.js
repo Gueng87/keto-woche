@@ -2,7 +2,7 @@
 // Es werden nur Dateien der eigenen Herkunft geladen, nichts wird verschickt.
 // Wichtig: Die App-Dateien kommen zuerst aus dem Cache. Jede Aenderung an einer Datei unter app/
 // (Code oder Daten) wird erst ausgeliefert, wenn CACHE_VERSION erhoeht wird.
-const CACHE_VERSION = "2026-12-05-16";
+const CACHE_VERSION = "2026-12-06-2";
 const PRECACHE = ["./","apple-touch-icon.png","data/ingredients.json","data/recipes.json","icon-512.png","icon.svg","index.html","manifest.webmanifest","src/dates.js","src/main.js","src/model.js","src/nutrition.js","src/plan-factors.js","src/planner.js","src/rules.js","src/shopping.js","src/stale.js","src/state-ops.js","src/storage.js","src/ui.js","styles.css"];
 const CACHE_NAME = `keto-woche-${CACHE_VERSION}`;
 

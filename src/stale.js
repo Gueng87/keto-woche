@@ -1,6 +1,6 @@
 // Plätze, deren Rezept es nach einem Update nicht mehr gibt (stale), neu besetzen.
 import { swapMeal } from "./planner.js";
-import { applyFactors } from "./plan-factors.js";
+import { applyFactors, pauseSource } from "./plan-factors.js";
 import { nutritionIndex } from "./nutrition.js";
 
 const MARK = "\u0000stale"; // swapMeal tauscht nur Plätze mit Rezept; die Marke steht kurz dafür ein
@@ -30,7 +30,7 @@ export function repairStale(plan, ctx) {
 const mealOf = (plan, date, slot) => plan.days.find((d) => d.date === date)?.meals.find((m) => m.slot === slot);
 export const slotRecipeId = (plan, date, slot) => mealOf(plan, date, slot)?.recipeId ?? null;
 
-// «mag ich nicht»: tauscht den Platz; gibt es nichts Neues, wird der Platz leer (samt Pause vom Mittag).
+// «mag ich nicht»: tauscht den Platz; gibt es nichts Neues, wird der Platz leer (samt Pause vom Mittag oder Abend).
 // ctx.dislikes muss die ID schon enthalten.
 export function dislikeSlot(plan, date, slot, ctx) {
   const before = slotRecipeId(plan, date, slot);
@@ -42,8 +42,8 @@ export function dislikeSlot(plan, date, slot, ctx) {
     ...swapped,
     days: swapped.days.map((d) => {
       if (d.date !== date) return d;
-      const follows = slot === "mittag" && d.meals.some((m) => m.slot === "pause" && m.fromLunch);
-      const meals = d.meals.map((m) => (m.slot === slot || (follows && m.slot === "pause" && m.fromLunch) ? empty(m) : m));
+      const follows = d.meals.some((m) => pauseSource(m) === slot);
+      const meals = d.meals.map((m) => (m.slot === slot || (follows && pauseSource(m) === slot) ? empty(m) : m));
       return { ...d, meals: applyFactors(meals, nutr) };
     }),
   };
