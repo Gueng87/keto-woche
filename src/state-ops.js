@@ -123,3 +123,27 @@ export function newBasketProducts(before, after) {
 export function dropPlan(state) {
   return { ...state, plan: null, checked: [] };
 }
+
+// ---- Rezeptliste zum Stöbern ----
+
+const BROWSER_GROUPS = [["hauptgericht", "Hauptgerichte"], ["dessert", "Desserts"], ["snack", "Snacks"]];
+
+// Alle Rezepte ausser Frühstück und Gesperrten, nach Art gruppiert und alphabetisch sortiert.
+// Suche: Teilwort im Rezeptnamen oder in einem Zutatennamen (ohne Gross-/Kleinschreibung).
+// kcal: Grundportion (Faktor 1), ganzzahlig gerundet.
+export function recipeBrowserGroups(recipes, nutr, dislikes, query, ingById = new Map()) {
+  const q = String(query ?? "").trim().toLocaleLowerCase("de-CH");
+  const hit = (r) =>
+    !q ||
+    r.name.toLocaleLowerCase("de-CH").includes(q) ||
+    r.ingredients.some((l) => (ingById.get(l.id)?.name ?? "").toLocaleLowerCase("de-CH").includes(q));
+  const out = [];
+  for (const [kind, label] of BROWSER_GROUPS) {
+    const items = recipes
+      .filter((r) => r.kind === kind && !dislikes.includes(r.id) && nutr.has(r.id) && hit(r))
+      .sort((a, b) => a.name.localeCompare(b.name, "de-CH"))
+      .map((recipe) => ({ recipe, kcal: Math.round(nutr.get(recipe.id).kcal) }));
+    if (items.length) out.push({ kind, title: `${label} (${items.length})`, items });
+  }
+  return out;
+}

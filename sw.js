@@ -5,7 +5,7 @@
 // Coop-Fotos (ohne CORS) fasst der Service Worker nicht an; der HTTP-Cache des Browsers genuegt.
 // Wichtig: Die App-Dateien kommen zuerst aus dem Cache. Jede Aenderung an einer Datei unter app/
 // (Code oder Daten) wird erst ausgeliefert, wenn CACHE_VERSION erhoeht wird.
-const CACHE_VERSION = "2026-12-06-16";
+const CACHE_VERSION = "2026-12-06-20";
 const PRECACHE = ["./","apple-touch-icon.png","data/ingredients.json","data/pause-products.json","data/recipes.json","icon-512.png","icon.svg","index.html","manifest.webmanifest","src/dates.js","src/main.js","src/model.js","src/nutrition.js","src/pause-basket.js","src/pause-ops.js","src/plan-factors.js","src/planner.js","src/rules.js","src/shopping.js","src/stale.js","src/state-ops.js","src/storage.js","src/ui.js","styles.css"];
 const PHOTO_CACHE = "keto-woche-fotos";
 const PHOTO_PREFIX = "https://image.migros.ch/";

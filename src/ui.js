@@ -18,6 +18,7 @@ export function el(tag, props = {}, ...children) {
   for (const [k, v] of Object.entries(props)) {
     if (k === "class") node.className = v;
     else if (k === "onclick") node.addEventListener("click", v);
+    else if (k === "oninput") node.addEventListener("input", v);
     else if (k === "onchange") node.addEventListener("change", v);
     else node.setAttribute(k, v);
   }
@@ -38,13 +39,13 @@ const hasLunch = (day, afterNight) => day.type === "spaet" || day.type === "nach
 
 // ---- Formular ----
 
-function counter(label, value, onChange) {
+function counter(label, value, onChange, min = -Infinity, max = Infinity) {
   return el(
     "div", { class: "zaehler" },
     el("span", { class: "zaehler-name" }, label),
-    el("button", { type: "button", "aria-label": `${label}: eine Person weniger`, onclick: () => onChange(-1) }, "−"),
+    el("button", { type: "button", "aria-label": `${label}: eine Person weniger`, ...(value <= min ? { disabled: "" } : {}), onclick: () => onChange(-1) }, "−"),
     el("span", { class: "zaehler-wert" }, String(value)),
-    el("button", { type: "button", "aria-label": `${label}: eine Person mehr`, onclick: () => onChange(1) }, "+"),
+    el("button", { type: "button", "aria-label": `${label}: eine Person mehr`, ...(value >= max ? { disabled: "" } : {}), onclick: () => onChange(1) }, "+"),
   );
 }
 
@@ -188,6 +189,13 @@ export function renderPlanDay(day, recipesById, handlers) {
 // Unter 50 g ganze Gramm (mindestens 1 g), ab 50 g auf 5 g gerundet.
 const roundAmount = (g) => (g < 50 ? Math.max(1, Math.round(g)) : Math.round(g / 5) * 5);
 
+// «Titel: Rest» (Titel bis 40 Zeichen ohne Punkt und Doppelpunkt, nach dem Doppelpunkt Leerraum und Text) → Titel fett, Doppelpunkt inklusive.
+function stepItem(text) {
+  const m = /^([^.:]{1,40}):\s+(\S[\s\S]*)$/.exec(text);
+  if (!m || !m[1].trim()) return el("li", {}, text);
+  return el("li", {}, el("strong", {}, `${m[1]}:`), m[2]);
+}
+
 export function renderRecipe(recipe, meal, ingById) {
   const mult = meal.persons * meal.factor;
   const box = el("div", { class: "rezept" }, el("h2", {}, recipe.name));
@@ -198,9 +206,43 @@ export function renderRecipe(recipe, meal, ingById) {
     list.append(el("li", {}, `${roundAmount(line.g * mult)} g ${name}`));
   }
   const steps = el("ol", {});
-  for (const s of recipe.steps) steps.append(el("li", {}, s));
+  for (const s of recipe.steps) steps.append(stepItem(s));
+  if (recipe.tools) {
+    box.append(el("h3", {}, "Das brauchst du"), el("ul", { class: "geraete" }, ...recipe.tools.map((t) => el("li", {}, t))));
+  }
   box.append(el("h3", {}, "Zutaten"), list, el("h3", {}, "Schritte"), steps);
   return box;
+}
+
+export const NO_RECIPE_FOUND = "Kein Rezept gefunden.";
+
+// Rezept zum Stöbern: Personen-Stepper (1 bis 8) über dem Rezept; onChange(n) mit begrenztem Wert.
+export function renderBrowserRecipe(recipe, ingById, persons, onChange) {
+  const step = (d) => onChange(Math.min(8, Math.max(1, persons + d)));
+  return el("div", {}, counter("Personen", persons, step, 1, 8), renderRecipe(recipe, { factor: 1, persons }, ingById));
+}
+
+// Rezeptliste mit Suchfeld. getGroups(query) liefert die Gruppen (siehe recipeBrowserGroups).
+export function renderRecipeBrowser(getGroups, onOpen) {
+  const list = el("div", { class: "rezeptliste" });
+  const count = el("p", { class: "info", role: "status" });
+  const fill = (query) => {
+    const groups = getGroups(query);
+    const n = groups.reduce((sum, g) => sum + g.items.length, 0);
+    count.replaceChildren(n === 1 ? "1 Rezept" : `${n} Rezepte`);
+    if (!groups.length) return list.replaceChildren(el("p", { class: "leer" }, NO_RECIPE_FOUND));
+    list.replaceChildren(...groups.flatMap((g) => [
+      el("h2", {}, g.title),
+      ...g.items.map(({ recipe, kcal }) =>
+        el("button", { type: "button", class: "rezept-zeile", onclick: () => onOpen(recipe) },
+          el("span", { class: "rezept-name" }, recipe.name),
+          " ",
+          el("span", { class: "info" }, `${kcal} kcal · ${recipe.minutes} Min.`))),
+    ]));
+  };
+  fill("");
+  const search = el("input", { type: "search", placeholder: "Suchen …", "aria-label": "Rezepte suchen", oninput: (e) => fill(e.target.value) });
+  return el("div", {}, search, count, list);
 }
 
 // ---- Einkauf ----

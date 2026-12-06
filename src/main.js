@@ -8,8 +8,8 @@ import { todayIso } from "./dates.js";
 import { swapBasket, setBasketStore, dislikeProduct } from "./pause-ops.js";
 import { pauseSource } from "./plan-factors.js";
 import { repairStale, dislikeSlot, slotRecipeId } from "./stale.js";
-import { toggleChecked, stepPersons, newestDate, takeSnack, startDays, carryOverDays, setDayTypeAt, nightBeforeOf, shiftStart, stepMealPersons, newMains, newBasketProducts, dropPlan } from "./state-ops.js";
-import { el, renderDayForm, renderPlanDay, renderProductPhoto, renderRecipe, renderShoppingList, renderNumbers, renderSnackIdeas, renderSettings, NO_PLAN, LOAD_FAILED, DATA_BROKEN, PLAN_LOST } from "./ui.js";
+import { recipeBrowserGroups, toggleChecked, stepPersons, newestDate, takeSnack, startDays, carryOverDays, setDayTypeAt, nightBeforeOf, shiftStart, stepMealPersons, newMains, newBasketProducts, dropPlan } from "./state-ops.js";
+import { el, renderDayForm, renderPlanDay, renderProductPhoto, renderRecipe, renderBrowserRecipe, renderRecipeBrowser, renderShoppingList, renderNumbers, renderSnackIdeas, renderSettings, NO_PLAN, LOAD_FAILED, DATA_BROKEN, PLAN_LOST } from "./ui.js";
 
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js").catch(() => {});
@@ -255,7 +255,22 @@ async function start() {
     document.getElementById("einstellungen").replaceChildren(renderSettings(state, handlers, { names: new Map(recipes.map((r) => [r.id, r.name])), products: productsById, dataDate, productsDate }));
   };
 
+  const openBrowserRecipe = (recipe, persons = 1, focusLabel = null) => {
+    const dlg = document.getElementById("dlg-rezept");
+    dlg.replaceChildren(renderBrowserRecipe(recipe, ingById, persons, (n) => openBrowserRecipe(recipe, n, n > persons ? "mehr" : "weniger")), closeButton(dlg));
+    if (!dlg.open) dlg.showModal();
+    if (focusLabel) {
+      // Fokus bleibt am gedrückten Knopf; ist er am Anschlag gesperrt, wandert er zum Gegenknopf.
+      const btn = dlg.querySelector(`.zaehler button[aria-label$="${focusLabel}"]`);
+      (btn && !btn.disabled ? btn : dlg.querySelector(".zaehler button:not([disabled])"))?.focus();
+    }
+  };
+  const renderRecipesView = safe(() => {
+    document.getElementById("rezepte").replaceChildren(renderRecipeBrowser((q) => recipeBrowserGroups(recipes, nutr, state.dislikes, q, ingById), (r) => openBrowserRecipe(r)));
+  });
+
   onShow = (name) => {
+    if (name === "rezepte") renderRecipesView();
     if (name === "einkauf") renderShopping();
     if (name === "einstellungen") renderSettingsView();
   };

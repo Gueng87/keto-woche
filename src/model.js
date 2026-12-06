@@ -74,6 +74,9 @@ function validateRecipe(r, index, byId) {
   if (!Array.isArray(r.steps) || r.steps.length === 0 || r.steps.some((s) => !isText(s))) {
     errors.push(`${label}: steps darf nicht leer sein und muss Texte enthalten`);
   }
+  if (r.tools !== undefined && (!Array.isArray(r.tools) || r.tools.length === 0 || r.tools.some((t) => !isText(t)))) {
+    errors.push(`${label}: tools muss eine nicht-leere Liste von Texten sein`);
+  }
 
   if (r.kind === "hauptgericht") {
     if (!Array.isArray(r.meals) || r.meals.length === 0) {

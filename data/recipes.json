@@ -3,7 +3,7 @@
     "id": "fruehstueck-standard",
     "name": "Standardfrühstück",
     "kind": "fruehstueck",
-    "minutes": 5,
+    "minutes": 10,
     "ingredients": [
       { "id": "sojajoghurt", "g": 200 },
       { "id": "mandeldrink", "g": 22 },
@@ -12,10 +12,16 @@
       { "id": "chiasamen", "g": 15 },
       { "id": "flohsamenschalen", "g": 5 }
     ],
+    "tools": [
+      "Schale",
+      "Löffel",
+      "Schneidebrett",
+      "Scharfes Messer"
+    ],
     "steps": [
-      "Sojajoghurt in eine Schale geben, Mandeldrink und Proteinpulver glatt rühren.",
-      "Chiasamen und Flohsamenschalen einrühren und kurz quellen lassen.",
-      "Baumnüsse grob hacken und darüberstreuen."
+      "Basis: Sojajoghurt in die Schale geben. Mandeldrink und Proteinpulver (Whey Strawberry) dazugeben und mit dem Löffel etwa 1 Minute rühren, bis keine Klümpchen mehr zu sehen sind.",
+      "Quellen: Chiasamen und Flohsamenschalen einrühren. 5 Minuten stehen lassen, damit die Samen quellen und die Masse dicker wird. Danach nochmals kurz umrühren.",
+      "Nüsse: Baumnüsse auf dem Schneidebrett mit dem Messer grob hacken (etwa erbsengross) und über das Frühstück streuen."
     ]
   },
   {
@@ -36,19 +42,33 @@
       { "id": "tomatenpueree", "g": 10 },
       { "id": "rapsoel", "g": 10 }
     ],
+    "tools": [
+      "Grosse Bratpfanne (ca. 28 cm) mit Deckel",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Feine Raffel",
+      "Kochlöffel",
+      "Teller",
+      "Fleischthermometer (optional)",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Poulet in mundgerechte Stücke schneiden. Zwiebel fein hacken, Knoblauch und Ingwer reiben.",
-      "Öl in einer weiten Pfanne erhitzen, Poulet rundum anbraten, salzen und herausnehmen.",
-      "Zwiebel, Knoblauch und Ingwer im Bratfett andünsten. Curry und Tomatenpüree kurz mitrösten.",
-      "Kokosmilch dazugiessen und 5 Minuten köcheln lassen.",
-      "Poulet und Spinat beigeben, 3 Minuten ziehen lassen, bis der Spinat zusammengefallen ist. Mit Salz abschmecken."
+      "Poulet vorbereiten: Die Pouletbrust mit Küchenpapier trockentupfen und in 2–3 cm grosse Stücke schneiden. Beiseitelegen. Rohes Poulet immer separat halten und danach Messer, Brett und Hände gut waschen.",
+      "Gemüse und Gewürze vorbereiten: Zwiebel schälen und fein hacken. Knoblauch schälen und fein hacken oder reiben. Ingwer schälen (mit einem Löffel abschaben geht gut) und fein reiben. Curry und Tomatenpüree in Griffnähe zum Herd stellen, später geht es schnell.",
+      "Poulet anbraten: Öl in die grosse Pfanne geben und auf hoher Hitze (Stufe 7–8 von 9) 1–2 Minuten heiss werden lassen. Die Pouletstücke hineingeben, mit einer Prise Salz würzen und 4 Minuten braten, dabei ab und zu wenden. Sie sind aussen goldgelb, innen noch nicht ganz durch. Das ist richtig, sie garen später fertig. Auf einen Teller geben.",
+      "Zwiebel, Knoblauch und Ingwer dünsten: Hitze auf mittlere Hitze (Stufe 5–6 von 9) zurückdrehen. Zwiebel in dem Bratfett 3 Minuten dünsten, bis sie glasig ist. Knoblauch und Ingwer dazugeben und 30 Sekunden mitdünsten, bis es gut riecht. Nicht dunkel werden lassen, sonst wird es bitter.",
+      "Gewürze rösten: Currypulver und Tomatenpüree dazugeben und 1 Minute unter Rühren mitrösten. So entfaltet das Curry sein Aroma. Es sollte würzig duften und eine dunklere Farbe bekommen.",
+      "Sauce kochen: Kokosmilch dazugiessen und gut umrühren. Dabei die Reste vom Pfannenboden lösen, das gibt Geschmack. Die Sauce bei mittlerer Hitze 5 Minuten leise köcheln lassen, bis sie etwas dicker ist und den Löffel überzieht.",
+      "Poulet garen: Poulet samt Saft vom Teller zurück in die Pfanne geben und 5 Minuten leise köcheln lassen. Das Poulet ist fertig, wenn es innen nicht mehr rosa ist und der Saft klar läuft (Kerntemperatur 72–75 °C). Ein grösseres Stück zum Test aufschneiden.",
+      "Spinat zugeben: Den Blattspinat (falls nötig, vorher waschen und abtropfen lassen) handvoll für handvoll in die Pfanne geben und untermischen. Deckel auflegen und 2–3 Minuten ziehen lassen, bis der Spinat zusammengefallen ist. Mit Salz abschmecken.",
+      "Anrichten: Das Curry in einen tiefen Teller geben. Portion zum Mitnehmen: abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen."
     ]
   },
   {
     "id": "poulet-piccata",
     "name": "Poulet-Piccata mit Peperoni-Tomaten-Gemüse",
     "kind": "hauptgericht",
-    "minutes": 30,
+    "minutes": 35,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -61,19 +81,35 @@
       { "id": "zwiebel", "g": 30 },
       { "id": "oregano", "g": 1 }
     ],
+    "tools": [
+      "Grosse Bratpfanne (ca. 28 cm)",
+      "Mittlere Pfanne (ca. 24 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Raffel (feine Seite)",
+      "Tiefer Teller",
+      "Gabel",
+      "Bratschaufel",
+      "Backpapier",
+      "Fleischklopfer oder kleine schwere Pfanne",
+      "Zweiter Teller"
+    ],
     "steps": [
-      "Pouletbrust quer halbieren, flach klopfen, salzen und pfeffern.",
-      "Ei verquirlen und den Parmesan untermischen. Fleisch darin wenden.",
-      "Die Hälfte des Öls erhitzen, Piccata bei mittlerer Hitze pro Seite 3 bis 4 Minuten goldbraun braten.",
-      "Peperoni in Streifen, Zwiebel in Ringe, Tomaten in Würfel schneiden.",
-      "Restliches Öl erhitzen, Zwiebel und Peperoni 5 Minuten dünsten, Tomaten und Oregano dazugeben und 3 Minuten mitdünsten. Würzen und zur Piccata servieren."
+      "Fleisch flach machen: Pouletbrust aufs Schneidebrett legen, mit einer Hand flach festhalten und mit dem Messer waagrecht (parallel zum Brett) in zwei gleich dicke Scheiben schneiden. Die Scheiben zwischen zwei Lagen Backpapier legen und mit dem Fleischklopfer oder dem Boden einer schweren Pfanne etwa 1 cm dick klopfen. So gart das Fleisch gleichmässig. Beide Seiten salzen und pfeffern.",
+      "Gemüse vorbereiten: Peperoni halbieren, Stielansatz und Kerne entfernen und in 1 cm breite Streifen schneiden. Zwiebeln schälen, halbieren und in dünne Ringe schneiden. Bei den Tomaten den harten Stielansatz herausschneiden und sie in 1 cm grosse Würfel schneiden. Alles bereitstellen.",
+      "Panade: Parmesan auf der feinen Seite der Raffel reiben (falls er nicht schon gerieben ist). Die Eier in den tiefen Teller aufschlagen, mit der Gabel gut verquirlen und den Parmesan untermischen. Das Fleisch darin auf beiden Seiten wenden, bis es rundum bedeckt ist.",
+      "Piccata braten: Die Hälfte des Olivenöls in die grosse Bratpfanne geben und auf mittlerer Hitze (Stufe 5–6 von 9) 1 Minute warm werden lassen. Das Fleisch hineinlegen und pro Seite 3–4 Minuten braten, bis die Panade goldbraun ist. Nicht heisser stellen, sonst verbrennt die Panade, bevor das Fleisch gar ist. Das Fleisch ist fertig, wenn es innen nicht mehr rosa ist und der Saft klar läuft (Kerntemperatur 72–75 °C). Im Zweifel ein Stück anschneiden.",
+      "Warm halten: Die Piccata auf einen Teller legen und mit dem zweiten Teller zudecken.",
+      "Zwiebeln und Peperoni: Das restliche Olivenöl in die mittlere Pfanne geben und auf mittlerer Hitze (Stufe 5–6 von 9) erwärmen. Zwiebeln und Peperoni 5 Minuten dünsten, ab und zu rühren, bis sie weich sind.",
+      "Tomaten: Tomaten und Oregano dazugeben (den Oregano zwischen den Fingern zerreiben, dann duftet er stärker). 3 Minuten mitdünsten, bis die Tomaten weich sind und etwas Saft abgeben. Mit Salz und Pfeffer abschmecken.",
+      "Anrichten: Piccata auf den Teller legen, das Peperoni-Tomaten-Gemüse daneben geben. Portion zum Mitnehmen: abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen."
     ]
   },
   {
     "id": "poulet-rohschinken-bohnen",
     "name": "Pouletbrust im Rohschinkenmantel mit Mozzarella und Bohnen",
     "kind": "hauptgericht",
-    "minutes": 35,
+    "minutes": 45,
     "meals": ["abend"],
     "ingredients": [
       { "id": "pouletbrust", "g": 170 },
@@ -84,19 +120,35 @@
       { "id": "olivenoel", "g": 10 },
       { "id": "knoblauch", "g": 3 }
     ],
+    "tools": [
+      "Ofenfeste Bratpfanne (ca. 26 cm; reicht für 1–2 Pouletbrüste)",
+      "Backblech oder Gratinform (ca. 30 × 20 cm, ab 3 Portionen) mit Backpapier",
+      "Mittelgrosse Pfanne (ca. 24 cm für 1–2 Portionen, ca. 28 cm für 3–4 Portionen)",
+      "Topf (klein für 1–2 Portionen, mittelgross für 3–4 Portionen)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Küchenpapier",
+      "Bratschaufel",
+      "Sieb",
+      "Ofenhandschuh",
+      "Fleischthermometer (nützlich, aber nicht nötig)"
+    ],
     "steps": [
-      "Ofen auf 200 Grad vorheizen. In die Pouletbrust seitlich eine Tasche schneiden und mit Mozzarella füllen.",
-      "Pouletbrust pfeffern und mit dem Rohschinken umwickeln.",
-      "Öl in einer ofenfesten Pfanne erhitzen, Fleisch rundum anbraten und 15 bis 18 Minuten im Ofen fertig garen.",
-      "Bohnen in Salzwasser 8 Minuten knackig kochen und abgiessen.",
-      "Butter schmelzen, Knoblauch fein hacken und kurz darin dünsten, Bohnen darin schwenken."
+      "Ofen und Bohnen vorbereiten: Den Ofen auf 200 °C Ober-/Unterhitze vorheizen (Umluft 180 °C), Einschub in der mittleren Rille. Bei den Bohnen die harten Enden abschneiden und die Bohnen kurz waschen. Den Knoblauch schälen und fein hacken.",
+      "Tasche schneiden: Die Pouletbrust mit Küchenpapier trockentupfen und flach auf das Brett legen. Mit dem scharfen Messer seitlich in die dickste Stelle eine Tasche schneiden, ohne die Brust ganz zu durchschneiden. Die Tasche soll tief sein (etwa 5 cm), aber die Brust darf an den anderen Seiten und oben nicht durchgeschnitten sein.",
+      "Füllen und einwickeln: Den Mozzarella abtropfen lassen, in Streifen schneiden und in die Tasche stecken. Die Brust aussen mit Pfeffer würzen (Salz braucht es nicht, der Rohschinken ist salzig). Die Rohschinkenscheiben leicht überlappend rundum um die Brust wickeln, sodass die Öffnung der Tasche gut verdeckt ist.",
+      "Anbraten: Das Olivenöl in der ofenfesten Pfanne auf mittlerer bis hoher Hitze (Stufe 6–7 von 9) 1 Minute heiss werden lassen. Das Fleisch hineinlegen und von jeder Seite 2 Minuten anbraten, bis der Schinken leicht knusprig ist. Bei 1–2 Portionen passen die Brüste nebeneinander in die Pfanne. Bei 3–4 Portionen brätst du sie in zwei Runden an (zu viel auf einmal kühlt die Pfanne ab, dann kocht der Schinken statt zu braten) und legst sie danach auf das Backblech, ohne dass sie sich berühren. Nur wenden, wenn es sich leicht lösen lässt.",
+      "Im Ofen garen: Bei 1–2 Portionen die Pfanne mit dem Fleisch, bei 3–4 Portionen das Blech mit den angebratenen Brüsten in den heissen Ofen stellen. Die Garzeit beträgt 15–18 Minuten bei 1–2 Portionen und 18–22 Minuten bei 3–4 Portionen (ab 5 Portionen: zwei Bleche, Zeit wie bei 3–4). Prüfe in jedem Fall früh nach. Fertig ist es bei 72–75 °C Kerntemperatur. Ohne Thermometer die Brust an der dicksten Stelle seitlich einschneiden: Das Fleisch muss ganz weiss sein, der Saft klar. Poulet muss ganz durchgegart sein. Den Griff der Pfanne und das heisse Blech nur mit dem Ofenhandschuh anfassen.",
+      "Bohnen kochen: Während das Fleisch im Ofen ist, einen Topf mit Wasser und einer kräftigen Prise Salz aufkochen (bei 3–4 Portionen den mittelgrossen Topf nehmen). Die Bohnen hineingeben und auf mittlerer Hitze (Stufe 5–6 von 9) 8 Minuten kochen. Sie sind richtig, wenn sie noch leicht knacken, aber nicht mehr roh schmecken. Im Sieb abgiessen.",
+      "Bohnen schwenken: Die Butter in der Pfanne auf kleiner bis mittlerer Hitze (Stufe 3–4 von 9) schmelzen. Den Knoblauch 30 Sekunden darin dünsten, er darf nicht braun werden (wird sonst bitter). Die Bohnen dazugeben, 1–2 Minuten schwenken und mit Salz und Pfeffer abschmecken.",
+      "Ruhen und anrichten: Das Fleisch aus dem Ofen nehmen und 3 Minuten ruhen lassen, dann schräg in etwa 2 cm dicke Scheiben schneiden. Mit den Bohnen auf einem Teller anrichten."
     ]
   },
   {
     "id": "poulet-caprese-ofen",
     "name": "Ofen-Poulet Caprese mit Pesto und Rucola",
     "kind": "hauptgericht",
-    "minutes": 30,
+    "minutes": 40,
     "meals": ["mittag", "abend"],
     "ingredients": [
       { "id": "pouletbrust", "g": 170 },
@@ -106,18 +158,31 @@
       { "id": "rucola", "g": 40 },
       { "id": "olivenoel", "g": 10 }
     ],
+    "tools": [
+      "Gratinform (ca. 20 × 15 cm für 1–2 Portionen, ca. 30 × 20 cm für 3–4 Portionen; ab 5 Portionen zwei Formen)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Schüssel",
+      "Kleiner Löffel",
+      "Fleischthermometer (nützlich, nicht nötig)",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Ofen auf 200 Grad vorheizen. Pouletbrust salzen, pfeffern und in eine Gratinform legen.",
-      "Pesto auf dem Fleisch verteilen. Tomaten und Mozzarella in Scheiben schneiden und darauf schichten.",
-      "20 bis 25 Minuten im Ofen backen, bis das Poulet gar ist.",
-      "Rucola mit dem Öl und etwas Salz mischen und dazu servieren."
+      "Ofen: Den Backofen auf 200 °C Ober-/Unterhitze vorheizen (Umluft 180 °C). Den Rost in die mittlere Rille schieben.",
+      "Poulet vorbereiten: Die Pouletbrust mit Küchenpapier trocken tupfen, auf beiden Seiten mit Salz und Pfeffer würzen und in die Gratinform legen (die Stücke dürfen sich nicht berühren). Ist die Brust sehr dick, schneidest du sie waagrecht in der Mitte fast durch und klappst sie auf – so gart sie gleichmässig.",
+      "Pesto: Das Pesto mit dem Löffel auf der Pouletbrust verteilen, sodass die ganze Oberseite bedeckt ist.",
+      "Tomaten und Mozzarella: Die Tomaten waschen und in 5 mm dicke Scheiben schneiden, den Strunk wegwerfen. Den Mozzarella abtropfen lassen und ebenfalls in 5 mm dicke Scheiben schneiden. Tomaten und Mozzarella abwechselnd wie Dachziegel auf das Pesto legen.",
+      "Backen: Die Form in den heissen Ofen schieben und bei 1–2 Portionen 20–25 Minuten, bei 3–4 Portionen 25–30 Minuten backen (ab 5 Portionen zwei Formen, Zeit wie bei 3–4). Prüfe immer zuerst die Garprobe, sie entscheidet. Das Poulet ist gar, wenn der Mozzarella leicht goldbraun ist und die Kerntemperatur 72–75 °C beträgt. Ohne Thermometer: In der dicksten Stelle einschneiden – das Fleisch muss innen ganz weiss sein und der Saft klar, nicht rosa.",
+      "Ruhen lassen: Die Form aus dem Ofen nehmen und das Poulet 3 Minuten ruhen lassen. So bleibt es saftig.",
+      "Rucola: Den Rucola waschen und gut trocken schütteln. In der Schüssel mit dem Olivenöl und einer kleinen Prise Salz mischen – erst kurz vor dem Servieren, sonst fällt er zusammen.",
+      "Anrichten: Das Poulet mit dem Löffel samt Sauce aus der Form auf einen Teller legen und den Rucola danebengeben."
     ]
   },
   {
     "id": "pouletschenkel-ofen-feta",
     "name": "Pouletschenkel mit Peperoni, Oliven und Feta aus dem Ofen",
     "kind": "hauptgericht",
-    "minutes": 45,
+    "minutes": 55,
     "meals": ["abend"],
     "ingredients": [
       { "id": "pouletschenkel", "g": 180 },
@@ -128,11 +193,23 @@
       { "id": "olivenoel", "g": 15 },
       { "id": "oregano", "g": 1 }
     ],
+    "tools": [
+      "Backblech (ca. 30 × 40 cm; ab 5 Portionen zwei Bleche)",
+      "Backpapier",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Grosse Schüssel",
+      "Löffel",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Ofen auf 200 Grad vorheizen.",
-      "Peperoni in breite Streifen, Zwiebel in Schnitze schneiden. Mit Oliven, Öl, Oregano, Salz und Pfeffer auf einem Blech mischen.",
-      "Pouletschenkel salzen und pfeffern und auf das Gemüse legen.",
-      "35 Minuten backen. Feta darüberbröckeln und 5 Minuten weiterbacken."
+      "Ofen: Den Ofen auf 200 °C Ober-/Unterhitze vorheizen (Umluft 180 °C). Das Blech mit Backpapier belegen und in die mittlere Rille schieben (bei mehr als 4 Portionen zwei Bleche, auf der oberen und der mittleren Rille).",
+      "Gemüse schneiden: Peperoni halbieren, Kerngehäuse und Stiel entfernen und in 2 cm breite Streifen schneiden. Zwiebel schälen, in 8 Schnitze (Spalten) schneiden.",
+      "Mischen: Peperoni, Zwiebel und Oliven in die Schüssel geben. Olivenöl, Oregano, eine Prise Salz und Pfeffer dazugeben und mit dem Löffel gut mischen. Alles auf dem Blech verteilen, in einer Schicht. Bei 1–2 Portionen genügt die Hälfte des Blechs, bei 3–4 Portionen wird es fast ganz belegt.",
+      "Poulet vorbereiten: Die Pouletschenkel mit Küchenpapier trocken tupfen, auf beiden Seiten salzen und pfeffern. Mit der Hautseite nach oben auf das Gemüse legen. So wird die Haut knusprig.",
+      "Backen: Bei 1–2 Portionen 35 Minuten backen, bei 3–4 Portionen 40 Minuten (ab 5 Portionen zwei Bleche, nach der Hälfte der Zeit tauschen). Bei vollem Blech nach 20 Minuten das Gemüse einmal wenden. Das Poulet ist gar, wenn die Haut goldbraun ist, der Saft klar ist und es innen nicht mehr rosa ist (Kerntemperatur 72–75 °C).",
+      "Feta: Feta mit den Fingern über das Blech bröckeln und weitere 5 Minuten backen, bis der Feta leicht Farbe annimmt.",
+      "Anrichten: Pouletschenkel mit Gemüse und Feta auf einen Teller geben und den Saft vom Blech darüberlöffeln."
     ]
   },
   {
@@ -151,19 +228,30 @@
       { "id": "butter", "g": 10 },
       { "id": "spinat", "g": 100 }
     ],
+    "tools": [
+      "Grosse Bratpfanne (ca. 28 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Bratschaufel",
+      "Teller",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Poulet in Streifen schneiden, Champignons in Scheiben, Zwiebel fein hacken.",
-      "Die Hälfte der Butter erhitzen, Poulet portionenweise kurz anbraten, salzen und herausnehmen.",
-      "Restliche Butter erhitzen, Zwiebel und Champignons 5 Minuten braten.",
-      "Bouillon und Rahm dazugiessen, 3 Minuten einköcheln lassen. Poulet wieder beigeben und heiss werden lassen.",
-      "Spinat in der Pfanne zusammenfallen lassen oder separat dünsten. Mit Salz und Pfeffer abschmecken."
+      "Poulet vorbereiten: Die Pouletbrust mit Küchenpapier trockentupfen und quer zur Faser in 1 cm dicke Streifen schneiden. Danach Messer, Brett und Hände gut waschen.",
+      "Gemüse vorbereiten: Champignons mit Küchenpapier abreiben (nicht waschen), das trockene Stielende abschneiden und die Pilze in 3–4 mm dünne Scheiben schneiden. Zwiebel schälen und fein hacken. Den Blattspinat falls nötig waschen und abtropfen lassen. Rahm und Bouillon bereitstellen.",
+      "Poulet anbraten: Die grosse Pfanne auf hoher Hitze (Stufe 7–8 von 9) 2 Minuten heiss werden lassen. Die Hälfte der Butter hineingeben. Sobald sie schäumt, die Hälfte der Pouletstreifen verteilen, 1 Minute nicht bewegen, wenden und 1–2 Minuten weiterbraten. Sie sind aussen hellbraun, innen noch leicht rosa. Auf einen Teller geben und salzen. Die zweite Hälfte gleich braten (alles auf einmal: Das Fleisch zieht Wasser und wird zäh).",
+      "Zwiebel und Champignons braten: In derselben Pfanne (nicht ausputzen) die restliche Butter bei mittlerer Hitze (Stufe 5–6 von 9) schmelzen. Zwiebel und Champignons 5 Minuten braten, ab und zu rühren, bis die Pilze zusammenfallen und leicht braun sind.",
+      "Sauce: Bouillon und Rahm dazugiessen. Dabei den braunen Belag vom Pfannenboden lösen, das gibt Geschmack. 3 Minuten leise köcheln lassen, bis die Sauce etwas dicker ist und den Löffel überzieht. Nicht stark kochen, sonst kann der Rahm gerinnen.",
+      "Poulet fertigstellen: Poulet samt Saft vom Teller zurück in die Pfanne geben und 2–3 Minuten in der Sauce garen. Es ist durch, wenn es innen nicht mehr rosa ist und der Saft klar ist (Kerntemperatur 72–75 °C). Mit Salz und Pfeffer abschmecken.",
+      "Spinat: Den Blattspinat handvoll für handvoll in die Pfanne geben und unterheben. 1–2 Minuten ziehen lassen, bis er zusammengefallen ist. Nochmals mit Salz und Pfeffer abschmecken.",
+      "Anrichten: Geschnetzeltes und Spinat zusammen auf einen Teller geben. Portion zum Mitnehmen: abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen."
     ]
   },
   {
     "id": "poulet-avocado-salat",
     "name": "Poulet-Avocado-Salat mit Speck und Ei",
     "kind": "hauptgericht",
-    "minutes": 20,
+    "minutes": 30,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -177,19 +265,32 @@
       { "id": "essig", "g": 10 },
       { "id": "senf", "g": 5 }
     ],
+    "tools": [
+      "Kleiner Topf",
+      "Beschichtete Bratpfanne (ca. 24 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Schüssel (gross)",
+      "Kleine Schüssel",
+      "Schwingbesen oder Gabel",
+      "Küchenpapier",
+      "Kleine Dose für die Sauce"
+    ],
     "steps": [
-      "Ei 9 Minuten hart kochen, abschrecken, schälen und vierteln.",
-      "Pouletbrust salzen und in einer beschichteten Pfanne pro Seite 5 bis 6 Minuten braten, kurz ruhen lassen und in Streifen schneiden.",
-      "Speckwürfeli in derselben Pfanne knusprig braten.",
-      "Lattich in Streifen, Tomaten und Avocado in Würfel schneiden.",
-      "Öl, Essig, Senf, Salz und Pfeffer verrühren und alles mischen. Zum Mitnehmen die Sauce separat einpacken."
+      "Eier kochen: Im kleinen Topf Wasser auf hoher Hitze (Stufe 7–8 von 9) zum Kochen bringen. Die Eier mit einem Löffel vorsichtig hineingleiten lassen, Hitze auf mittel (Stufe 5 von 9) stellen und 9 Minuten kochen. Dann mit kaltem Wasser abschrecken, schälen und vierteln.",
+      "Speck: Die Speckwürfeli in die beschichtete Pfanne geben und auf mittlerer Hitze (Stufe 5 von 9) 4–5 Minuten braten, dabei öfter rühren, bis sie knusprig und goldbraun sind. Mit der Gabel oder einem Löffel auf Küchenpapier abtropfen lassen, das Fett in der Pfanne lassen.",
+      "Poulet braten: Pouletbrust mit Küchenpapier trocken tupfen und auf beiden Seiten salzen. Die Pfanne mit dem Speckfett auf mittlerer Hitze (Stufe 5–6 von 9) 1 Minute heiss werden lassen, das Fleisch hineinlegen und pro Seite 5–6 Minuten braten. Es ist gar, wenn es innen nicht mehr rosa ist und der Saft klar läuft (Kerntemperatur 72–75 °C). Im Zweifel an der dicksten Stelle einschneiden.",
+      "Poulet ruhen lassen: Das Fleisch aufs Schneidebrett legen und 5 Minuten ruhen lassen, so bleibt es saftig. Dann quer in 1 cm breite Streifen schneiden.",
+      "Salat schneiden: Lattich waschen, gut trocken tupfen und in 2 cm breite Streifen schneiden. Bei den Tomaten den Stielansatz herausschneiden und sie in 1,5 cm grosse Würfel schneiden. Die Avocado der Länge nach halbieren, den Kern entfernen, das Fruchtfleisch mit einem Löffel aus der Schale lösen und in 1,5 cm grosse Würfel schneiden. Die Avocado erst jetzt schneiden, sonst wird sie braun.",
+      "Sauce: In der kleinen Schüssel Essig, Senf, eine Prise Salz und Pfeffer verrühren. Dann das Olivenöl in einem dünnen Strahl unter Rühren dazugiessen, bis die Sauce leicht cremig ist.",
+      "Anrichten: Lattich und Tomaten in der grossen Schüssel mit der Sauce mischen. Poulet, Avocado, Speck und Eier darauf verteilen. Portion zum Mitnehmen: Die Sauce separat in eine kleine Dose geben und erst vor dem Essen darüberträufeln. Der Salat wird kalt gegessen und bleibt im Kühlschrank."
     ]
   },
   {
     "id": "poulet-fajita-pfanne",
     "name": "Poulet-Fajita-Pfanne mit Avocado und Sauerrahm",
     "kind": "hauptgericht",
-    "minutes": 25,
+    "minutes": 30,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -202,18 +303,33 @@
       { "id": "saurer-halbrahm", "g": 60 },
       { "id": "avocado", "g": 70 }
     ],
+    "tools": [
+      "Grosse Bratpfanne (ca. 28 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Raffel (feine Seite)",
+      "Bratschaufel",
+      "Kleine Schüssel",
+      "Teller zum Abdecken",
+      "Dose zum Mitnehmen",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Poulet, Peperoni und Zwiebel in Streifen schneiden.",
-      "Öl stark erhitzen, Poulet 4 Minuten anbraten. Peperoni und Zwiebel dazugeben und 5 Minuten mitbraten.",
-      "Mit Paprika, Salz und Pfeffer würzen. Käse darüberreiben und kurz schmelzen lassen.",
-      "Avocado in Würfel schneiden und mit dem sauren Halbrahm dazu servieren."
+      "Gemüse vorbereiten: Die Peperoni halbieren, Stiel und Kerne entfernen und in etwa 1 cm breite Streifen schneiden. Die Zwiebel schälen, halbieren und in dünne Halbringe schneiden. Alles auf einen Teller legen.",
+      "Poulet und Käse vorbereiten: Das Poulet mit Küchenpapier trockentupfen und in etwa 1 cm breite, 5 cm lange Streifen schneiden. Den Gruyère auf der feinen Seite der Raffel reiben und bereitstellen.",
+      "Avocado vorbereiten: Die Avocado der Länge nach rundum bis zum Stein einschneiden, die Hälften drehen und auseinanderziehen. Den Stein entfernen, das Fruchtfleisch mit einem Löffel herauslösen und in 1 cm grosse Würfel schneiden. Zusammen mit dem sauren Halbrahm in eine kleine Schüssel geben, noch nicht mischen.",
+      "Poulet anbraten: Das Rapsöl in die grosse Pfanne geben und auf hoher Hitze (Stufe 7–8 von 9) 1–2 Minuten heiss werden lassen, bis es leicht flimmert. Das Poulet hineingeben und 4 Minuten braten. Nur ab und zu wenden, damit es Farbe bekommt. Nicht zu viel rühren.",
+      "Gemüse dazu: Die Hitze auf mittlere bis hohe Hitze (Stufe 6 von 9) zurückstellen. Peperoni und Zwiebel zum Poulet geben und 5 Minuten mitbraten, oft wenden. Das Gemüse ist richtig, wenn es weich, aber noch leicht bissfest ist und die Zwiebel an den Rändern braun wird.",
+      "Würzen: Die Hitze auf kleine Hitze (Stufe 2–3 von 9) stellen. Paprika, eine Prise Salz und Pfeffer darüberstreuen und 1 Minute unterrühren. Bei zu starker Hitze wird Paprika bitter. Ein Stück Poulet aufschneiden: Es muss innen ganz weiss sein, nicht mehr rosa.",
+      "Käse schmelzen: Den geriebenen Käse darüberstreuen, die Pfanne mit einem Teller abdecken und 1–2 Minuten stehen lassen, bis der Käse geschmolzen ist.",
+      "Anrichten: Die Fajita-Pfanne auf einen Teller geben. Die Avocado mit dem sauren Halbrahm als kühle Beilage daneben legen. Portion zum Mitnehmen: Poulet-Gemüse abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen. Avocado und sauren Halbrahm separat einpacken und erst zum Essen dazugeben."
     ]
   },
   {
     "id": "poulet-erdnuss-spiessli",
     "name": "Poulet-Spiessli mit Erdnusssauce und Gurkensalat",
     "kind": "hauptgericht",
-    "minutes": 30,
+    "minutes": 35,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -227,19 +343,33 @@
       { "id": "sesam", "g": 5 },
       { "id": "rapsoel", "g": 10 }
     ],
+    "tools": [
+      "Holz- oder Metallspiessli",
+      "Bratpfanne (ca. 28 cm)",
+      "Kleine Pfanne (ca. 16 cm)",
+      "Schüssel",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Gurkenhobel oder Sparschäler",
+      "Kochlöffel",
+      "Bratschaufel",
+      "Zitronenpresse oder Gabel",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Poulet in Würfel schneiden und auf Spiessli stecken.",
-      "Erdnussbutter, Kokosmilch, Sojasauce und Zitronensaft in einer kleinen Pfanne glatt rühren und kurz aufkochen.",
-      "Öl erhitzen und die Spiessli rundum 8 bis 10 Minuten braten.",
-      "Gurke in dünne Scheiben hobeln, mit Essig, Salz und Sesam mischen.",
-      "Spiessli mit der Erdnusssauce und dem Gurkensalat servieren."
+      "Poulet vorbereiten: Die Pouletbrust mit Küchenpapier trocken tupfen und in 2–3 cm grosse Würfel schneiden. Die Würfel mit etwas Abstand auf die Spiessli stecken und leicht salzen.",
+      "Gurkensalat: Die Gurke waschen und mit dem Hobel oder Sparschäler in dünne Scheiben schneiden. In der Schüssel mit dem Weissweinessig und einer Prise Salz mischen. Den Sesam darüberstreuen. Zur Seite stellen – die Gurke zieht jetzt durch.",
+      "Spiessli braten: Das Rapsöl in der grossen Pfanne bei mittlerer bis hoher Hitze (Stufe 6–7 von 9) 1 Minute heiss werden lassen. Die Spiessli hineinlegen und 8–10 Minuten braten. Alle 2 Minuten ein Viertel drehen, bis sie rundum goldbraun sind. Fertig, wenn das Fleisch innen ganz weiss ist und der Saft klar läuft, nicht rosa.",
+      "Sauce: Während die Spiessli braten, die Erdnussbutter, die Kokosmilch und die Sojasauce in die kleine Pfanne geben. Ein Schnitz Zitrone darüber auspressen. Auf kleiner Hitze (Stufe 2–3 von 9) mit dem Kochlöffel glatt rühren.",
+      "Sauce aufkochen: Die Sauce unter Rühren 1–2 Minuten leicht aufkochen lassen, bis sie glatt ist und den Löffel überzieht. Ist sie zu dick, einen Schluck Wasser einrühren. Herd ausschalten.",
+      "Anrichten: Die Spiessli auf einen Teller legen, die Erdnusssauce darübergiessen oder daneben geben und den Gurkensalat danebenlegen. Portion zum Mitnehmen: abkühlen lassen, Spiessli, Sauce und Salat in getrennte Dosen geben, im Kühlschrank aufbewahren. Das Poulet in der Mikrowelle 2–3 Minuten erwärmen, den Salat kalt essen."
     ]
   },
   {
     "id": "pouletschenkel-zitrone-spargel",
     "name": "Zitronen-Pouletschenkel mit grünem Spargel",
     "kind": "hauptgericht",
-    "minutes": 35,
+    "minutes": 45,
     "meals": ["abend"],
     "ingredients": [
       { "id": "pouletschenkel", "g": 180 },
@@ -250,18 +380,31 @@
       { "id": "butter", "g": 10 },
       { "id": "parmesan", "g": 15 }
     ],
+    "tools": [
+      "Gratinform (ca. 20 × 25 cm für 1–2 Portionen) oder Backblech (ca. 30 × 40 cm für 3–4 Portionen)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Feine Raffel",
+      "Kleine Pfanne oder kleiner Topf",
+      "Schüssel",
+      "Esslöffel",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Ofen auf 200 Grad vorheizen. Pouletschenkel mit Öl, gehacktem Knoblauch, abgeriebener Zitronenschale, Salz und Pfeffer einreiben.",
-      "In einer Form 25 Minuten im Ofen braten.",
-      "Holzige Enden vom Spargel abschneiden. Spargel nach 15 Minuten neben das Poulet legen und mitbraten.",
-      "Butter schmelzen, mit Zitronensaft mischen und über Poulet und Spargel träufeln. Mit Parmesan bestreuen."
+      "Ofen: Den Ofen auf 200 °C Ober-/Unterhitze vorheizen (Umluft 180 °C), Einschub mittlere Rille.",
+      "Zitrone und Knoblauch: Zitrone heiss waschen und die gelbe Schale fein abreiben (nicht das Weisse darunter, das ist bitter). Zitrone danach halbieren und beiseitelegen. Knoblauch schälen und fein hacken.",
+      "Poulet würzen: Pouletschenkel mit Küchenpapier trocken tupfen. In der Schüssel mit Olivenöl, Knoblauch, Zitronenschale, einer Prise Salz und Pfeffer mischen und von allen Seiten einreiben. Mit der Hautseite nach oben in die Form oder auf das Blech legen. Die Stücke dürfen sich nicht berühren.",
+      "Braten: Bei 1–2 Portionen 25 Minuten, bei 3–4 Portionen 30 Minuten im Ofen braten (ab 5 Portionen zwei Bleche, Zeit wie bei 3–4). Das Poulet ist gar, wenn die Haut goldbraun ist und der Saft klar ist (Kerntemperatur 72–75 °C).",
+      "Spargel: Beim Spargel das untere, holzige Ende (etwa 2–3 cm) abschneiden. Der Spargel kommt für die letzten 10 Minuten dazu: bei 1–2 Portionen nach 15 Minuten, bei 3–4 Portionen nach 20 Minuten. Neben das Poulet legen, mit dem Bratsaft wenden und fertig mitbraten. Dicker Spargel braucht 2–3 Minuten länger. Er ist gar, wenn er sich mit der Gabel leicht einstechen lässt.",
+      "Zitronenbutter: Während der letzten 5 Minuten der Bratzeit die Butter in der kleinen Pfanne auf kleiner Hitze (Stufe 2–3 von 9) schmelzen. Den Saft der halben Zitrone dazupressen und umrühren. Parmesan fein reiben.",
+      "Anrichten: Poulet und Spargel auf einen Teller legen, die Zitronenbutter darüberträufeln und mit dem Parmesan bestreuen."
     ]
   },
   {
     "id": "pouletschenkel-kartoffeln-blech",
     "name": "Pouletschenkel vom Blech mit Kartoffeln und Peperoni",
     "kind": "hauptgericht",
-    "minutes": 50,
+    "minutes": 60,
     "meals": ["abend"],
     "ingredients": [
       { "id": "pouletschenkel", "g": 180 },
@@ -273,19 +416,33 @@
       { "id": "knoblauch", "g": 5 },
       { "id": "saurer-halbrahm", "g": 40 }
     ],
+    "tools": [
+      "Backblech (ca. 40 × 30 cm; ab 3 Portionen zwei Bleche)",
+      "Backpapier (ein Bogen pro Blech)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Grosse Schüssel",
+      "Kleine Schüssel",
+      "Löffel",
+      "Fleischthermometer (optional)",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Ofen auf 200 Grad vorheizen. Kartoffeln ungeschält in Schnitze schneiden.",
-      "Peperoni in Streifen, Zwiebel in Schnitze schneiden, Knoblauch andrücken.",
-      "Alles mit Öl, Paprika, Salz und Pfeffer auf einem Blech mischen. Pouletschenkel darauflegen und ebenfalls würzen.",
-      "40 Minuten backen, bis Poulet und Kartoffeln goldbraun sind.",
-      "Sauren Halbrahm mit Salz und Pfeffer verrühren und dazu servieren."
+      "Ofen vorheizen: Den Backofen auf 200 °C Ober-/Unterhitze vorheizen (Umluft 180 °C). Rost auf die mittlere Rille schieben. Das Blech mit Backpapier belegen (ab 3 Portionen beide Bleche; das zweite Blech kommt auf die obere Rille).",
+      "Kartoffeln vorbereiten: Kartoffeln gut waschen und mit der Schale der Länge nach in Schnitze schneiden, ca. 1,5 cm dick. Je gleichmässiger, desto gleichmässiger garen sie.",
+      "Gemüse vorbereiten: Peperoni halbieren, Kerne und weisse Innenhäute entfernen und in 2 cm breite Streifen schneiden. Zwiebel schälen und in Schnitze schneiden (Zwiebel vierteln, dann nochmals halbieren). Knoblauch schälen und mit der flachen Messerseite andrücken.",
+      "Würzen: Kartoffeln, Peperoni, Zwiebel und Knoblauch in der grossen Schüssel mit der Hälfte des Olivenöls, der Hälfte des Paprikas, einer kräftigen Prise Salz und Pfeffer mischen. Auf dem Blech verteilen (ab 3 Portionen auf beide Bleche verteilen). Es soll nichts übereinanderliegen, sonst wird es weich statt knusprig.",
+      "Poulet vorbereiten: Die Pouletschenkelsteaks mit Küchenpapier trockentupfen. Mit dem restlichen Öl und dem restlichen Paprika einreiben und salzen und pfeffern. Mit der Hautseite nach oben auf das Gemüse legen. Danach Hände gut waschen.",
+      "Backen: Bei 1–2 Portionen das Blech 35–40 Minuten im Ofen backen, bei 3–4 Portionen die zwei Bleche 40–45 Minuten (ab 5 Portionen drei Bleche oder zwei grosse, Zeit wie bei 3–4). Nach der Hälfte der Zeit das Gemüse einmal wenden (das Poulet bleibt liegen) und die beiden Bleche tauschen. Es ist fertig, wenn die Haut goldbraun und knusprig ist, die Kartoffeln beim Einstechen weich sind und das Poulet innen nicht mehr rosa ist (Kerntemperatur 72–75 °C).",
+      "Sauce: Während des Backens den sauren Halbrahm in der kleinen Schüssel mit einer Prise Salz und Pfeffer glatt rühren.",
+      "Anrichten: Poulet, Kartoffeln und Gemüse auf einen Teller geben. Den sauren Halbrahm als Klecks daneben oder darüber geben."
     ]
   },
   {
     "id": "entrecote-kraeuterbutter-bohnen",
     "name": "Entrecôte mit Kräuterbutter und Speckbohnen",
     "kind": "hauptgericht",
-    "minutes": 25,
+    "minutes": 35,
     "meals": ["abend"],
     "ingredients": [
       { "id": "rindsentrecote", "g": 200 },
@@ -296,19 +453,34 @@
       { "id": "speckwuerfeli", "g": 25 },
       { "id": "rapsoel", "g": 10 }
     ],
+    "tools": [
+      "Schwere Bratpfanne (ca. 28 cm)",
+      "Pfanne (ca. 24 cm)",
+      "Mittlerer Topf",
+      "Sieb",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Kleine Schüssel",
+      "Gabel",
+      "Bratzange oder Bratschaufel",
+      "Küchenpapier",
+      "Teller"
+    ],
     "steps": [
-      "Fleisch 30 Minuten vorher aus dem Kühlschrank nehmen.",
-      "Butter weich rühren. Schnittlauch fein schneiden, Knoblauch fein hacken, beides untermischen, salzen und kühl stellen.",
-      "Bohnen in Salzwasser 8 Minuten kochen und abgiessen. Speck in einer Pfanne knusprig braten und die Bohnen darin schwenken.",
-      "Öl in einer Bratpfanne stark erhitzen, Entrecôte pro Seite 2 bis 3 Minuten braten, salzen, pfeffern und 5 Minuten ruhen lassen.",
-      "Mit der Kräuterbutter und den Speckbohnen servieren."
+      "Fleisch vorbereiten: Das Entrecôte und die Butter 30 Minuten vor dem Braten aus dem Kühlschrank nehmen (kaltes Fleisch wird aussen zu dunkel und bleibt innen kalt). Kurz vor dem Braten mit Küchenpapier gut trocken tupfen, nasses Fleisch brät nicht schön.",
+      "Kräuterbutter: Die Butter in der kleinen Schüssel mit der Gabel cremig weich rühren (sie muss dafür Zimmertemperatur haben). Schnittlauch in feine Röllchen schneiden, Knoblauch schälen und sehr fein hacken. Beides untermischen, mit einer Prise Salz würzen und kühl stellen.",
+      "Bohnen kochen: Von den Bohnen die Stielenden abschneiden. Im Topf reichlich Wasser mit einer kräftigen Prise Salz auf hoher Hitze (Stufe 7–8 von 9) aufkochen. Bohnen hineingeben und 8 Minuten kochen, bis sie weich sind, aber noch leicht Biss haben. Im Sieb abgiessen.",
+      "Speckbohnen: Die Speckwürfeli in der kleineren Pfanne auf mittlerer Hitze (Stufe 5 von 9) 4–5 Minuten braten, bis sie knusprig sind. Die Bohnen dazugeben und 2 Minuten im Speckfett schwenken. Mit Pfeffer würzen, Herd ausschalten und zugedeckt warm halten.",
+      "Entrecôte braten: Das Rapsöl in der schweren Pfanne auf hoher Hitze (Stufe 7–8 von 9) 2 Minuten erhitzen, bis es leicht zu rauchen beginnt. Das Fleisch beidseitig salzen, in die Pfanne legen und bei etwa 2–3 cm Dicke pro Seite 2–3 Minuten braten, ohne es zu bewegen. Kerntemperatur saignant 52–54 °C, à point 56–58 °C. Ohne Thermometer: Drückt man mit dem Finger aufs Fleisch, ist saignant weich und federnd, à point leicht fester.",
+      "Ruhen lassen: Das Fleisch pfeffern, auf einen Teller legen und 5 Minuten ruhen lassen. Dabei verteilt sich der Saft, und das Fleisch bleibt saftig beim Anschneiden.",
+      "Anrichten: Das Entrecôte quer in Scheiben schneiden und auf den Teller legen. Die Kräuterbutter in Stücken darauf verteilen, sie schmilzt auf dem warmen Fleisch. Die Speckbohnen daneben geben."
     ]
   },
   {
     "id": "entrecote-pfefferrahm-kartoffeln",
     "name": "Entrecôte an Pfefferrahmsauce mit Ofenkartoffeln",
     "kind": "hauptgericht",
-    "minutes": 40,
+    "minutes": 50,
     "meals": ["abend"],
     "ingredients": [
       { "id": "rindsentrecote", "g": 180 },
@@ -320,19 +492,37 @@
       { "id": "olivenoel", "g": 8 },
       { "id": "essig", "g": 5 }
     ],
+    "tools": [
+      "Backblech mit Backpapier (ab 3 Portionen zwei Bleche)",
+      "Grosse Bratpfanne (ca. 28 cm; für 1–2 Steaks, bei mehr Steaks zwei Runden)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Zange oder Bratschaufel",
+      "Schüssel",
+      "Kleine Schüssel für den Salat",
+      "Pfeffermühle oder Mörser",
+      "Fleischthermometer (nützlich, aber nicht nötig)",
+      "Küchenpapier",
+      "Teller",
+      "Löffel"
+    ],
     "steps": [
-      "Ofen auf 220 Grad vorheizen. Kartoffeln in Schnitze schneiden, mit der Hälfte des Rapsöls und Salz mischen und 30 Minuten backen.",
-      "Restliches Öl stark erhitzen, Entrecôte pro Seite 2 bis 3 Minuten braten, salzen und warm stellen.",
-      "Bratsatz mit Bouillon lösen, Rahm und reichlich grob zerstossenen Pfeffer dazugeben und 3 Minuten einköcheln lassen.",
-      "Nüsslisalat mit Olivenöl, Essig und Salz anmachen.",
-      "Fleisch in Tranchen schneiden und mit Sauce, Kartoffeln und Salat servieren."
+      "Ofen vorheizen: Den Ofen auf 220 °C Ober-/Unterhitze vorheizen (Umluft 200 °C), Einschub in der mittleren Rille. Das Backblech mit Backpapier auslegen (ab 3 Portionen zwei Bleche).",
+      "Kartoffeln vorbereiten: Die Kartoffeln waschen (schälen nicht nötig) und in etwa 1,5 cm dicke Schnitze schneiden. In einer Schüssel mit der Hälfte des Rapsöls und einer kräftigen Prise Salz mischen, bis alle Schnitze glänzen. Mit etwas Platz nebeneinander auf das Blech legen, nichts übereinander (ab 3 Portionen auf zwei Bleche verteilen).",
+      "Kartoffeln backen: Das Blech in den Ofen schieben und bei 1–2 Portionen 30 Minuten, bei 3–4 Portionen 35 Minuten backen (bei zwei Blechen nach der Hälfte der Zeit tauschen). Nach der Hälfte der Zeit die Schnitze wenden. Sie sind fertig, wenn sie aussen goldbraun sind und eine Gabel leicht eindringt.",
+      "Fleisch vorbereiten: Das Entrecôte etwa 15 Minuten vor dem Braten aus dem Kühlschrank nehmen. Mit Küchenpapier gut trockentupfen (nasses Fleisch brät nicht) und beidseitig mit Salz würzen. Eine kräftige Menge Pfeffer grob zerstossen oder mahlen und bereitstellen.",
+      "Fleisch braten: Das restliche Rapsöl in der Pfanne auf hoher Hitze (Stufe 7–8 von 9) 2 Minuten heiss werden lassen, bis es leicht raucht. Das Entrecôte hineinlegen und pro Seite 2–3 Minuten braten, ohne es zu bewegen. In die Pfanne passen zwei Steaks; bei 3–4 Portionen brätst du in zwei Runden, die Pfanne dazwischen kurz wieder heiss werden lassen. Sehr dicke Steaks (über 3 cm) brauchen pro Seite 1–2 Minuten länger, die Kerntemperatur entscheidet. Kerntemperatur: 52–54 °C für saignant (innen rot), 56–58 °C für à point (innen rosa). Ohne Thermometer: Mit dem Finger drücken, es soll federnd nachgeben, nicht weich und nicht fest sein.",
+      "Ruhen lassen: Das Fleisch auf einen Teller legen und 5 Minuten ruhen lassen (die erste Runde wartet hier, bis die zweite fertig ist). So bleibt der Saft im Fleisch. Die Pfanne nicht auswaschen.",
+      "Sauce: In der gleichen Pfanne die Hitze auf mittlere Hitze (Stufe 5 von 9) stellen. Die Bouillon dazugiessen und den braunen Belag vom Pfannenboden lösen (das gibt Geschmack). Den Rahm und den zerstossenen Pfeffer dazugeben und 3 Minuten leicht köcheln lassen, bis die Sauce den Löffel überzieht. Nicht stark kochen. Eventuell mit Salz abschmecken.",
+      "Salat: Den Nüsslisalat waschen, gut trockenschleudern oder auf Küchenpapier trocknen. In der kleinen Schüssel Essig, eine Prise Salz und Olivenöl verrühren. Den Salat erst kurz vor dem Essen daruntermischen, sonst fällt er zusammen.",
+      "Anrichten: Das Fleisch quer zur Faser in Tranchen schneiden, auf dem Teller fächern und die Pfeffersauce darübergeben. Die Ofenkartoffeln und den Nüsslisalat danebenlegen."
     ]
   },
   {
     "id": "rinds-stroganoff",
     "name": "Rindsgeschnetzeltes Stroganoff mit Champignons",
     "kind": "hauptgericht",
-    "minutes": 25,
+    "minutes": 30,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -345,19 +535,31 @@
       { "id": "butter", "g": 15 },
       { "id": "senf", "g": 5 }
     ],
+    "tools": [
+      "Grosse Bratpfanne (ca. 28 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Bratschaufel",
+      "Kochlöffel",
+      "Teller",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Champignons in Scheiben schneiden, Zwiebel fein hacken.",
-      "Die Hälfte der Butter stark erhitzen, Fleisch portionenweise kurz anbraten, salzen und herausnehmen.",
-      "Restliche Butter in die Pfanne geben, Zwiebel und Champignons 5 Minuten braten. Paprika darüberstäuben.",
-      "Sauren Halbrahm, Crème fraîche und Senf einrühren und aufkochen.",
-      "Fleisch zurück in die Sauce geben, nur noch heiss werden lassen und abschmecken."
+      "Champignons: Die Champignons mit Küchenpapier abreiben (nicht waschen), das trockene Stielende abschneiden und die Pilze in 3–4 mm dünne Scheiben schneiden.",
+      "Zwiebeln: Die Zwiebel schälen, halbieren und fein hacken. Alles bereitstellen, denn später geht es schnell: Paprika, Senf, Saurer Halbrahm und Crème fraîche neben den Herd stellen.",
+      "Fleisch vorbereiten: Das Rindsgeschnetzelte mit Küchenpapier trocken tupfen. Nasses Fleisch brät nicht, sondern kocht.",
+      "Fleisch anbraten: Die Pfanne auf hoher Hitze (Stufe 7–8 von 9) 2 Minuten heiss werden lassen. Die Hälfte der Butter hineingeben. Sobald sie schäumt, die Hälfte des Fleisches verteilen und 1 Minute nicht bewegen, wenden und 1 weitere Minute braten. Aussen braun, innen noch leicht rosa ist richtig. Auf den Teller geben und salzen. Die zweite Hälfte gleich braten (alles auf einmal macht das Fleisch zäh).",
+      "Gemüse braten: Die Hitze auf mittel (Stufe 5–6 von 9) stellen. Die restliche Butter in die gleiche Pfanne geben (nicht ausputzen, der braune Belag gibt Geschmack). Zwiebel und Champignons 5 Minuten braten, ab und zu rühren, bis die Pilze zusammenfallen und leicht braun sind. Den Paprika darüberstäuben und 30 Sekunden mitrühren.",
+      "Sauce: Saurer Halbrahm, Crème fraîche und Senf einrühren. Dabei den braunen Belag vom Pfannenboden lösen. Auf kleiner Hitze (Stufe 2–3 von 9) 2–3 Minuten leicht köcheln lassen, bis die Sauce den Löffel überzieht. Nicht stark kochen, sonst kann die Sauce gerinnen.",
+      "Fertigstellen: Das Fleisch samt Saft vom Teller zurück in die Pfanne geben und nur 1 Minute erwärmen – nicht mehr kochen, sonst wird es zäh. Mit Salz und Pfeffer abschmecken.",
+      "Anrichten: Das Stroganoff auf einen tiefen Teller geben. Portion zum Mitnehmen: abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen."
     ]
   },
   {
     "id": "rind-peperoni-pfanne",
     "name": "Rindfleisch-Peperoni-Pfanne mit Ingwer und Sesam",
     "kind": "hauptgericht",
-    "minutes": 25,
+    "minutes": 30,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -371,19 +573,32 @@
       { "id": "sesam", "g": 15 },
       { "id": "rapsoel", "g": 25 }
     ],
+    "tools": [
+      "Grosse Bratpfanne (ca. 28 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Bratschaufel",
+      "Teller",
+      "Schüssel",
+      "Dose für die Portion zum Mitnehmen",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Peperoni in Streifen, Champignons in Scheiben, Zwiebel in Schnitze schneiden. Ingwer und Knoblauch fein hacken.",
-      "Sesam in einer trockenen Pfanne hellbraun rösten und beiseitestellen.",
-      "Die Hälfte des Öls sehr heiss werden lassen, Fleisch 2 Minuten scharf anbraten und herausnehmen.",
-      "Restliches Öl erhitzen, Gemüse, Ingwer und Knoblauch 4 Minuten unter Rühren braten.",
-      "Fleisch und Sojasauce dazugeben, alles gut mischen und mit Sesam bestreuen."
+      "Gemüse vorbereiten: Peperoni halbieren, Kerngehäuse entfernen und in 1 cm breite Streifen schneiden. Champignons mit Küchenpapier abreiben und in 3–4 mm dünne Scheiben schneiden. Zwiebel schälen und in Schnitze (Spalten) schneiden.",
+      "Gewürze vorbereiten: Ingwer schälen (am besten mit einem Löffelrand abkratzen) und fein hacken. Knoblauch schälen und fein hacken. Beides zusammen in ein Schälchen geben und bereitstellen. Fleisch mit Küchenpapier trocken tupfen.",
+      "Sesam rösten: Sesam in der trockenen Pfanne auf mittlerer Hitze (Stufe 5–6 von 9) 2–3 Minuten rösten, dabei laufend schwenken, bis er hellbraun duftet. Sofort auf einen Teller geben, sonst verbrennt er.",
+      "Fleisch anbraten: Die Hälfte des Rapsöls in die Pfanne geben und auf hoher Hitze (Stufe 7–8 von 9) 2 Minuten heiss werden lassen. Die Hälfte des Fleisches verteilen, 1 Minute nicht bewegen, wenden und 1 weitere Minute braten. Auf einen Teller geben. Die zweite Hälfte gleich braten. (Nicht alles auf einmal: Sonst zieht das Fleisch Wasser und wird zäh.)",
+      "Gemüse braten: Restliches Rapsöl in die Pfanne geben, Hitze auf mittel bis hoch (Stufe 6–7 von 9) stellen. Zwiebel, Peperoni und Champignons 4 Minuten unter Rühren braten, bis die Champignons zusammenfallen und leicht braun sind. Ingwer und Knoblauch dazugeben und 1 Minute mitbraten.",
+      "Fertigstellen: Fleisch samt Saft zurück in die Pfanne geben, Sojasauce dazugiessen und nur 1 Minute durchmischen – nicht länger kochen, sonst wird das Fleisch zäh. Das Fleisch ist jetzt innen nicht mehr roh. Mit Pfeffer abschmecken (Salz ist kaum nötig, die Sojasauce ist salzig).",
+      "Anrichten: Auf einen Teller geben und den Sesam darüberstreuen.",
+      "Zum Mitnehmen: Portion abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen. Sesam erst nach dem Erwärmen darüberstreuen."
     ]
   },
   {
     "id": "rindsgulasch",
     "name": "Rindsgulasch mit Peperoni und Sauerrahm",
     "kind": "hauptgericht",
-    "minutes": 120,
+    "minutes": 130,
     "meals": ["abend"],
     "takeaway": true,
     "ingredients": [
@@ -397,12 +612,23 @@
       { "id": "saurer-halbrahm", "g": 60 },
       { "id": "butter", "g": 10 }
     ],
+    "tools": [
+      "Schmortopf oder grosse Pfanne mit Deckel (ca. 24 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Kochlöffel",
+      "Teller",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Fleisch in Würfel schneiden, Zwiebel fein hacken, Peperoni in Streifen schneiden.",
-      "Öl in einem Schmortopf erhitzen, Fleisch portionenweise kräftig anbraten und herausnehmen.",
-      "Butter in den Topf geben, Zwiebel andünsten. Paprika kurz mitrösten.",
-      "Fleisch, Pelati und Bouillon dazugeben, zugedeckt bei kleiner Hitze 90 Minuten schmoren.",
-      "Peperoni 15 Minuten vor Schluss dazugeben. Abschmecken und mit saurem Halbrahm servieren."
+      "Fleisch vorbereiten: Das Rindsvoressen mit Küchenpapier gut trockentupfen (sonst bräunt es nicht) und in ca. 2–3 cm grosse Würfel schneiden. Eine kräftige Prise Salz darübergeben.",
+      "Gemüse vorbereiten: Zwiebel schälen und fein hacken. Peperoni halbieren, Kerne und weisse Innenhäute entfernen und in 2 cm breite Streifen schneiden. Beiseitelegen, die Peperoni kommen erst später dazu.",
+      "Fleisch anbraten: Öl in den Topf geben und auf hoher Hitze (Stufe 7–8 von 9) 2 Minuten heiss werden lassen. Die Hälfte der Fleischwürfel verteilen und 2 Minuten nicht bewegen, dann wenden und rundum 3–4 Minuten braun anbraten. Auf einen Teller geben. Die zweite Hälfte gleich braten (alles auf einmal: Das Fleisch kocht dann im eigenen Saft und wird nicht braun).",
+      "Zwiebel dünsten: Hitze auf mittel (Stufe 5–6 von 9) zurückdrehen. Butter in den Topf geben. Zwiebel 4 Minuten dünsten, bis sie glasig und leicht goldgelb ist. Paprikapulver dazugeben und nur 30 Sekunden unter Rühren mitrösten (verbrennt es, wird es bitter).",
+      "Schmoren ansetzen: Rasch die Bouillon dazugiessen und den braunen Belag vom Topfboden lösen. Fleisch samt Saft vom Teller, die gehackten Tomaten und eine Prise Pfeffer dazugeben. Aufkochen lassen.",
+      "Schmoren: Deckel auflegen, Hitze auf kleine Hitze (Stufe 2–3 von 9) stellen. Das Gulasch soll nur leise blubbern. 75 Minuten schmoren, dabei alle 20 Minuten umrühren. Wird es trocken, einen Schluck Wasser dazugeben.",
+      "Peperoni zugeben: Die Peperonistreifen unterrühren und weitere 15 Minuten zugedeckt schmoren. Das Fleisch ist fertig, wenn es sich mit einer Gabel leicht zerdrücken lässt. Wenn nicht, noch 10–15 Minuten länger schmoren. Mit Salz und Pfeffer abschmecken.",
+      "Anrichten: Gulasch in einen tiefen Teller geben und den sauren Halbrahm als Klecks daraufgeben. Portion zum Mitnehmen: abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen. Den sauren Halbrahm separat einpacken."
     ]
   },
   {
@@ -421,18 +647,29 @@
       { "id": "mayonnaise", "g": 15 },
       { "id": "senf", "g": 5 }
     ],
+    "tools": [
+      "Bratpfanne mit Deckel (ca. 24 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Kleine Schüssel",
+      "Bratschaufel",
+      "Küchenpapier",
+      "Teller"
+    ],
     "steps": [
-      "Hackfleisch mit Salz und Pfeffer würzen und zu einem flachen Burger formen.",
-      "In einer heissen Pfanne pro Seite 3 bis 4 Minuten braten. Käse darauflegen und zugedeckt schmelzen lassen.",
-      "Tomaten, Gurke und Zwiebel in Scheiben schneiden. Mayonnaise und Senf verrühren.",
-      "Grosse Eisbergsalatblätter als Brötchen nutzen: Burger, Sauce und Gemüse darauf verteilen und einwickeln."
+      "Salat und Gemüse vorbereiten: Vom Eisbergsalat den Strunk abschneiden und 2 grosse, ganze Blätter vorsichtig ablösen. Waschen und gut trocken tupfen. Tomaten (Stielansatz herausschneiden) in 5 mm dicke Scheiben schneiden, Gurke in 3 mm dünne Scheiben. Zwiebeln schälen und in dünne Ringe schneiden. Den Gruyère in dünne Scheiben schneiden.",
+      "Sauce: Mayonnaise und Senf in der kleinen Schüssel glatt verrühren.",
+      "Burger formen: Das Hackfleisch mit einer Prise Salz und Pfeffer mit den Händen kurz vermischen, nicht kneten. Zu einem flachen Burger von etwa 2 cm Dicke formen und in der Mitte mit dem Daumen leicht eindrücken, so wölbt er sich beim Braten nicht.",
+      "Burger braten: Die Pfanne auf mittlerer bis hoher Hitze (Stufe 6–7 von 9) 2 Minuten heiss werden lassen. Den Burger hineinlegen und pro Seite 3–4 Minuten braten, nicht drücken. Hackfleisch muss ganz durchgegart sein: innen nicht mehr rosa, der Saft klar (Kerntemperatur 71 °C).",
+      "Käse schmelzen: Hitze auf klein (Stufe 2–3 von 9) stellen, den Käse auf den Burger legen und die Pfanne zudecken. 1 Minute warten, bis der Käse geschmolzen ist.",
+      "Anrichten: Ein Salatblatt als Unterlage auf den Teller legen, etwas Sauce daraufstreichen, Tomaten, Gurke und Zwiebeln darauf verteilen und den Burger daraufsetzen. Mit etwas Sauce abschliessen, das zweite Salatblatt darüberlegen und alles mit den Händen zusammenfalten."
     ]
   },
   {
     "id": "moussaka",
     "name": "Auberginen-Moussaka mit Hackfleisch",
     "kind": "hauptgericht",
-    "minutes": 80,
+    "minutes": 100,
     "meals": ["abend"],
     "takeaway": true,
     "ingredients": [
@@ -447,12 +684,31 @@
       { "id": "rahmquark", "g": 60 },
       { "id": "parmesan", "g": 20 }
     ],
+    "tools": [
+      "Backblech mit Backpapier (ab 3 Portionen zwei Bleche)",
+      "Gratinform (ca. 20 × 20 cm für 1–2 Portionen, ca. 30 × 20 cm für 3–4 Portionen; ab 5 Portionen zwei Formen)",
+      "Grosse Bratpfanne (ca. 28 cm für 1–2 Portionen, ca. 32 cm für 3–4 Portionen)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Pinsel (Backpinsel)",
+      "Bratschaufel",
+      "Schüssel",
+      "Schwingbesen",
+      "Raffel (feine Seite)",
+      "Ofenhandschuh",
+      "Dose zum Mitnehmen"
+    ],
     "steps": [
-      "Ofen auf 220 Grad vorheizen. Auberginen in 1 cm dicke Scheiben schneiden, auf ein Blech legen, mit Öl bepinseln, salzen und 15 Minuten backen.",
-      "Zwiebel hacken, mit dem Hackfleisch krümelig anbraten. Tomatenpüree, Pelati und Zimt dazugeben, salzen und 10 Minuten köcheln lassen.",
-      "Ei, Rahmquark und die Hälfte des Parmesans verrühren.",
-      "Auberginen und Hackfleisch abwechselnd in eine Form schichten, Quarkmasse darüber verteilen und mit restlichem Parmesan bestreuen.",
-      "Ofen auf 180 Grad zurückschalten und 35 Minuten backen. 10 Minuten ruhen lassen."
+      "Ofen vorheizen: Den Ofen auf 220 °C Ober-/Unterhitze vorheizen (Umluft 200 °C), Einschub in der mittleren Rille. Das Blech mit Backpapier auslegen.",
+      "Auberginen vorbereiten: Die Aubergine waschen, Stielansatz abschneiden und in 1 cm dicke Scheiben schneiden. Nebeneinander auf das Blech legen (ab 3 Portionen auf zwei Bleche verteilen), mit der Hälfte des Olivenöls bepinseln und salzen. Wenden, andere Seite ebenfalls bepinseln und salzen.",
+      "Auberginen backen: 15–20 Minuten im Ofen backen, nach der Hälfte der Zeit wenden (zwei Bleche dabei auch tauschen). Sie sind fertig, wenn sie weich und goldbraun sind. Dann aus dem Ofen nehmen. Den Ofen noch nicht ausschalten.",
+      "Rest vorbereiten: Die Zwiebel schälen, halbieren und fein hacken. Den Parmesan auf der feinen Seite der Raffel reiben und in zwei gleich grosse Hälften teilen.",
+      "Hackfleisch anbraten: Das restliche Olivenöl in der grossen Pfanne auf mittlerer bis hoher Hitze (Stufe 6–7 von 9) heiss werden lassen. Die Zwiebel 2 Minuten andünsten, dann das Hackfleisch dazugeben. Mit der Bratschaufel zerdrücken und bei 1–2 Portionen 5–6 Minuten, bei 3–4 Portionen 7–8 Minuten braten (bei kleiner Pfanne in zwei Runden), bis es krümelig, braun und innen nicht mehr rosa ist. Hackfleisch muss ganz durchgegart sein.",
+      "Sauce: Das Tomatenpüree und eine kleine Prise Zimt unterrühren und 1 Minute mitbraten. Die gehackten Tomaten dazugeben, mit Salz und Pfeffer würzen und auf mittlerer Hitze (Stufe 5 von 9) 10 Minuten köcheln lassen. Sie ist richtig, wenn kaum mehr Flüssigkeit im Pfannenboden steht.",
+      "Quarkmasse: Das Ei in der Schüssel mit dem Schwingbesen verquirlen. Rahmquark, die Hälfte des Parmesans, eine Prise Salz und Pfeffer dazugeben und glatt rühren.",
+      "Schichten: Die Hälfte der Auberginen in die Gratinform legen, die Hälfte der Hackfleischsauce darauf verteilen. Das Ganze wiederholen. Zuoberst die Quarkmasse gleichmässig verstreichen und den restlichen Parmesan darüberstreuen.",
+      "Backen: Den Ofen auf 180 °C Ober-/Unterhitze zurückschalten (Umluft 160 °C). Die Form in die mittlere Rille stellen und bei 1–2 Portionen 35 Minuten, bei 3–4 Portionen 40–45 Minuten backen (ab 5 Portionen zwei Formen, Zeit wie bei 3–4). Fertig ist es, wenn die Oberfläche goldbraun ist und die Quarkmasse fest. Mit dem Ofenhandschuh herausnehmen.",
+      "Ruhen und anrichten: 10 Minuten ruhen lassen, damit es sich schneiden lässt. Portion zum Mitnehmen: abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen."
     ]
   },
   {
@@ -473,19 +729,32 @@
       { "id": "rapsoel", "g": 10 },
       { "id": "saurer-halbrahm", "g": 50 }
     ],
+    "tools": [
+      "Grosser Topf oder tiefe Bratpfanne (ca. 24 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Kochlöffel",
+      "Dosenöffner",
+      "Sieb",
+      "Teller",
+      "Suppenlöffel"
+    ],
     "steps": [
-      "Zwiebel hacken, Peperoni in Würfel schneiden.",
-      "Öl erhitzen, Hackfleisch krümelig anbraten. Zwiebel und Peperoni 3 Minuten mitbraten.",
-      "Tomatenpüree und Paprika einrühren, Pelati dazugeben. Nach Belieben mit Chilipulver schärfen.",
-      "15 Minuten köcheln lassen, Mais in den letzten 5 Minuten beigeben. Salzen.",
-      "Mit einem Löffel saurem Halbrahm servieren."
+      "Gemüse vorbereiten: Die Zwiebel schälen, halbieren und fein hacken. Die Peperoni halbieren, Kerne und weisse Innenhaut entfernen und das Fleisch in 1 cm grosse Würfel schneiden.",
+      "Dosen: Den Mais im Sieb abtropfen lassen. Die Dose mit den gehackten Tomaten öffnen und bereitstellen.",
+      "Hackfleisch anbraten: Das Rapsöl im Topf auf hoher Hitze (Stufe 7–8 von 9) 1 Minute heiss werden lassen. Das Hackfleisch hineingeben und mit dem Kochlöffel zerdrücken. 5–6 Minuten braten, bis es krümelig und braun ist und innen nirgends mehr rosa. Das Hackfleisch muss ganz durchgegart sein.",
+      "Gemüse mitbraten: Die Hitze auf mittel (Stufe 5–6 von 9) zurückdrehen. Zwiebel und Peperoni zum Fleisch geben und 3 Minuten mitbraten, bis die Zwiebel glasig ist. Ab und zu rühren.",
+      "Würzen: Tomatenpüree und Paprika einrühren und 1 Minute mitbraten. Das Püree wird dabei dunkler und riecht kräftiger, das gibt Geschmack. Dann die gehackten Tomaten dazugiessen und gut umrühren.",
+      "Köcheln: Auf kleine Hitze (Stufe 2–3 von 9) stellen und 10 Minuten leicht köcheln lassen. Ab und zu umrühren. Ist das Chili zu dick, einen Schluck Wasser dazugeben.",
+      "Mais: Den Mais dazugeben und weitere 5 Minuten köcheln lassen. Mit Salz und Pfeffer abschmecken.",
+      "Anrichten: Das Chili in einen tiefen Teller geben und einen Löffel Saurer Halbrahm in die Mitte setzen. Portion zum Mitnehmen: abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen. Den Saurer Halbrahm erst danach darübergeben."
     ]
   },
   {
     "id": "hackbaellchen-tomatensauce",
     "name": "Hackbällchen in Tomatensauce mit Mozzarella",
     "kind": "hauptgericht",
-    "minutes": 35,
+    "minutes": 40,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -499,18 +768,33 @@
       { "id": "mozzarella", "g": 50 },
       { "id": "basilikum", "g": 5 }
     ],
+    "tools": [
+      "Grosse Bratpfanne mit Deckel (ca. 28 cm)",
+      "Schüssel",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Feine Raffel",
+      "Gabel",
+      "Bratschaufel",
+      "Dose für die Portion zum Mitnehmen"
+    ],
     "steps": [
-      "Hackfleisch mit Ei, Parmesan, Salz und Pfeffer mischen und baumnussgrosse Bällchen formen.",
-      "Öl in einer weiten Pfanne erhitzen und die Bällchen rundum anbraten.",
-      "Zwiebel und Knoblauch hacken, kurz mitdünsten. Pelati dazugeben und zugedeckt 15 Minuten köcheln lassen.",
-      "Mozzarella in Stücke zupfen, auf die Bällchen legen und zugedeckt schmelzen lassen. Mit Basilikum bestreuen."
+      "Vorbereiten: Zwiebel schälen und fein hacken. Knoblauch schälen und fein hacken. Parmesan fein reiben. Basilikumblätter abzupfen. Mozzarella abtropfen lassen und in Scheiben schneiden.",
+      "Hackmasse: Hackfleisch, Eier, Parmesan, eine Prise Salz und Pfeffer in die Schüssel geben und mit sauberen Händen 1 Minute kneten, bis alles gleichmässig vermischt ist. Nicht länger kneten, sonst werden die Bällchen fest.",
+      "Bällchen formen: Hände kurz mit Wasser anfeuchten (dann klebt es weniger) und aus der Masse baumnussgrosse Bällchen (ca. 3 cm Durchmesser) rollen.",
+      "Anbraten: Olivenöl in der Pfanne auf mittlerer bis hoher Hitze (Stufe 6–7 von 9) 1 Minute heiss werden lassen. Bällchen hineinlegen und 5–6 Minuten braten, ab und zu vorsichtig drehen, bis sie rundum braun sind. Sie müssen innen noch nicht gar sein.",
+      "Sauce: Hitze auf mittel (Stufe 5 von 9) zurückstellen. Zwiebel und Knoblauch zu den Bällchen geben und 2 Minuten mitdünsten, bis die Zwiebel glasig ist. Gehackte Tomaten dazugiessen, eine Prise Salz zugeben und umrühren.",
+      "Köcheln: Deckel auflegen, Hitze auf klein (Stufe 2–3 von 9) stellen und 15 Minuten leise köcheln lassen. Zwischendurch einmal umrühren. Hackfleisch muss ganz durchgegart sein: Ein aufgeschnittenes Bällchen ist innen nicht mehr rosa.",
+      "Mozzarella: Die Mozzarellascheiben auf die Bällchen legen, Deckel wieder auflegen und 2–3 Minuten schmelzen lassen, bis der Käse weich ist. Mit Pfeffer abschmecken.",
+      "Anrichten: Auf einen Teller geben und Basilikum darüberstreuen.",
+      "Zum Mitnehmen: Portion abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen."
     ]
   },
   {
     "id": "gefuellte-peperoni",
     "name": "Gefüllte Peperoni mit Hackfleisch und Feta",
     "kind": "hauptgericht",
-    "minutes": 50,
+    "minutes": 60,
     "meals": ["abend"],
     "ingredients": [
       { "id": "peperoni", "g": 160 },
@@ -522,12 +806,25 @@
       { "id": "oregano", "g": 1 },
       { "id": "gruyere", "g": 15 }
     ],
+    "tools": [
+      "Gratinform (ca. 25 × 20 cm für 1–2 Portionen, ca. 30 × 40 cm oder zwei Formen für 3–4 Portionen)",
+      "Bratpfanne (ca. 24 cm für 1–2 Portionen, ca. 28 cm für 3–4 Portionen)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Raffel",
+      "Bratschaufel",
+      "Kochlöffel",
+      "Teelöffel"
+    ],
     "steps": [
-      "Ofen auf 200 Grad vorheizen. Peperoni längs halbieren und entkernen.",
-      "Zwiebel hacken und im Öl andünsten. Hackfleisch dazugeben und krümelig braten.",
-      "Pelati und Oregano dazugeben, 5 Minuten köcheln lassen, salzen und pfeffern. Feta darunterbröckeln.",
-      "Peperonihälften in eine Form legen, mit der Masse füllen und mit Käse bestreuen.",
-      "25 bis 30 Minuten backen."
+      "Ofen und Peperoni vorbereiten: Den Backofen auf 200 °C Ober-/Unterhitze vorheizen (Umluft 180 °C), Rost auf die mittlere Rille. Peperoni waschen, längs halbieren (den Stiel dranlassen, das hält die Hälfte schön zusammen) und Kerne und weisse Innenhäute entfernen. Die Hälften in die Gratinform legen, Schnittfläche nach oben. Sie sollen dicht, aber ohne Quetschen nebeneinander stehen.",
+      "Rest vorbereiten: Zwiebel schälen und fein hacken. Gruyère auf der Raffel fein reiben. Feta bereitstellen, er wird später mit den Fingern zerbröckelt.",
+      "Zwiebel dünsten: Olivenöl in der Pfanne auf mittlerer Hitze (Stufe 5–6 von 9) erwärmen. Zwiebel 3 Minuten dünsten, bis sie glasig ist.",
+      "Hackfleisch braten: Hitze auf hoch (Stufe 7–8 von 9) stellen. Das Rindshackfleisch dazugeben und mit der Bratschaufel in kleine Krümel zerdrücken. bei 1–2 Portionen 5–6 Minuten, bei 3–4 Portionen 7–8 Minuten braten (nach Bedarf in zwei Runden), bis es braun ist und nirgends mehr rosa. Hackfleisch muss ganz durchgegart sein.",
+      "Füllung: Hitze auf mittel zurückdrehen. Gehackte Tomaten und Oregano dazugeben und 5 Minuten köcheln lassen, bis die Masse dick ist und kaum noch Flüssigkeit sichtbar ist. Mit Salz und Pfeffer abschmecken. Pfanne von der Platte nehmen und den Feta darunterbröckeln.",
+      "Füllen: Die Peperonihälften mit der Masse füllen, mit dem Teelöffel gut andrücken, sie darf gern hoch aufgehäuft sein. Den geriebenen Gruyère darüberstreuen.",
+      "Backen: Gratinform auf die mittlere Rille schieben und bei 1–2 Portionen 25–30 Minuten, bei 3–4 Portionen 30–35 Minuten backen (ab 5 Portionen zwei Formen, Zeit wie bei 3–4). Fertig ist es, wenn die Peperoni weich sind (mit einer Gabel in den Rand stechen) und der Käse goldbraun ist.",
+      "Anrichten: Kurz 3 Minuten abkühlen lassen (der Käse ist sehr heiss) und mit der Bratschaufel auf einen Teller heben."
     ]
   },
   {
@@ -546,12 +843,22 @@
       { "id": "gruyere", "g": 20 },
       { "id": "rapsoel", "g": 5 }
     ],
+    "tools": [
+      "Grosser Topf (ca. 3 Liter)",
+      "Kochlöffel",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Raffel",
+      "Schüssel"
+    ],
     "steps": [
-      "Lauch längs halbieren, waschen und in feine Ringe schneiden.",
-      "Öl in einem Topf erhitzen, Hackfleisch krümelig anbraten und salzen.",
-      "Lauch dazugeben und 5 Minuten mitdünsten.",
-      "Bouillon dazugiessen und 10 Minuten köcheln lassen.",
-      "Frischkäse, Rahm und geriebenen Gruyère einrühren, bis alles geschmolzen ist. Mit Pfeffer und Muskat abschmecken."
+      "Lauch vorbereiten: Vom Lauch die Wurzel und die dunkelgrünen, harten Spitzen abschneiden. Die Stange der Länge nach halbieren und unter fliessendem Wasser gut waschen, dabei die Schichten leicht auseinanderziehen, denn dazwischen steckt oft Sand. Dann in 5 mm dünne Ringe schneiden.",
+      "Käse reiben: Den Gruyère auf der groben Seite der Raffel in eine Schüssel reiben. Frischkäse, Rahm und Bouillon bereitstellen.",
+      "Hackfleisch anbraten: Den Topf auf mittlerer bis hoher Hitze (Stufe 6–7 von 9) 1 Minute heiss werden lassen, das Rapsöl hineingeben und das Hackfleisch dazugeben. 5 Minuten braten und mit dem Kochlöffel zerdrücken, bis es krümelig ist und nicht mehr rosa. Mit einer Prise Salz würzen.",
+      "Lauch dünsten: Hitze auf mittel (Stufe 5 von 9) zurückdrehen, den Lauch zum Fleisch geben und 5 Minuten mitdünsten, dabei ab und zu rühren, bis er zusammengefallen und weich ist.",
+      "Köcheln: Die Bouillon dazugiessen und aufkochen lassen. Dann auf kleine Hitze (Stufe 2–3 von 9) zurückschalten und 10 Minuten leise köcheln lassen, ohne Deckel.",
+      "Käse einrühren: Frischkäse, Rahm und den geriebenen Gruyère einrühren und 2–3 Minuten rühren, bis alles geschmolzen und die Suppe cremig ist. Nicht mehr aufkochen lassen, sonst wird der Käse körnig. Mit Pfeffer und nach Bedarf Salz abschmecken (die Bouillon ist schon salzig, darum erst probieren).",
+      "Anrichten: Die Suppe in eine tiefe Schale schöpfen. Portion zum Mitnehmen: abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen."
     ]
   },
   {
@@ -572,18 +879,29 @@
       { "id": "gruyere", "g": 20 },
       { "id": "saurer-halbrahm", "g": 40 }
     ],
+    "tools": [
+      "Mittelgrosse Bratpfanne (ca. 24 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Raffel (feine Seite)",
+      "Bratschaufel",
+      "Grosser Teller oder Schüssel",
+      "Dose zum Mitnehmen"
+    ],
     "steps": [
-      "Öl erhitzen, Hackfleisch krümelig braten und mit Paprika, Salz und Pfeffer würzen.",
-      "Lattich in Streifen, Tomaten und Avocado in Würfel, Zwiebel in feine Ringe schneiden.",
-      "Salat auf einem Teller anrichten, Hackfleisch darauf verteilen und Käse darüberreiben.",
-      "Mit saurem Halbrahm servieren. Zum Mitnehmen Hackfleisch und Sauerrahm separat einpacken."
+      "Salat vorbereiten: Den Lattich waschen, gut trockenschütteln und in etwa 2 cm breite Streifen schneiden. Die Tomaten waschen, den Stielansatz herausschneiden und in 1 cm grosse Würfel schneiden. Alles auf den Teller geben.",
+      "Avocado und Zwiebel: Die Avocado der Länge nach bis zum Stein einschneiden, die Hälften auseinanderdrehen, den Stein entfernen und das Fruchtfleisch mit einem Löffel herauslösen. In 1 cm grosse Würfel schneiden. Die Zwiebel schälen und in feine Ringe schneiden. Den Gruyère auf der feinen Seite der Raffel reiben.",
+      "Hackfleisch braten: Das Rapsöl in die Pfanne geben und auf hoher Hitze (Stufe 7–8 von 9) 1 Minute heiss werden lassen. Das Hackfleisch hineingeben und mit der Bratschaufel zerdrücken. 5–6 Minuten braten, ab und zu wenden. Es ist fertig, wenn es krümelig und braun ist und innen nicht mehr rosa. Hackfleisch muss ganz durchgegart sein.",
+      "Würzen: Die Hitze auf kleine Hitze (Stufe 2–3 von 9) zurückstellen. Paprika, eine kräftige Prise Salz und Pfeffer unterrühren und 1 Minute mitbraten. Bei starker Hitze wird Paprika bitter.",
+      "Anrichten: Die Avocado und die Zwiebel zum Salat geben. Das warme Hackfleisch darauf verteilen, den Käse darüberstreuen und den sauren Halbrahm als Klecks daraufgeben.",
+      "Portion zum Mitnehmen: Hackfleisch abkühlen lassen. Salat, Hackfleisch und sauren Halbrahm in getrennte Fächer oder Dosen packen und im Kühlschrank aufbewahren. Das Hackfleisch in der Mikrowelle 2–3 Minuten erwärmen und erst kurz vor dem Essen auf den Salat geben."
     ]
   },
   {
     "id": "hackbraten-speck",
     "name": "Hackbraten im Speckmantel mit grünen Bohnen",
     "kind": "hauptgericht",
-    "minutes": 75,
+    "minutes": 80,
     "meals": ["abend"],
     "takeaway": true,
     "ingredients": [
@@ -596,19 +914,35 @@
       { "id": "bohnen", "g": 150 },
       { "id": "butter", "g": 10 }
     ],
+    "tools": [
+      "Gratinform oder Cakeform (ca. 22 cm für 1–2 Portionen, Gratinform ca. 30 × 20 cm für 3–4 Portionen)",
+      "Grosse Schüssel",
+      "Topf (mittel für 1–2 Portionen, gross für 3–4 Portionen)",
+      "Sieb",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Raffel (feine Seite)",
+      "Kleine Bratpfanne oder Pfanne",
+      "Fleischthermometer (nützlich, nicht nötig)",
+      "Gabel"
+    ],
     "steps": [
-      "Ofen auf 180 Grad vorheizen. Zwiebel fein hacken.",
-      "Hackfleisch mit Ei, Zwiebel, Senf, Parmesan, Salz und Pfeffer gut verkneten und zu einem Laib formen.",
-      "Mit den Specktranchen belegen und in einer Form 55 bis 60 Minuten braten.",
-      "Bohnen in Salzwasser 8 Minuten kochen, abgiessen und in der Butter schwenken.",
-      "Hackbraten 5 Minuten ruhen lassen und in Scheiben schneiden. Schmeckt auch kalt."
+      "Ofen: Den Backofen auf 180 °C Ober-/Unterhitze vorheizen (Umluft 160 °C). Den Rost in die mittlere Rille schieben.",
+      "Vorbereiten: Die Zwiebel schälen, halbieren und sehr fein hacken. Den Parmesan auf der feinen Seite der Raffel reiben. Die Bohnen waschen und die Enden abschneiden.",
+      "Fleischmasse: In der grossen Schüssel Hackfleisch, Eier, Zwiebel, Senf, Parmesan, eine kräftige Prise Salz und Pfeffer geben. Mit sauberen Händen 2 Minuten kräftig kneten, bis alles gut verbunden ist und die Masse klebt.",
+      "Formen: Die Masse in der Form zu einem länglichen Laib formen, etwa 5 cm hoch (bei 3–4 Portionen ein breiterer, längerer Laib in der grösseren Form; ab 5 Portionen zwei Laibe formen). Die Specktranchen quer über den Laib legen, die Enden seitlich andrücken.",
+      "Backen: Die Form in den heissen Ofen schieben. Bei 1–2 Portionen etwa 35–40 Minuten backen, bei 3–4 Portionen etwa 50–55 Minuten (ab 5 Portionen zwei Laibe oder ein grösserer Laib, 60–70 Minuten). Ein kleiner Laib gart schneller als ein grosser, darum zählt die Garprobe. Der Hackbraten ist fertig, wenn der Speck knusprig ist und die Kerntemperatur mindestens 72 °C beträgt. Ohne Thermometer: In der Mitte einschneiden – innen darf nichts mehr rosa sein und der Saft muss klar sein. Hackfleisch muss ganz durchgegart sein.",
+      "Bohnen kochen: Etwa 15 Minuten vor dem Ende der Backzeit einen Topf mit Wasser und einer kräftigen Prise Salz aufkochen. Die Bohnen 8 Minuten kochen, bis sie weich, aber noch leicht bissfest sind. Ins Sieb abgiessen.",
+      "Bohnen schwenken: Die Butter in der Pfanne bei mittlerer Hitze (Stufe 5–6 von 9) schmelzen. Die Bohnen 1–2 Minuten darin schwenken und mit Salz und Pfeffer würzen.",
+      "Ruhen lassen: Den Hackbraten aus dem Ofen nehmen und 5 Minuten ruhen lassen, dann bleibt er beim Schneiden zusammen. In 2 cm dicke Scheiben schneiden.",
+      "Anrichten: Die Scheiben mit den Bohnen auf einen Teller geben. Portion zum Mitnehmen: abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen. Der Hackbraten schmeckt auch kalt."
     ]
   },
   {
     "id": "schweinsfilet-speck-champignon",
     "name": "Schweinsfilet im Speckmantel mit Champignonrahm",
     "kind": "hauptgericht",
-    "minutes": 35,
+    "minutes": 45,
     "meals": ["abend"],
     "ingredients": [
       { "id": "schweinsfilet", "g": 180 },
@@ -620,19 +954,33 @@
       { "id": "nuesslisalat", "g": 60 },
       { "id": "olivenoel", "g": 5 }
     ],
+    "tools": [
+      "Ofenfeste Bratpfanne (ca. 26 cm für 1–2 Portionen, ca. 30 cm für 3–4 Portionen)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Zahnstocher oder Küchenfaden",
+      "Bratschaufel",
+      "Kleine Schüssel",
+      "Fleischthermometer (empfohlen)",
+      "Alufolie",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Ofen auf 180 Grad vorheizen. Filet pfeffern und mit dem Speck umwickeln.",
-      "Rapsöl in einer ofenfesten Pfanne erhitzen, Filet rundum anbraten und 15 bis 20 Minuten im Ofen fertig garen.",
-      "Champignons in Scheiben schneiden, Zwiebel hacken. Beides im Bratfett 5 Minuten braten.",
-      "Rahm dazugiessen, 3 Minuten köcheln lassen und würzen.",
-      "Nüsslisalat mit Olivenöl und Salz anmachen. Filet in Tranchen schneiden und mit Sauce und Salat servieren."
+      "Ofen: Den Ofen auf 180 °C Ober-/Unterhitze vorheizen (Umluft 160 °C), Einschub mittlere Rille.",
+      "Filet vorbereiten: Schweinsfilet mit Küchenpapier trocken tupfen und pfeffern. Die Speckscheiben dicht nebeneinander um das Filet wickeln und die Enden mit Zahnstochern feststecken.",
+      "Anbraten: Rapsöl in der Pfanne auf hoher Hitze (Stufe 7–8 von 9) 1–2 Minuten heiss werden lassen. Filet hineinlegen und rundum 5 Minuten anbraten (alle paar Minuten drehen), bis der Speck braun und knusprig ist.",
+      "Im Ofen garen: Die Pfanne in den Ofen schieben und bei 1–2 Portionen 10–15 Minuten garen, bei 3–4 Portionen 15–20 Minuten (ab 5 Portionen 20–25 Minuten, oder das Filet in zwei Stücke teilen). Ab Minute 10 beziehungsweise 14 mit dem Thermometer prüfen: Ein dickes Filet gart langsamer als ein dünnes. Fertig ist das Filet bei einer Kerntemperatur von 60–63 °C (innen noch leicht rosa). Ohne Thermometer: Das Fleisch fühlt sich beim Drücken fest, aber noch leicht federnd an, und der austretende Saft ist hell (nicht rot). Dann aus der Pfanne nehmen, in Alufolie einpacken und 5 Minuten ruhen lassen (die Pfanne nicht ausputzen).",
+      "Gemüse: Champignons mit Küchenpapier abreiben und in 3–4 mm dünne Scheiben schneiden. Zwiebel schälen und fein hacken. Beides in die Pfanne mit dem Bratfett geben (Vorsicht, Pfannengriff ist heiss) und auf mittlerer Hitze (Stufe 5–6 von 9) bei 1–2 Portionen 5 Minuten, bei 3–4 Portionen 7–8 Minuten braten, bis die Champignons zusammenfallen und leicht braun sind.",
+      "Rahmsauce: Vollrahm dazugiessen und dabei den braunen Belag vom Pfannenboden lösen. 3 Minuten leicht köcheln lassen, bis die Sauce den Löffel überzieht. Mit Salz und Pfeffer abschmecken. Nicht stark kochen lassen.",
+      "Salat: Nüsslisalat waschen und gut abtropfen lassen. Mit Olivenöl und einer Prise Salz in der Schüssel mischen.",
+      "Anrichten: Zahnstocher entfernen, das Filet in 1–2 cm dicke Tranchen schneiden. Mit der Champignonrahmsauce und dem Nüsslisalat auf dem Teller anrichten."
     ]
   },
   {
     "id": "schweinshals-peperonata",
     "name": "Schweinshalssteak mit Peperonata",
     "kind": "hauptgericht",
-    "minutes": 30,
+    "minutes": 40,
     "meals": ["mittag", "abend"],
     "ingredients": [
       { "id": "schweinshalssteak", "g": 200 },
@@ -641,11 +989,24 @@
       { "id": "olivenoel", "g": 15 },
       { "id": "knoblauch", "g": 5 }
     ],
+    "tools": [
+      "Mittlere Pfanne mit Deckel (ca. 24 cm für 1–2 Portionen, ca. 28 cm für 3–4 Portionen)",
+      "Grillpfanne oder Bratpfanne (ca. 26 cm; für 1–2 Steaks, bei mehr Steaks zwei Runden)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Bratzange oder Bratschaufel",
+      "Teller",
+      "Fleischthermometer (optional)",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Peperoni in Streifen, Zwiebel in Ringe schneiden, Knoblauch hacken.",
-      "Die Hälfte des Öls erhitzen, Peperoni, Zwiebel und Knoblauch zugedeckt bei mittlerer Hitze 15 Minuten weich dünsten. Salzen.",
-      "Steak salzen und pfeffern. Restliches Öl in einer Grillpfanne erhitzen, Steak pro Seite 4 bis 5 Minuten braten.",
-      "Kurz ruhen lassen und mit der Peperonata servieren."
+      "Gemüse vorbereiten: Peperoni halbieren, Kerne und weisse Innenhäute entfernen und in 1 cm breite Streifen schneiden. Zwiebel schälen, halbieren und in 3–4 mm dünne Ringe schneiden. Knoblauch schälen und fein hacken.",
+      "Peperonata starten: Die Hälfte des Olivenöls in der mittleren Pfanne auf mittlerer Hitze (Stufe 5–6 von 9) erwärmen. Peperoni, Zwiebel und Knoblauch hineingeben und eine Prise Salz darüberstreuen. Deckel auflegen.",
+      "Peperonata dünsten: bei 1–2 Portionen 15 Minuten, bei 3–4 Portionen 18–20 Minuten zugedeckt dünsten, dabei alle 5 Minuten umrühren. Sie ist fertig, wenn die Peperoni ganz weich sind und die Zwiebeln glasig. Wird es trocken oder setzt es an, einen Schluck Wasser dazugeben. Pfanne von der Platte nehmen, Deckel drauflassen.",
+      "Steak vorbereiten: Während die Peperonata dünstet, das Schweinshalssteak mit Küchenpapier trockentupfen und auf beiden Seiten kräftig salzen und pfeffern. Etwa 10 Minuten bei Raumtemperatur liegen lassen.",
+      "Steak braten: Das restliche Öl in der Grillpfanne auf hoher Hitze (Stufe 7–8 von 9) 2 Minuten heiss werden lassen. Steak hineinlegen und pro Seite 4–5 Minuten braten, nicht bewegen. In die Pfanne passen zwei Steaks; bei 3–4 Portionen brätst du in zwei Runden (Pfanne dazwischen wieder heiss werden lassen, die erste Runde wartet auf dem Teller). Dicke Steaks brauchen etwas länger, die Kerntemperatur entscheidet. Nur einmal wenden. Es ist durch, wenn es innen nur noch ganz leicht rosa ist (Kerntemperatur 63–68 °C) und der Saft klar ist.",
+      "Ruhen lassen: Steak auf einen Teller legen und 3 Minuten ruhen lassen. So bleibt der Saft im Fleisch. Dann das Steak quer zur Faser in 1 cm dicke Scheiben schneiden.",
+      "Anrichten: Peperonata nochmals mit Salz und Pfeffer abschmecken, auf einen Teller geben und die Fleischscheiben darauf oder daneben legen. Den Bratensaft vom Teller darüberträufeln."
     ]
   },
   {
@@ -665,19 +1026,34 @@
       { "id": "rapsoel", "g": 10 },
       { "id": "schnittlauch", "g": 3 }
     ],
+    "tools": [
+      "Röstiraffel (grobe Seite)",
+      "Kleine Bratpfanne (ca. 20 cm)",
+      "Grosse Bratpfanne (ca. 28 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Bratschaufel",
+      "Flacher Teller",
+      "Schüssel",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Kartoffeln schälen, an der Röstiraffel reiben und salzen.",
-      "Rapsöl in einer kleinen Bratpfanne erhitzen, Kartoffeln flach hineindrücken und pro Seite 8 bis 10 Minuten goldbraun braten.",
-      "Champignons in Scheiben schneiden, Zwiebel hacken.",
-      "Butter erhitzen, Fleisch portionenweise kurz anbraten, salzen und herausnehmen. Zwiebel und Champignons 4 Minuten braten.",
-      "Bouillon und Rahm dazugiessen, 3 Minuten einköcheln lassen, Fleisch wieder beigeben. Mit Schnittlauch bestreut zur Rösti servieren."
+      "Kartoffeln vorbereiten: Kartoffeln schälen und auf der groben Seite der Raffel in eine Schüssel reiben. Eine Prise Salz daruntermischen. Die Masse mit den Händen kräftig ausdrücken und das Wasser weggiessen, so wird die Rösti knusprig.",
+      "Rest vorbereiten: Champignons mit Küchenpapier abreiben (nicht waschen), das trockene Stielende abschneiden und in 3–4 mm dünne Scheiben schneiden. Zwiebeln schälen, halbieren und fein hacken. Schnittlauch in feine Röllchen schneiden. Alles bereitstellen, später geht es schnell.",
+      "Rösti braten: Rapsöl in die kleine Pfanne geben, auf mittlerer bis hoher Hitze (Stufe 6–7 von 9) 1 Minute heiss werden lassen. Kartoffeln hineingeben und mit der Bratschaufel etwa 1 cm dick flach drücken. Hitze auf mittel (Stufe 5 von 9) zurückdrehen. 8–10 Minuten braten, nicht rühren. Sie ist bereit zum Wenden, wenn der Rand goldbraun ist.",
+      "Rösti wenden: Den Teller auf die Pfanne legen, beides zusammen umdrehen, die Rösti vom Teller zurück in die Pfanne gleiten lassen. Nochmals 8–10 Minuten braten. Dann den Herd ausschalten, die Rösti bleibt in der Pfanne warm.",
+      "Fleisch anbraten: Während die Rösti brät, die grosse Pfanne auf hoher Hitze (Stufe 7–8 von 9) 2 Minuten heiss werden lassen, dann die Butter hineingeben. Sobald sie schäumt, die Hälfte des Fleisches verteilen. 1 Minute nicht bewegen, wenden, 1 weitere Minute braten. Aussen hellbraun, innen noch leicht rosa ist richtig, es gart später nach. Auf einen Teller geben und salzen. Die zweite Hälfte gleich braten. (Alles auf einmal: Das Fleisch zieht Wasser und wird zäh.)",
+      "Gemüse: In derselben Pfanne (nicht ausputzen) die Hitze auf mittel (Stufe 5 von 9) stellen. Zwiebeln und Champignons 4 Minuten braten, ab und zu rühren, bis die Champignons zusammenfallen und leicht braun sind.",
+      "Sauce: Bouillon und Rahm dazugiessen, beim Umrühren den braunen Belag vom Pfannenboden lösen (gibt Geschmack). 3 Minuten leicht köcheln lassen, bis die Sauce etwas dicker ist und den Löffel überzieht.",
+      "Fertigstellen: Fleisch samt Saft vom Teller zurück in die Pfanne geben und nur 1 Minute erwärmen, nicht mehr kochen, sonst wird es zäh. Mit Salz und Pfeffer abschmecken.",
+      "Anrichten: Rösti auf den Teller, Geschnetzeltes daneben, Schnittlauch darüberstreuen."
     ]
   },
   {
     "id": "schweinsfilet-gorgonzola-spinat",
     "name": "Schweinsfilet-Medaillons an Gorgonzolasauce mit Spinat",
     "kind": "hauptgericht",
-    "minutes": 25,
+    "minutes": 30,
     "meals": ["mittag", "abend"],
     "ingredients": [
       { "id": "schweinsfilet", "g": 170 },
@@ -687,12 +1063,25 @@
       { "id": "butter", "g": 10 },
       { "id": "knoblauch", "g": 3 }
     ],
+    "tools": [
+      "Grosse Bratpfanne (ca. 28 cm)",
+      "Mittelgrosse Pfanne (ca. 24 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Bratschaufel",
+      "Teller",
+      "Holzlöffel",
+      "Fleischthermometer (nützlich, aber nicht nötig)",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Filet in 3 cm dicke Medaillons schneiden, leicht flach drücken, salzen und pfeffern.",
-      "Die Hälfte der Butter erhitzen, Medaillons pro Seite 3 Minuten braten und warm stellen.",
-      "Rahm in die Pfanne giessen, Gorgonzola darin schmelzen und kurz einköcheln lassen.",
-      "Restliche Butter in einer zweiten Pfanne erhitzen, Knoblauch kurz andünsten, Spinat zusammenfallen lassen und salzen.",
-      "Medaillons mit Sauce und Spinat anrichten."
+      "Vorbereiten: Den Spinat gut waschen, harte Stiele entfernen und abtropfen lassen. Den Knoblauch schälen und fein hacken. Den Gorgonzola in kleine Stücke bröckeln. Alles bereitstellen.",
+      "Medaillons schneiden: Das Schweinsfilet mit Küchenpapier trockentupfen. Eventuell die dünne, silbrige Haut mit dem Messer wegschneiden. In 3 cm dicke Scheiben schneiden, mit der Handfläche leicht auf etwa 2 cm flach drücken. Beidseitig mit Salz und Pfeffer würzen.",
+      "Medaillons braten: Die Hälfte der Butter in der grossen Pfanne auf mittlerer bis hoher Hitze (Stufe 6–7 von 9) schmelzen. Wenn die Butter schäumt, die Medaillons mit etwas Abstand hineinlegen und pro Seite 3 Minuten braten, ohne sie zu bewegen. Kerntemperatur 60–63 °C (innen leicht rosa). Ohne Thermometer ein Medaillon aufschneiden: innen hellrosa, Saft klar. Auf einen Teller legen und warm stellen.",
+      "Sauce: Die Pfanne nicht ausputzen und auf kleine Hitze (Stufe 2–3 von 9) stellen. Den Rahm dazugiessen und den braunen Belag lösen. Den Gorgonzola dazugeben und unter Rühren schmelzen lassen, etwa 2–3 Minuten. Nur leicht köcheln lassen, nicht stark kochen. Fertig, wenn die Sauce cremig ist und den Löffel überzieht. Gorgonzola ist salzig, daher erst am Schluss abschmecken.",
+      "Spinat: Während die Sauce köchelt, die restliche Butter in der mittelgrossen Pfanne auf mittlerer Hitze (Stufe 5 von 9) schmelzen. Den Knoblauch 30 Sekunden andünsten, nicht braun werden lassen. Den Spinat dazugeben und unter Wenden 2–3 Minuten zusammenfallen lassen. Mit Salz würzen.",
+      "Fertigstellen: Die Medaillons samt Saft vom Teller für 1 Minute zurück in die Sauce geben und nur wärmen, nicht mehr kochen (sonst wird das Fleisch zäh).",
+      "Anrichten: Den Spinat auf einen Teller geben, die Medaillons daraufsetzen und die Gorgonzolasauce darübergiessen."
     ]
   },
   {
@@ -711,19 +1100,34 @@
       { "id": "nuesslisalat", "g": 50 },
       { "id": "olivenoel", "g": 5 }
     ],
+    "tools": [
+      "Mittlerer Topf",
+      "Bratpfanne (ca. 24 cm)",
+      "Kleine Pfanne oder Pfännchen",
+      "Kartoffelstampfer",
+      "Sieb",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Kochlöffel",
+      "Schüssel",
+      "Gabel"
+    ],
     "steps": [
-      "Kartoffeln schälen, in Stücke schneiden und in Salzwasser 15 Minuten weich kochen.",
-      "Bratwurst in einer Bratpfanne bei mittlerer Hitze rundum 10 Minuten braten und warm stellen.",
-      "Zwiebel in feine Ringe schneiden, in der Hälfte der Butter goldbraun dünsten. Bouillon dazugiessen und 5 Minuten einkochen lassen.",
-      "Kartoffeln abgiessen, mit Rahm und restlicher Butter zu Stock stampfen, mit Salz und Muskat würzen.",
-      "Nüsslisalat mit Öl und Salz anmachen und zu Wurst, Sauce und Stock servieren."
+      "Kartoffeln kochen: Die Kartoffeln schälen und in 3 cm grosse Stücke schneiden. In den Topf geben, mit Wasser knapp bedecken und eine Prise Salz zugeben. Zugedeckt aufkochen, dann auf mittlere Hitze (Stufe 4–5 von 9) stellen und 15 Minuten kochen. Sie sind gar, wenn eine Gabel ohne Widerstand hineingeht.",
+      "Zwiebeln: Während die Kartoffeln kochen, die Zwiebeln schälen, halbieren und in 2 mm feine Ringe schneiden.",
+      "Bratwurst: Die Bratwurst ohne zusätzliches Fett in der Bratpfanne bei mittlerer Hitze (Stufe 5 von 9) 10 Minuten braten. Alle 2–3 Minuten wenden, bis sie rundum goldbraun ist. Sie ist durch, wenn beim Anschneiden kein rosa Fleisch mehr sichtbar ist (Kerntemperatur mindestens 72 °C). Aus der Pfanne nehmen, auf einen Teller legen und mit einem zweiten Teller oder Alufolie warm halten.",
+      "Zwiebelsauce: Die Hälfte der Butter in der kleinen Pfanne bei mittlerer Hitze (Stufe 5 von 9) schmelzen. Die Zwiebeln hineingeben und 8–10 Minuten braten, ab und zu rühren, bis sie weich und goldbraun sind. Nicht dunkelbraun werden lassen, sonst werden sie bitter.",
+      "Sauce einkochen: Die Bouillon zu den Zwiebeln giessen und auf kleiner Hitze (Stufe 3 von 9) 5 Minuten leicht köcheln lassen, bis die Sauce etwas dicker ist. Mit Salz und Pfeffer abschmecken.",
+      "Kartoffelstock: Die Kartoffeln im Sieb abgiessen und gleich in den leeren, warmen Topf zurückgeben. Den Vollrahm und die restliche Butter dazugeben und mit dem Stampfer fein zerdrücken, bis keine Stücke mehr da sind. Mit Salz und Pfeffer würzen.",
+      "Nüsslisalat: Den Nüsslisalat waschen und gut trocken schütteln. Erst kurz vor dem Servieren mit dem Olivenöl und einer kleinen Prise Salz mischen.",
+      "Anrichten: Kartoffelstock auf den Teller geben, die Bratwurst darauflegen, die Zwiebelsauce darübergeben und den Nüsslisalat danebenlegen."
     ]
   },
   {
     "id": "cervelat-kaese-salat",
     "name": "Cervelat-Käse-Salat",
     "kind": "hauptgericht",
-    "minutes": 15,
+    "minutes": 25,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -737,18 +1141,28 @@
       { "id": "essig", "g": 15 },
       { "id": "senf", "g": 5 }
     ],
+    "tools": [
+      "Grosse Schüssel",
+      "Kleine Schüssel",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Schwingbesen oder Gabel",
+      "Dose für die Portion zum Mitnehmen"
+    ],
     "steps": [
-      "Cervelat häuten und in Streifen schneiden, Käse in Streifen schneiden.",
-      "Zwiebel in feine Ringe, Gurke in Würfel, Radieschen in Scheiben schneiden.",
-      "Öl, Essig, Senf, Salz und Pfeffer zu einer Sauce verrühren.",
-      "Alles mischen, mit Schnittlauch bestreuen und 10 Minuten ziehen lassen."
+      "Wurst und Käse: Cervelat häuten (die Haut lässt sich abziehen) und in 5 mm dünne, 5 cm lange Streifen schneiden. Emmentaler ebenso in Streifen schneiden. Beides in die grosse Schüssel geben.",
+      "Gemüse: Zwiebel schälen, halbieren und in feine Ringe schneiden. Gurke waschen und in 1 cm grosse Würfel schneiden. Radieschen waschen, Wurzel und Blattansatz abschneiden und in 2–3 mm dünne Scheiben schneiden. Alles zur Wurst geben.",
+      "Sauce: In der kleinen Schüssel Rapsöl, Weissweinessig, Senf, eine Prise Salz und Pfeffer mit dem Schwingbesen 1 Minute kräftig verrühren, bis die Sauce cremig und nicht mehr getrennt ist.",
+      "Mischen: Sauce über den Salat giessen und alles gut vermengen. Schnittlauch in feine Röllchen schneiden und darüberstreuen.",
+      "Ziehen lassen: 10 Minuten stehen lassen, damit sich die Aromen verbinden. Vor dem Essen nochmals mischen und mit Salz und Pfeffer abschmecken.",
+      "Zum Mitnehmen: Salat in eine Dose geben, im Kühlschrank aufbewahren und kalt essen."
     ]
   },
   {
     "id": "lauch-speck-quiche",
     "name": "Lauch-Speck-Quiche ohne Boden",
     "kind": "hauptgericht",
-    "minutes": 55,
+    "minutes": 65,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -759,19 +1173,32 @@
       { "id": "gruyere", "g": 40 },
       { "id": "butter", "g": 5 }
     ],
+    "tools": [
+      "Gratinform oder Springform (ca. 18–20 cm für 1–2 Portionen, ca. 26 cm oder Gratinform 30 × 20 cm für 3–4 Portionen; ab 5 Portionen zwei Formen)",
+      "Bratpfanne (ca. 24 cm für 1–2 Portionen, ca. 28 cm für 3–4 Portionen)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Raffel",
+      "Schüssel",
+      "Schwingbesen",
+      "Bratschaufel"
+    ],
     "steps": [
-      "Ofen auf 180 Grad vorheizen. Form mit Butter einfetten.",
-      "Lauch in feine Ringe schneiden. Speck in einer Pfanne anbraten, Lauch dazugeben und 5 Minuten dünsten.",
-      "Eier, Rahm und geriebenen Gruyère verquirlen, mit Pfeffer und Muskat würzen.",
-      "Lauch und Speck in die Form geben, Eiermasse darübergiessen.",
-      "30 bis 35 Minuten backen, bis die Masse gestockt ist. Schmeckt warm und kalt."
+      "Ofen und Form vorbereiten: Den Backofen auf 180 °C Ober-/Unterhitze vorheizen (Umluft 160 °C), Rost auf die mittlere Rille. Die Form mit der Butter gleichmässig einfetten, auch an den Rändern.",
+      "Lauch vorbereiten: Vom Lauch die Wurzel und das dunkelgrüne Ende abschneiden. Den Rest der Länge nach einschneiden und unter fliessendem Wasser gut waschen, denn zwischen den Schichten sitzt oft Sand. Dann in 3–4 mm dünne Ringe schneiden. Gruyère auf der Raffel fein reiben.",
+      "Speck braten: Die Pfanne auf mittlere Hitze (Stufe 5–6 von 9) stellen. Die Speckwürfeli ohne Fett hineingeben und 4–5 Minuten braten, bis sie etwas Farbe haben und Fett abgeben.",
+      "Lauch dünsten: Den Lauch zum Speck geben und bei 1–2 Portionen 5 Minuten, bei 3–4 Portionen 7 Minuten unter gelegentlichem Rühren dünsten, bis er weich ist und zusammengefallen. Mit Pfeffer würzen. Salz nur wenig, der Speck ist schon salzig. Pfanne von der Platte nehmen und 5 Minuten abkühlen lassen.",
+      "Eiermasse: Die Eier in der Schüssel mit dem Rahm und dem geriebenen Gruyère mit dem Schwingbesen gut verquirlen, bis alles gleichmässig gelb ist. Mit Pfeffer würzen.",
+      "Füllen: Lauch und Speck gleichmässig in die Form verteilen. Die Eiermasse langsam darübergiessen.",
+      "Backen: bei 1–2 Portionen 25–30 Minuten, bei 3–4 Portionen 35–40 Minuten backen (ab 5 Portionen zwei Formen, Zeit wie bei 3–4). Die Quiche ist fertig, wenn die Oberfläche goldbraun ist und die Mitte beim leichten Rütteln nicht mehr wackelt. Ein Messer in die Mitte stechen: Es soll sauber herauskommen.",
+      "Anrichten: 5 Minuten ruhen lassen, dann in Stücke schneiden. Schmeckt warm und kalt. Portion zum Mitnehmen: abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und kalt essen oder in der Mikrowelle 2–3 Minuten erwärmen."
     ]
   },
   {
     "id": "spargel-schinken-ruehrei",
     "name": "Grüner Spargel mit Schinken und Rührei",
     "kind": "hauptgericht",
-    "minutes": 20,
+    "minutes": 25,
     "meals": ["mittag", "abend"],
     "ingredients": [
       { "id": "spargel", "g": 250 },
@@ -781,12 +1208,25 @@
       { "id": "vollrahm", "g": 20 },
       { "id": "parmesan", "g": 15 }
     ],
+    "tools": [
+      "Hohe Pfanne oder breiter Topf (ca. 28 cm)",
+      "Beschichtete Bratpfanne (ca. 24 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Raffel (feine Seite)",
+      "Schüssel",
+      "Gabel",
+      "Gummischaber oder Holzlöffel",
+      "Sieb oder Zange",
+      "Teller"
+    ],
     "steps": [
-      "Holzige Enden vom Spargel abschneiden. Spargel in Salzwasser 5 bis 7 Minuten knapp weich kochen.",
-      "Eier mit Rahm, Salz und Pfeffer verquirlen.",
-      "Die Hälfte der Butter in einer Pfanne schmelzen, Eier bei kleiner Hitze unter Rühren cremig stocken lassen.",
-      "Spargel abtropfen lassen, in der restlichen Butter schwenken und mit Parmesan bestreuen.",
-      "Mit Schinken und Rührei anrichten."
+      "Spargel vorbereiten: Spargel waschen. Das untere, holzige Ende (etwa 2–3 cm) abschneiden. Falls die Stangen dick sind, das untere Drittel dünn schälen. Den Parmesan fein reiben und bereitstellen.",
+      "Spargel kochen: In der hohen Pfanne reichlich Wasser mit einer Prise Salz aufkochen. Spargel hineingeben und auf mittlerer Hitze (Stufe 5 von 9) 5–7 Minuten kochen. Er ist fertig, wenn die Messerspitze leicht einsticht und die Stange noch etwas Biss hat. Dann abgiessen und gut abtropfen lassen.",
+      "Eiermasse: Die Eier in die Schüssel aufschlagen, Rahm, eine Prise Salz und Pfeffer dazugeben und mit der Gabel verquirlen, bis keine weissen Streifen mehr sichtbar sind.",
+      "Spargel schwenken: Die Hälfte der Butter in der beschichteten Pfanne auf mittlerer Hitze (Stufe 5 von 9) schmelzen. Den Spargel hineingeben und 1–2 Minuten schwenken. Mit dem Parmesan bestreuen, auf einen Teller legen und zudecken, damit er warm bleibt.",
+      "Rührei: Dieselbe Pfanne auswischen, die restliche Butter darin auf kleiner Hitze (Stufe 2–3 von 9) schmelzen. Die Eiermasse hineingiessen und mit dem Gummischaber langsam vom Rand zur Mitte schieben. 3–4 Minuten so weiterrühren, bis die Masse cremig stockt und noch leicht feucht glänzt. Sofort vom Herd nehmen, sie gart nach. Bei zu starker Hitze wird das Rührei trocken und zäh.",
+      "Anrichten: Spargel auf den Teller legen, den Schinken daneben falten und das Rührei dazugeben."
     ]
   },
   {
@@ -808,12 +1248,24 @@
       { "id": "olivenoel", "g": 15 },
       { "id": "feta", "g": 30 }
     ],
+    "tools": [
+      "Mittelgrosse Bratpfanne (ca. 26 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Bircherraffel oder Röstiraffel (grobe Seite)",
+      "Knoblauchpresse (oder Messer)",
+      "Zwei Schüsseln",
+      "Kleines Sieb oder sauberes Küchentuch",
+      "Bratschaufel",
+      "Dose zum Mitnehmen"
+    ],
     "steps": [
-      "Zwiebel fein hacken, Schnittlauch fein schneiden, beides mit Hackfleisch, Paprika, Salz und Pfeffer verkneten. Längliche Köfte formen.",
-      "Gurke an der Bircherraffel reiben, leicht ausdrücken und mit Joghurt, gepresstem Knoblauch und Salz mischen.",
-      "Tomaten in Würfel schneiden, mit Feta und der Hälfte des Öls mischen.",
-      "Restliches Öl erhitzen und die Köfte rundum 8 bis 10 Minuten braten.",
-      "Mit Tzatziki und Tomatensalat servieren."
+      "Köftemasse: Die Zwiebel schälen und sehr fein hacken. Den Schnittlauch in feine Röllchen schneiden. Beides in eine Schüssel geben, das Hackfleisch, Paprika, eine kräftige Prise Salz und Pfeffer dazugeben. Mit den Händen 1–2 Minuten kräftig kneten, bis die Masse zusammenhält.",
+      "Köfte formen: Hände mit Wasser nass machen (dann klebt die Masse nicht). Aus der Masse längliche, daumendicke Köfte von etwa 6 cm Länge formen. Auf einen Teller legen.",
+      "Tzatziki: Die Gurke waschen und auf der Bircherraffel in die zweite Schüssel reiben. Mit den Händen oder im Sieb kräftig ausdrücken und das Wasser weggiessen. Den Knoblauch schälen und pressen oder sehr fein hacken. Mit dem Joghurt und der Gurke mischen und mit Salz abschmecken. Zugedeckt kühl stellen.",
+      "Tomatensalat: Die Tomaten waschen, den Stielansatz herausschneiden und in 1 cm grosse Würfel schneiden. Den Feta darüberbröckeln, die Hälfte des Olivenöls und etwas Pfeffer dazugeben. Vorsichtig mischen (der Feta ist salzig, daher kein Salz).",
+      "Köfte braten: Das restliche Olivenöl in der Pfanne auf mittlerer bis hoher Hitze (Stufe 6 von 9) 1 Minute heiss werden lassen. Die Köfte mit etwas Abstand hineinlegen und 8–10 Minuten braten. Alle 2–3 Minuten wenden, bis sie rundum braun sind. Hackfleisch muss ganz durchgegart sein: Eine Köfte aufschneiden, sie muss innen grau-braun sein, nicht rosa, der Saft klar.",
+      "Anrichten: Die Köfte auf einen Teller legen, Tzatziki und Tomatensalat danebengeben. Portion zum Mitnehmen: Köfte abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen. Tzatziki und Tomatensalat separat einpacken und kalt dazu essen."
     ]
   },
   {
@@ -832,19 +1284,29 @@
       { "id": "feta", "g": 40 },
       { "id": "paprika", "g": 2 }
     ],
+    "tools": [
+      "Bratpfanne mit Deckel (ca. 24–26 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Kochlöffel",
+      "Suppenlöffel",
+      "Dosenöffner"
+    ],
     "steps": [
-      "Zwiebel und Knoblauch hacken, Peperoni in Würfel schneiden.",
-      "Öl in einer Bratpfanne erhitzen, Zwiebel und Peperoni 5 Minuten dünsten. Knoblauch und Paprika kurz mitdünsten.",
-      "Pelati dazugeben, salzen und 10 Minuten köcheln lassen, bis die Sauce etwas eindickt.",
-      "Mit einem Löffel Mulden formen, Eier hineinschlagen und zugedeckt 6 bis 8 Minuten stocken lassen.",
-      "Feta darüberbröckeln und direkt aus der Pfanne servieren."
+      "Gemüse vorbereiten: Die Zwiebel schälen, halbieren und fein hacken. Den Knoblauch schälen und fein hacken. Die Peperoni halbieren, Kerne und weisse Innenhaut entfernen und das Fleisch in 1 cm grosse Würfel schneiden.",
+      "Vorbereiten: Die Dose mit den gehackten Tomaten öffnen und bereitstellen. Die Eier in eine Tasse oder Schale stellen, damit sie später schnell gehen.",
+      "Gemüse dünsten: Das Olivenöl in der Pfanne auf mittlerer Hitze (Stufe 5–6 von 9) 1 Minute erwärmen. Zwiebel und Peperoni 5 Minuten dünsten, ab und zu rühren, bis die Zwiebel glasig ist.",
+      "Gewürze: Knoblauch und Paprika zugeben und 30 Sekunden mitdünsten. Nicht länger, sonst wird der Knoblauch bitter.",
+      "Sauce: Die gehackten Tomaten dazugiessen, eine Prise Salz zugeben und umrühren. Auf kleine Hitze (Stufe 3 von 9) stellen und 10 Minuten leise köcheln lassen. Fertig, wenn die Sauce dicker ist und beim Durchziehen mit dem Löffel kurz die Spur bleibt.",
+      "Eier: Mit dem Suppenlöffel pro Ei eine Mulde in die Sauce drücken. Die Eier vorsichtig hineingleiten lassen, leicht salzen und pfeffern. Den Deckel auflegen und auf kleiner Hitze (Stufe 2–3 von 9) 6–8 Minuten stocken lassen. Das Eiweiss muss ganz weiss und fest sein. Das Eigelb darf je nach Vorliebe noch weich sein.",
+      "Anrichten: Den Feta mit den Fingern darüberbröckeln. Die Pfanne direkt auf den Tisch stellen, auf ein Brett oder einen Untersetzer, und die Eier mit Sauce herausschöpfen."
     ]
   },
   {
     "id": "spinat-feta-frittata",
     "name": "Spinat-Feta-Frittata mit Cherrytomaten",
     "kind": "hauptgericht",
-    "minutes": 25,
+    "minutes": 35,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -856,19 +1318,32 @@
       { "id": "vollrahm", "g": 30 },
       { "id": "cherrytomaten", "g": 80 }
     ],
+    "tools": [
+      "Ofenfeste Bratpfanne mit Deckel (ca. 24 cm für 1–2 Portionen, ca. 30 cm für 3–4 Portionen; ab 5 Portionen zwei Pfannen)",
+      "Schüssel",
+      "Schwingbesen oder Gabel",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Bratschaufel",
+      "Dose für die Portion zum Mitnehmen",
+      "Topflappen"
+    ],
     "steps": [
-      "Zwiebel hacken und in einer ofenfesten Pfanne im Öl andünsten. Spinat dazugeben und zusammenfallen lassen.",
-      "Eier mit Rahm, Salz und Pfeffer verquirlen und über den Spinat giessen.",
-      "Feta darüberbröckeln, Cherrytomaten halbieren und darauf verteilen.",
-      "Bei kleiner Hitze zugedeckt 10 Minuten stocken lassen, dann kurz unter den heissen Ofengrill stellen.",
-      "Warm oder kalt servieren."
+      "Ofengrill: Einschub auf die obere Rille stellen. Den Ofengrill erst später einschalten (siehe Schritt 6).",
+      "Vorbereiten: Zwiebel schälen und fein hacken. Cherrytomaten halbieren. Feta bereitstellen. Blattspinat bei Bedarf waschen und gut abtropfen lassen.",
+      "Eiermasse: Eier, Vollrahm, eine Prise Salz und Pfeffer in der Schüssel mit dem Schwingbesen 1 Minute verquirlen, bis keine Eiweissfäden mehr zu sehen sind.",
+      "Spinat: Olivenöl in der Pfanne auf mittlerer Hitze (Stufe 5 von 9) erwärmen. Zwiebel 2–3 Minuten andünsten, bis sie glasig ist. Spinat dazugeben und bei 1–2 Portionen 2 Minuten, bei 3–4 Portionen 3–4 Minuten (nach und nach zugeben) unter Wenden zusammenfallen lassen. Falls Wasser in der Pfanne ist, abgiessen oder verdampfen lassen.",
+      "Stocken lassen: Hitze auf klein (Stufe 2–3 von 9) stellen. Eiermasse über den Spinat giessen, Feta darüberbröckeln und die Tomaten mit der Schnittfläche nach oben darauf verteilen. Deckel auflegen und bei 1–2 Portionen 8–10 Minuten, bei 3–4 Portionen 12–15 Minuten stocken lassen (die Masse soll in der Pfanne nicht höher als etwa 3 cm stehen), bis die Oberfläche fast fest ist und nur in der Mitte noch leicht glänzt. Bei kleiner Hitze wird die Frittata zart und nicht gummig.",
+      "Bräunen: Den Ofengrill auf höchster Stufe einschalten. Die Pfanne (ohne Deckel) bei 1–2 Portionen 2–3 Minuten, bei 3–4 Portionen 3–4 Minuten unter den Grill stellen, bis die Oberfläche leicht goldbraun ist. Vorsicht: Der Pfannengriff ist heiss, Topflappen verwenden.",
+      "Anrichten: Die Frittata 2 Minuten ruhen lassen, mit der Bratschaufel lösen und in Stücke schneiden. Warm oder kalt servieren.",
+      "Zum Mitnehmen: Portion abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und kalt essen oder in der Mikrowelle 2–3 Minuten erwärmen."
     ]
   },
   {
     "id": "omelette-schinken-champignon",
     "name": "Omelette mit Schinken, Champignons und Gruyère",
     "kind": "hauptgericht",
-    "minutes": 15,
+    "minutes": 20,
     "meals": ["mittag", "abend"],
     "ingredients": [
       { "id": "eier", "g": 165 },
@@ -880,19 +1355,33 @@
       { "id": "olivenoel", "g": 8 },
       { "id": "essig", "g": 5 }
     ],
+    "tools": [
+      "Beschichtete Bratpfanne (ca. 24–26 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Raffel",
+      "Schüssel",
+      "Gabel oder Schwingbesen",
+      "Bratschaufel",
+      "Kleine Schüssel",
+      "Teller",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Champignons in Scheiben, Schinken in Streifen schneiden. Käse reiben.",
-      "Die Hälfte der Butter erhitzen und die Champignons 4 Minuten braten. Schinken kurz mitbraten und herausnehmen.",
-      "Eier mit Salz und Pfeffer verquirlen. Restliche Butter erhitzen, Eier hineingiessen und bei mittlerer Hitze stocken lassen.",
-      "Füllung und Käse auf eine Hälfte geben, Omelette zusammenklappen.",
-      "Nüsslisalat mit Öl, Essig und Salz anmachen und dazu servieren."
+      "Vorbereiten: Champignons mit Küchenpapier abreiben (nicht waschen), das trockene Stielende abschneiden und die Pilze in 3–4 mm dünne Scheiben schneiden. Hinterschinken in 1 cm breite Streifen schneiden. Gruyère auf der Raffel fein reiben. Nüsslisalat waschen und gut abtropfen lassen.",
+      "Füllung braten: Die Hälfte der Butter in der Pfanne auf mittlerer bis hoher Hitze (Stufe 6–7 von 9) schmelzen. Sobald sie schäumt, die Champignons 4 Minuten braten, bis sie Farbe haben und das Wasser verdampft ist. Den Schinken dazugeben und 30 Sekunden mitbraten. Salzen und pfeffern. Alles auf einen Teller geben, Pfanne kurz mit Küchenpapier auswischen.",
+      "Eier vorbereiten: Die Eier in der Schüssel mit einer Prise Salz und Pfeffer mit der Gabel verquirlen, bis Eigelb und Eiweiss gut vermischt sind.",
+      "Omelette stocken lassen: Die restliche Butter in der Pfanne auf mittlerer Hitze (Stufe 5 von 9) schmelzen, bis sie schäumt. Eier hineingiessen. Mit der Bratschaufel den Rand lösen und die flüssige Masse nach und nach zur Mitte schieben, bis nur noch wenig flüssig ist, etwa 2–3 Minuten. Nicht zu heiss: sonst wird sie braun und zäh.",
+      "Füllen und klappen: Die Füllung und den Gruyère auf eine Hälfte geben. Mit der Bratschaufel die andere Hälfte darüberklappen. 30 Sekunden ruhen lassen, damit der Käse schmilzt, dann auf den Teller gleiten lassen.",
+      "Salat: In der kleinen Schüssel Olivenöl, Weissweinessig und eine Prise Salz verrühren. Den Nüsslisalat daruntermischen.",
+      "Anrichten: Omelette und Salat zusammen auf dem Teller servieren. Sofort essen, solange es warm ist."
     ]
   },
   {
     "id": "eiersalat-speck",
     "name": "Eiersalat mit Speck, Avocado und Nüsslisalat",
     "kind": "hauptgericht",
-    "minutes": 20,
+    "minutes": 30,
     "meals": ["mittag"],
     "takeaway": true,
     "ingredients": [
@@ -906,12 +1395,24 @@
       { "id": "schnittlauch", "g": 5 },
       { "id": "radieschen", "g": 50 }
     ],
+    "tools": [
+      "Kleiner Topf",
+      "Bratpfanne (ca. 24 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Schüssel",
+      "Löffel",
+      "Küchenpapier",
+      "Teller",
+      "Kleine Dose (zum Mitnehmen)"
+    ],
     "steps": [
-      "Eier 10 Minuten hart kochen, abschrecken, schälen und hacken.",
-      "Speck in einer Pfanne knusprig braten und auf Küchenpapier abtropfen lassen.",
-      "Mayonnaise, Joghurt und Senf verrühren, Eier und Schnittlauch untermischen, salzen und pfeffern.",
-      "Avocado in Würfel, Radieschen in Scheiben schneiden.",
-      "Eiersalat auf Nüsslisalat anrichten, mit Speck, Avocado und Radieschen garnieren."
+      "Eier kochen: Im kleinen Topf Wasser auf hoher Hitze (Stufe 7–8 von 9) zum Kochen bringen. Die Eier mit einem Löffel vorsichtig hineingleiten lassen, Hitze auf mittel (Stufe 5 von 9) stellen und 10 Minuten kochen. Danach 5 Minuten unter kaltem Wasser abschrecken.",
+      "Speck braten: Während die Eier kochen, die Speckwürfeli in der Pfanne auf mittlerer Hitze (Stufe 5 von 9) 4–5 Minuten braten, dabei öfter rühren, bis sie knusprig und goldbraun sind. Auf Küchenpapier abtropfen lassen.",
+      "Gemüse vorbereiten: Radieschen waschen, Wurzel und Blattansatz abschneiden und in 2 mm dünne Scheiben schneiden. Die Avocado halbieren, den Kern entfernen, das Fruchtfleisch mit einem Löffel aus der Schale lösen und in 1 cm grosse Würfel schneiden. Nüsslisalat waschen, die Wurzelenden abzupfen und gut trocken tupfen. Schnittlauch in feine Röllchen schneiden.",
+      "Eier schälen: Die abgeschreckten Eier rundum auf dem Brett anklopfen, die Schale abziehen und die Eier mit dem Messer in etwa 1 cm grosse Stücke hacken.",
+      "Eiersalat: In der Schüssel Mayonnaise, Joghurt und Senf glatt verrühren. Eier und Schnittlauch vorsichtig untermischen. Mit Salz und Pfeffer abschmecken.",
+      "Anrichten: Den Nüsslisalat auf einen Teller legen, den Eiersalat in die Mitte geben und mit Speck, Avocado und Radieschen garnieren. Portion zum Mitnehmen: Eiersalat in eine Dose, Nüsslisalat, Speck, Avocado und Radieschen getrennt einpacken, im Kühlschrank aufbewahren und kalt essen."
     ]
   },
   {
@@ -929,19 +1430,32 @@
       { "id": "spinat", "g": 150 },
       { "id": "kartoffeln", "g": 120 }
     ],
+    "tools": [
+      "Mittelgrosser Topf für die Kartoffeln",
+      "Kleiner Topf für die Eier",
+      "Kleine Pfanne (ca. 20 cm)",
+      "Pfanne oder Pfännchen für die Sauce (ca. 20 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Löffel",
+      "Schüssel mit kaltem Wasser",
+      "Schwingbesen",
+      "Sieb"
+    ],
     "steps": [
-      "Kartoffeln in der Schale 20 Minuten weich kochen.",
-      "Eier 8 Minuten wachsweich kochen, abschrecken und schälen.",
-      "Bouillon und Rahm aufkochen, Senf einrühren und 3 Minuten einköcheln lassen. Salzen.",
-      "Butter erhitzen und den Spinat darin zusammenfallen lassen, salzen.",
-      "Eier halbieren, in die Senfsauce legen und mit Spinat und Gschwellti servieren."
+      "Kartoffeln kochen: Die Kartoffeln unter fliessendem Wasser gut waschen (nicht schälen). In den Topf geben, mit kaltem Wasser knapp bedecken und eine Prise Salz zugeben. Zugedeckt aufkochen, dann auf mittlere Hitze (Stufe 4–5 von 9) zurückstellen und 20 Minuten kochen. Sie sind fertig, wenn ein Messer ohne Widerstand hineingleitet.",
+      "Spinat vorbereiten: Den Spinat in kaltem Wasser waschen, harte Stiele abzupfen und abtropfen lassen.",
+      "Eier kochen: Im kleinen Topf Wasser zum Kochen bringen. Die Eier mit einem Löffel vorsichtig hineinlegen und auf mittlerer Hitze (Stufe 5 von 9) 7 Minuten leicht sprudelnd kochen (wachsweich: Eiweiss fest, Eigelb cremig). Sofort in kaltem Wasser abschrecken, damit sie nicht weitergaren. Vorsichtig schälen.",
+      "Senfsauce: Die Bouillon und den Rahm in einem Pfännchen aufkochen. Dann die Hitze auf kleine bis mittlere Hitze (Stufe 3 von 9) zurückstellen. Den Senf mit dem Schwingbesen einrühren und 3 Minuten leicht köcheln lassen, bis die Sauce etwas dicker ist. Mit Salz abschmecken. Nicht stark kochen, sonst setzt sich der Rahm ab.",
+      "Spinat anbraten: Die Butter in der kleinen Pfanne auf mittlerer Hitze (Stufe 5 von 9) schmelzen. Den Spinat dazugeben und unter Wenden 2–3 Minuten zusammenfallen lassen. Mit Salz würzen.",
+      "Anrichten: Die Eier halbieren und mit der Schnittfläche nach oben in die heisse Senfsauce legen. Den Spinat danebengeben. Die Gschwellti (Kartoffeln) mit dem Sieb abgiessen und dazulegen. Die Schale kann man mitessen oder abziehen."
     ]
   },
   {
     "id": "halloumi-ofengemuese",
     "name": "Halloumi mit Ofengemüse",
     "kind": "hauptgericht",
-    "minutes": 40,
+    "minutes": 45,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -952,18 +1466,29 @@
       { "id": "olivenoel", "g": 20 },
       { "id": "oregano", "g": 1 }
     ],
+    "tools": [
+      "Backblech (ca. 30 × 40 cm; ab 3 Portionen zwei Bleche)",
+      "Backpapier (ein Bogen pro Blech)",
+      "Grosse Schüssel",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Wender oder Bratschaufel"
+    ],
     "steps": [
-      "Ofen auf 220 Grad vorheizen.",
-      "Peperoni, Aubergine und Zwiebel in Stücke schneiden, mit Öl, Oregano, Salz und Pfeffer mischen.",
-      "Auf einem Blech 20 Minuten backen.",
-      "Halloumi in Scheiben schneiden, auf das Gemüse legen und weitere 10 Minuten backen, bis er goldbraun ist."
+      "Ofen: Den Backofen auf 220 °C Ober-/Unterhitze vorheizen (Umluft 200 °C). Den Rost in die mittlere Rille schieben. Das Blech mit Backpapier auslegen (ab 3 Portionen beide Bleche; das zweite kommt auf die obere Rille).",
+      "Gemüse schneiden: Die Peperoni halbieren, Kerne und weisse Innenhaut entfernen und in 2–3 cm grosse Stücke schneiden. Die Aubergine waschen, das Ende abschneiden und in 2–3 cm grosse Würfel schneiden. Die Zwiebel schälen und in 4 Spalten schneiden. Alle Stücke sollten etwa gleich gross sein, damit sie gleichzeitig gar werden.",
+      "Würzen: Alles in der Schüssel mit dem Olivenöl, dem Oregano, einer kräftigen Prise Salz und Pfeffer gut mischen, bis jedes Stück glänzt.",
+      "Backen: Das Gemüse auf dem Blech in einer Schicht verteilen, ohne dass sich die Stücke stark überlappen (bei 3–4 Portionen auf zwei Bleche verteilen, sonst wird es weich statt braun). Bei 1–2 Portionen 20 Minuten backen, bei 3–4 Portionen 25 Minuten. Nach der Hälfte der Zeit einmal wenden (zwei Bleche dabei tauschen).",
+      "Halloumi: Während das Gemüse backt, den Halloumi aus der Verpackung nehmen, abtropfen lassen und in 1 cm dicke Scheiben schneiden. Die Scheiben nicht salzen, er ist schon salzig.",
+      "Halloumi dazu: Das Blech aus dem Ofen nehmen und den Halloumi auf das Gemüse legen. Zurück in den Ofen schieben und weitere 10 Minuten backen (bei zwei Blechen den Halloumi auf beide verteilen), bis der Halloumi goldbraun ist und das Gemüse an den Rändern leicht braun.",
+      "Anrichten: Gemüse und Halloumi mit dem Wender auf einen Teller geben. Portion zum Mitnehmen: abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen (oder kalt essen)."
     ]
   },
   {
     "id": "auberginen-parmigiana",
     "name": "Auberginen-Parmigiana",
     "kind": "hauptgericht",
-    "minutes": 60,
+    "minutes": 75,
     "meals": ["abend"],
     "takeaway": true,
     "ingredients": [
@@ -975,18 +1500,32 @@
       { "id": "basilikum", "g": 5 },
       { "id": "knoblauch", "g": 3 }
     ],
+    "tools": [
+      "Backblech (ca. 30 × 40 cm; ab 3 Portionen zwei Bleche)",
+      "Backpapier (ein Bogen pro Blech)",
+      "Gratinform (ca. 20 × 25 cm für 1–2 Portionen, ca. 30 × 25 cm für 3–4 Portionen; ab 5 Portionen zwei Formen)",
+      "Mittlere Pfanne oder Pfännchen",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Backpinsel oder Löffel",
+      "Feine Raffel",
+      "Dose für die Portion zum Mitnehmen"
+    ],
     "steps": [
-      "Ofen auf 200 Grad vorheizen. Auberginen längs in Scheiben schneiden, mit der Hälfte des Öls bepinseln, salzen und 15 Minuten backen.",
-      "Knoblauch hacken, im restlichen Öl andünsten, Pelati dazugeben und 10 Minuten köcheln lassen. Salzen und Basilikum dazugeben.",
-      "Auberginen, Tomatensauce und Mozzarellascheiben abwechselnd in eine Form schichten.",
-      "Mit Parmesan bestreuen und 25 Minuten backen."
+      "Ofen: Den Ofen auf 200 °C Ober-/Unterhitze vorheizen (Umluft 180 °C), Einschub mittlere Rille. Blech mit Backpapier belegen (ab 3 Portionen beide Bleche).",
+      "Auberginen: Aubergine waschen, Stielansatz abschneiden und längs in 1 cm dicke Scheiben schneiden. Auf dem Blech nebeneinander legen, mit der Hälfte des Olivenöls bepinseln (oder mit dem Löffel verstreichen), salzen und 15–20 Minuten backen (zwei Bleche nach der Hälfte der Zeit tauschen). Fertig, wenn sie weich und am Rand leicht braun sind (mit einer Gabel einstechen: sie sollte leicht eindringen).",
+      "Tomatensauce: Knoblauch schälen und fein hacken. Restliches Olivenöl in der Pfanne auf mittlerer Hitze (Stufe 5 von 9) erwärmen, Knoblauch 30 Sekunden andünsten (nicht braun werden lassen, sonst bitter). Gehackte Tomaten dazugiessen und 10 Minuten leicht köcheln lassen, bis die Sauce dicker ist. Mit Salz abschmecken. Basilikumblätter abzupfen, zerzupfen und unterrühren.",
+      "Vorbereiten: Mozzarella abtropfen lassen und in 5 mm dicke Scheiben schneiden. Parmesan fein reiben.",
+      "Schichten: Die Sauce gedanklich in drei gleiche Teile teilen. Ein Drittel auf den Boden der Gratinform streichen. Darauf die Hälfte der Auberginen und die Hälfte des Mozzarellas legen, dann ein Drittel der Sauce darüber. Wiederholen: restliche Auberginen, restlicher Mozzarella, letztes Drittel Sauce obenauf.",
+      "Backen: Parmesan darüberstreuen. bei 1–2 Portionen 25 Minuten, bei 3–4 Portionen 30–35 Minuten backen (ab 5 Portionen zwei Formen, Zeit wie bei 3–4), bis der Käse goldbraun ist und die Sauce am Rand blubbert. 5 Minuten ruhen lassen, dann lässt sich die Parmigiana besser schneiden.",
+      "Zum Mitnehmen: Portion abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen."
     ]
   },
   {
     "id": "raclette-pfanne",
     "name": "Raclette aus der Pfanne mit Gschwellti und Champignons",
     "kind": "hauptgericht",
-    "minutes": 30,
+    "minutes": 35,
     "meals": ["abend"],
     "ingredients": [
       { "id": "raclettekaese", "g": 130 },
@@ -997,12 +1536,25 @@
       { "id": "olivenoel", "g": 5 },
       { "id": "essig", "g": 5 }
     ],
+    "tools": [
+      "Mittlerer Kochtopf (ca. 20 cm) mit Deckel",
+      "Bratpfanne mit Deckel (ca. 26 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Schüssel",
+      "Sieb",
+      "Bratschaufel",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Kartoffeln in der Schale 20 Minuten weich kochen.",
-      "Champignons in Scheiben schneiden und in der Butter 5 Minuten braten. Salzen und pfeffern.",
-      "Kartoffeln halbieren, mit den Champignons in eine Bratpfanne geben und mit dem Raclettekäse belegen.",
-      "Zugedeckt bei kleiner Hitze schmelzen lassen und mit Pfeffer bestreuen.",
-      "Lattich mit Öl, Essig und Salz anmachen und dazu servieren."
+      "Kartoffeln kochen: Kartoffeln gut waschen und mit der Schale in den Topf geben. Mit kaltem Wasser knapp bedecken, eine Prise Salz dazugeben und Deckel auflegen. Auf hoher Hitze (Stufe 7–8 von 9) zum Kochen bringen, dann auf mittlere Hitze (Stufe 4–5 von 9) zurückdrehen. 20 Minuten kochen, bis ein Messer ohne Widerstand hineingleitet.",
+      "Champignons vorbereiten: Während die Kartoffeln kochen, die Champignons mit Küchenpapier abreiben (nicht waschen), das trockene Stielende abschneiden und in 3–4 mm dünne Scheiben schneiden. Raclettekäse in dünne Scheiben schneiden. Lattich waschen, trocken schleudern und in mundgerechte Stücke zupfen.",
+      "Champignons braten: Butter in der Bratpfanne auf mittlerer bis hoher Hitze (Stufe 6–7 von 9) schmelzen. Sobald sie schäumt, die Champignons 5 Minuten braten, bis sie leicht braun sind. Salzen und pfeffern. Pfanne von der Platte nehmen.",
+      "Kartoffeln abgiessen: Wasser abgiessen und Kartoffeln 2 Minuten ausdampfen lassen. Sie sind heiss. Gschwellti nach Wunsch schälen und halbieren.",
+      "Schichten: Die Kartoffelhälften zu den Champignons in die Pfanne legen. Mit den Käsescheiben vollständig belegen.",
+      "Käse schmelzen: Deckel auflegen, Pfanne auf kleine Hitze (Stufe 2–3 von 9) stellen. 3–4 Minuten schmelzen lassen, bis der Käse ganz zerlaufen und leicht blasig ist. Nicht heisser, sonst brennt es unten an. Mit Pfeffer bestreuen.",
+      "Salat: Olivenöl, Weissweinessig und eine Prise Salz in der Schüssel verrühren, den Lattich daruntermischen.",
+      "Anrichten: Die Raclette-Pfanne mit der Bratschaufel auf einen Teller heben, den Salat daneben legen."
     ]
   },
   {
@@ -1023,17 +1575,26 @@
       { "id": "essig", "g": 5 },
       { "id": "oregano", "g": 1 }
     ],
+    "tools": [
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Grosse Schüssel",
+      "Kleine Schüssel",
+      "Löffel",
+      "Teller oder Dose"
+    ],
     "steps": [
-      "Gurke, Tomaten und Peperoni in grobe Stücke schneiden, Zwiebel in feine Ringe.",
-      "Gemüse und Oliven in einer Schüssel mischen, mit Salz, Pfeffer, Essig und Öl anmachen.",
-      "Feta als ganzes Stück darauflegen und mit Oregano bestreuen."
+      "Gemüse schneiden: Gurke waschen, der Länge nach halbieren und in 1,5 cm grosse Stücke schneiden. Tomaten (Stielansatz herausschneiden) in 2 cm grosse Stücke schneiden. Peperoni halbieren, Stielansatz und Kerne entfernen und in 2 cm grosse Stücke schneiden. Zwiebeln schälen, halbieren und in feine Ringe schneiden.",
+      "Sauce: In der kleinen Schüssel den Essig mit einer Prise Salz und Pfeffer verrühren, dann das Olivenöl dazugiessen und gut verrühren.",
+      "Mischen: Gemüse, Zwiebeln und Oliven in die grosse Schüssel geben, die Sauce darübergiessen und vorsichtig mischen. 5 Minuten ziehen lassen, dann nehmen die Tomaten Geschmack an.",
+      "Anrichten: Den Salat auf einen Teller geben, den Feta als ganzes Stück daraufsetzen und den Oregano darüberstreuen (zwischen den Fingern zerreiben, dann duftet er stärker). Portion zum Mitnehmen: Salat in eine Dose geben, den Feta daraufsetzen und kalt essen, im Kühlschrank aufbewahren."
     ]
   },
   {
     "id": "caprese-avocado-salat",
     "name": "Caprese mit Avocado und Pinienkernen",
     "kind": "hauptgericht",
-    "minutes": 10,
+    "minutes": 15,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -1045,18 +1606,27 @@
       { "id": "basilikum", "g": 5 },
       { "id": "balsamico", "g": 5 }
     ],
+    "tools": [
+      "Kleine Pfanne",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Grosser Teller",
+      "Löffel",
+      "Dose zum Mitnehmen"
+    ],
     "steps": [
-      "Pinienkerne in einer trockenen Pfanne goldbraun rösten.",
-      "Mozzarella, Tomaten und Avocado in Scheiben schneiden und abwechselnd anrichten.",
-      "Mit Salz und Pfeffer würzen, Öl und Balsamico darüberträufeln.",
-      "Mit Basilikum und Pinienkernen bestreuen."
+      "Pinienkerne rösten: Die Pinienkerne in der trockenen Pfanne auf mittlerer Hitze (Stufe 5 von 9) 2–3 Minuten rösten, dabei immer wieder schwenken. Sie werden goldbraun und duften nussig. Sofort auf einen Teller leeren (sie verbrennen in der heissen Pfanne schnell). Abkühlen lassen.",
+      "Vorbereiten: Den Mozzarella abtropfen lassen. Die Tomaten waschen und den Stielansatz herausschneiden. Den Basilikum waschen, trockentupfen und die Blätter abzupfen.",
+      "Schneiden: Mozzarella und Tomaten in etwa 5 mm dicke Scheiben schneiden. Die Avocado der Länge nach bis zum Stein einschneiden, die Hälften auseinanderdrehen, den Stein entfernen und das Fruchtfleisch mit einem Löffel herauslösen. In Scheiben schneiden.",
+      "Anrichten: Mozzarella, Tomaten und Avocado abwechselnd, leicht überlappend, auf einem grossen Teller auslegen. Mit Salz und Pfeffer würzen. Das Olivenöl und den Balsamico darüberträufeln.",
+      "Fertigstellen: Die Basilikumblätter und die gerösteten Pinienkerne darüberstreuen. Portion zum Mitnehmen: in eine Dose geben, im Kühlschrank aufbewahren und kalt essen. Olivenöl, Balsamico, Basilikum und Pinienkerne erst kurz vor dem Essen darübergeben."
     ]
   },
   {
     "id": "gefuellte-auberginen-feta",
     "name": "Gefüllte Auberginen mit Feta, Tomaten und Pinienkernen",
     "kind": "hauptgericht",
-    "minutes": 45,
+    "minutes": 65,
     "meals": ["abend"],
     "ingredients": [
       { "id": "aubergine", "g": 250 },
@@ -1069,19 +1639,37 @@
       { "id": "schnittlauch", "g": 5 },
       { "id": "parmesan", "g": 10 }
     ],
+    "tools": [
+      "Gratinform (ca. 20 × 30 cm für 1–2 Portionen, ca. 30 × 40 cm oder zwei Formen für 3–4 Portionen)",
+      "Bratpfanne (ca. 24 cm für 1–2 Portionen, ca. 28 cm für 3–4 Portionen)",
+      "Kleine Pfanne (ca. 20 cm, für die Pinienkerne)",
+      "Backpinsel oder Löffel",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Raffel (feine Seite)",
+      "Esslöffel",
+      "Kochlöffel",
+      "Schüssel",
+      "Gabel",
+      "Teller"
+    ],
     "steps": [
-      "Ofen auf 200 Grad vorheizen. Aubergine längs halbieren, das Fruchtfleisch kreuzweise einschneiden, mit der Hälfte des Öls bepinseln und 20 Minuten backen.",
-      "Fruchtfleisch mit einem Löffel herauslösen, die Schalen in der Form lassen.",
-      "Zwiebel und Knoblauch hacken, im restlichen Öl andünsten. Fruchtfleisch und halbierte Cherrytomaten 3 Minuten mitdünsten.",
-      "Feta, Pinienkerne und fein geschnittenen Schnittlauch untermischen, würzen und in die Schalen füllen.",
-      "Mit Parmesan bestreuen und 15 Minuten backen."
+      "Ofen: Den Backofen auf 200 °C Ober-/Unterhitze vorheizen (Umluft 180 °C). Den Rost in die mittlere Rille schieben.",
+      "Aubergine vorbereiten: Die Aubergine waschen und der Länge nach halbieren, den Stielansatz dranlassen. Das Fruchtfleisch mit dem Messer kreuzweise 1 cm tief einschneiden, ohne die Schale zu durchstechen. Die Schnittflächen mit der Hälfte des Olivenöls bepinseln und salzen. Mit der Schnittfläche nach oben in die Gratinform legen (nicht übereinander).",
+      "Auberginen backen: bei 1–2 Portionen 20–25 Minuten, bei 3–4 Portionen 25–30 Minuten im Ofen backen, bis das Fruchtfleisch weich ist und sich leicht mit dem Löffel eindrücken lässt. Aus dem Ofen nehmen und 5 Minuten abkühlen lassen. Den Ofen angeschaltet lassen.",
+      "Restliches Gemüse: Während die Auberginen backen, die Zwiebel schälen und fein hacken, den Knoblauch schälen und fein hacken. Die Cherrytomaten halbieren. Den Schnittlauch in feine Röllchen schneiden. Den Feta in der Schüssel mit der Gabel grob zerdrücken. Den Parmesan fein reiben.",
+      "Pinienkerne rösten: Die Pinienkerne in der kleinen Pfanne ohne Fett auf mittlerer Hitze (Stufe 5 von 9) 2–3 Minuten rösten, bis sie hellbraun sind und duften. Dauernd schwenken, sie verbrennen schnell. Sofort auf einen Teller geben.",
+      "Füllung: Das Fruchtfleisch der Auberginen mit dem Esslöffel herauslösen, einen 5 mm dicken Rand an der Schale stehen lassen, damit sie nicht reisst. Das Fruchtfleisch grob hacken. Das restliche Olivenöl in der Bratpfanne auf mittlerer Hitze (Stufe 5–6 von 9) erwärmen, Zwiebel und Knoblauch 2 Minuten andünsten, bis die Zwiebel glasig ist. Das Fruchtfleisch und die Cherrytomaten zugeben und 3 Minuten mitdünsten.",
+      "Mischen und füllen: Die Pfanne vom Herd nehmen. Feta, Pinienkerne und Schnittlauch untermischen, mit Salz und Pfeffer abschmecken. Die Füllung in die Auberginenschalen häufen.",
+      "Überbacken: Den Parmesan darüberstreuen. Die Form wieder in den Ofen schieben und bei 1–2 Portionen 15 Minuten, bei 3–4 Portionen 15–20 Minuten backen, bis der Käse goldbraun ist.",
+      "Anrichten: Die Auberginenhälften mit dem Löffel auf einen Teller heben und warm servieren."
     ]
   },
   {
     "id": "crevetten-knoblauchbutter-spargel",
     "name": "Crevetten in Knoblauchbutter mit grünem Spargel",
     "kind": "hauptgericht",
-    "minutes": 20,
+    "minutes": 25,
     "meals": ["mittag", "abend"],
     "ingredients": [
       { "id": "crevetten", "g": 200 },
@@ -1093,19 +1681,31 @@
       { "id": "schnittlauch", "g": 5 },
       { "id": "parmesan", "g": 15 }
     ],
+    "tools": [
+      "Grosse Bratpfanne (ca. 28 cm)",
+      "Kleine Bratpfanne (ca. 20 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Feine Raffel",
+      "Bratschaufel",
+      "Teller",
+      "Gabel",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Holzige Enden vom Spargel abschneiden. Spargel im Öl 6 bis 8 Minuten braten, salzen und mit Parmesan bestreuen.",
-      "Crevetten trocken tupfen. Knoblauch fein hacken, Schnittlauch fein schneiden.",
-      "Butter in einer Pfanne aufschäumen lassen, Crevetten pro Seite 1 bis 2 Minuten braten, bis sie rosa sind.",
-      "Knoblauch kurz mitbraten, mit Zitronensaft ablöschen, salzen und Schnittlauch darüberstreuen.",
-      "Mit dem Spargel anrichten und die Knoblauchbutter darüberträufeln."
+      "Spargel vorbereiten: Beim Spargel das untere, holzige Ende (etwa 2–3 cm) abschneiden. Parmesan fein reiben. Zitrone halbieren.",
+      "Rest vorbereiten: Crevetten (falls tiefgekühlt, vorher im Kühlschrank auftauen) mit Küchenpapier gut trocken tupfen, sonst braten sie nicht. Knoblauch schälen und fein hacken. Schnittlauch in feine Röllchen schneiden.",
+      "Spargel braten: Olivenöl in der grossen Pfanne auf mittlerer bis hoher Hitze (Stufe 6–7 von 9) erhitzen. Spargel hineinlegen und 6–8 Minuten braten, dabei alle 2 Minuten wenden. Fertig, wenn er leicht braun und beim Einstechen mit der Gabel weich, aber noch bissfest ist. Salzen und auf einen Teller legen, Parmesan darüberstreuen.",
+      "Crevetten braten: Butter in der kleinen Pfanne auf mittlerer Hitze (Stufe 5–6 von 9) schmelzen. Sobald sie schäumt, die Crevetten nebeneinander hineinlegen. Pro Seite 1–2 Minuten braten, bis sie rosa und fest sind. Rohe Crevetten müssen ganz durchgegart sein: nicht mehr glasig oder grau.",
+      "Knoblauch: Hitze auf klein (Stufe 2–3 von 9) stellen. Knoblauch dazugeben und nur 30 Sekunden mitbraten, bis er duftet (nicht braun werden lassen, sonst wird er bitter). Mit dem Saft der halben Zitrone ablöschen und mit einer Prise Salz würzen.",
+      "Anrichten: Spargel auf den Teller legen, Crevetten daneben geben, die Knoblauchbutter aus der Pfanne darüberträufeln und mit Schnittlauch bestreuen."
     ]
   },
   {
     "id": "crevetten-avocado-salat",
     "name": "Crevetten-Avocado-Salat mit Ei",
     "kind": "hauptgericht",
-    "minutes": 15,
+    "minutes": 20,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -1119,12 +1719,27 @@
       { "id": "zitrone", "g": 10 },
       { "id": "olivenoel", "g": 10 }
     ],
+    "tools": [
+      "Kleiner Kochtopf (ca. 16 cm)",
+      "Mittlere Bratpfanne (ca. 24 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Kleine Schüssel",
+      "Grosse Schüssel oder tiefer Teller",
+      "Schüssel mit kaltem Wasser",
+      "Küchenpapier",
+      "Dose mit Deckel (zum Mitnehmen)",
+      "Teller",
+      "Löffel"
+    ],
     "steps": [
-      "Ei 9 Minuten hart kochen, abschrecken, schälen und vierteln.",
-      "Öl erhitzen und die Crevetten 2 bis 3 Minuten braten, salzen und abkühlen lassen.",
-      "Mayonnaise, Joghurt und Zitronensaft zu einer Sauce verrühren, salzen und pfeffern.",
-      "Lattich in Streifen, Gurke und Avocado in Würfel schneiden.",
-      "Alles anrichten und mit der Sauce servieren. Zum Mitnehmen die Sauce separat einpacken."
+      "Ei kochen: Im Topf Wasser mit einer Prise Salz auf hoher Hitze (Stufe 7–8 von 9) zum Kochen bringen. Das Ei mit einem Löffel vorsichtig hineingleiten lassen (das Wasser soll es bedecken). Hitze auf mittel (Stufe 5–6 von 9) zurückstellen und 9 Minuten kochen. Dann mit kaltem Wasser abschrecken, bis es handwarm ist. So lässt es sich besser schälen. Schälen und in Viertel schneiden.",
+      "Sauce: In der kleinen Schüssel Mayonnaise, Joghurt und den Saft der Zitrone (Zitrone halbieren und auspressen, Kerne herausfischen) glatt rühren. Mit Salz und Pfeffer abschmecken. Beiseitestellen.",
+      "Salat vorbereiten: Lattich waschen, trocken schleudern und in 2 cm breite Streifen schneiden. Gurke waschen und in 1 cm grosse Würfel schneiden. Avocado halbieren, den Kern entfernen, das Fruchtfleisch mit dem Löffel herauslösen und in 1 cm grosse Würfel schneiden. Alles in die grosse Schüssel geben.",
+      "Crevetten vorbereiten: Die Crevetten mit Küchenpapier gut trockentupfen, sonst spritzt es und sie bräunen nicht. Danach Hände und Brett waschen.",
+      "Crevetten braten: Olivenöl in der Pfanne auf hoher Hitze (Stufe 7–8 von 9) 1–2 Minuten heiss werden lassen. Die Crevetten hineingeben und 2–3 Minuten braten, dabei einmal wenden. Sie sind fertig, wenn sie überall rosa und fest sind. Nicht länger, sonst werden sie gummig. Salzen und 5 Minuten auf einem Teller abkühlen lassen.",
+      "Anrichten: Crevetten und Eiviertel auf den Salat legen. Die Sauce darüber geben oder separat dazu servieren.",
+      "Portion zum Mitnehmen: Salat und Crevetten in eine Dose geben, die Sauce separat einpacken und alles im Kühlschrank aufbewahren. Kalt essen, die Sauce erst kurz vor dem Essen darübergeben."
     ]
   },
   {
@@ -1144,18 +1759,32 @@
       { "id": "rapsoel", "g": 10 },
       { "id": "spinat", "g": 50 }
     ],
+    "tools": [
+      "Grosse tiefe Pfanne oder Wok (ca. 28 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Kochlöffel",
+      "Teelöffel (zum Schälen des Ingwers)",
+      "Raffel (feine Seite)",
+      "Küchenpapier",
+      "Sieb"
+    ],
     "steps": [
-      "Peperoni in Streifen schneiden, Zwiebel hacken, Ingwer und Knoblauch reiben.",
-      "Öl erhitzen, Zwiebel, Ingwer und Knoblauch andünsten. Curry kurz mitrösten.",
-      "Peperoni dazugeben und 3 Minuten dünsten. Kokosmilch dazugiessen und 5 Minuten köcheln lassen.",
-      "Crevetten und Spinat beigeben und 3 bis 4 Minuten ziehen lassen, bis die Crevetten rosa sind. Salzen."
+      "Gemüse vorbereiten: Peperoni halbieren, Stielansatz und Kerne entfernen und in 1 cm breite Streifen schneiden. Zwiebeln schälen und fein hacken. Ingwer mit der Kante eines Teelöffels schälen und fein reiben, Knoblauch schälen und fein hacken. Den Spinat waschen und grobe Stiele abzupfen.",
+      "Crevetten vorbereiten: Falls die Crevetten tiefgekühlt sind, rechtzeitig im Kühlschrank oder im Sieb unter kaltem Wasser auftauen. Mit Küchenpapier gut trocken tupfen. Sichtbare schwarze Darmfäden auf dem Rücken mit der Messerspitze herausziehen.",
+      "Basis: Das Rapsöl in der Pfanne auf mittlerer Hitze (Stufe 5–6 von 9) 1 Minute erwärmen. Die Zwiebeln 2–3 Minuten andünsten, bis sie glasig sind. Ingwer und Knoblauch dazugeben und 1 Minute rühren. Nicht braun werden lassen, sie schmecken sonst bitter.",
+      "Curry rösten: Das Currypulver dazugeben und 30 Sekunden unter Rühren mitrösten, bis es duftet. So entfaltet sich der Geschmack.",
+      "Peperoni: Die Peperoni dazugeben und 3 Minuten dünsten, ab und zu rühren.",
+      "Kokossauce: Die Dose Kokosmilch vor dem Öffnen gut schütteln, dann die Kokosmilch dazugiessen. Aufkochen lassen, auf kleine Hitze (Stufe 2–3 von 9) zurückschalten und 5 Minuten leise köcheln lassen, bis die Sauce etwas dicker ist.",
+      "Crevetten garen: Crevetten und Spinat in die Sauce geben. 3–4 Minuten ziehen lassen, dabei einmal wenden, bis die Crevetten rosa und fest sind und der Spinat zusammengefallen ist. Nicht länger garen, sonst werden sie gummig. Mit Salz abschmecken.",
+      "Anrichten: Das Curry in eine tiefe Schale oder auf einen tiefen Teller geben."
     ]
   },
   {
     "id": "crevetten-tomaten-feta",
     "name": "Crevetten-Pfanne mit Tomaten, Oliven und Feta",
     "kind": "hauptgericht",
-    "minutes": 25,
+    "minutes": 35,
     "meals": ["abend"],
     "ingredients": [
       { "id": "crevetten", "g": 180 },
@@ -1167,11 +1796,22 @@
       { "id": "olivenoel", "g": 20 },
       { "id": "oregano", "g": 1 }
     ],
+    "tools": [
+      "Ofenfeste Bratpfanne (ca. 24 cm für 1–2 Portionen, ca. 30 cm für 3–4 Portionen; alternativ Sauce in eine Gratinform ca. 30 × 20 cm giessen)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Holzlöffel",
+      "Küchenpapier",
+      "Ofenhandschuh"
+    ],
     "steps": [
-      "Ofen auf 200 Grad vorheizen. Zwiebel und Knoblauch hacken.",
-      "Öl in einer ofenfesten Pfanne erhitzen, Zwiebel und Knoblauch andünsten.",
-      "Pelati, Oliven und Oregano dazugeben, 8 Minuten köcheln lassen und würzen.",
-      "Crevetten in die Sauce legen, Feta darüberbröckeln und 8 bis 10 Minuten im Ofen backen."
+      "Ofen vorheizen: Den Ofen auf 200 °C Ober-/Unterhitze vorheizen (Umluft 180 °C), Einschub in der mittleren Rille.",
+      "Vorbereiten: Die Zwiebel schälen, halbieren und fein hacken. Den Knoblauch schälen und fein hacken. Die Oliven in Ringe schneiden. Die Crevetten (wenn tiefgekühlt, vorher im Kühlschrank auftauen lassen) mit Küchenpapier trockentupfen und beiseitestellen.",
+      "Andünsten: Das Olivenöl in der ofenfesten Pfanne auf mittlerer Hitze (Stufe 5 von 9) erwärmen. Zwiebel 3 Minuten andünsten, bis sie glasig ist. Den Knoblauch dazugeben und nur 30 Sekunden mitdünsten, nicht braun werden lassen.",
+      "Tomatensauce: Die gehackten Tomaten, die Oliven und den Oregano dazugeben, umrühren und bei 1–2 Portionen 8 Minuten, bei 3–4 Portionen 10 Minuten auf mittlerer Hitze (Stufe 4–5 von 9) köcheln lassen. Sie ist richtig, wenn sie etwas dicker geworden ist. Mit Salz und Pfeffer abschmecken (der Feta ist salzig, daher sparsam salzen).",
+      "Crevetten und Feta: Die Pfanne vom Herd nehmen. Die Crevetten nebeneinander in die Sauce legen, leicht eindrücken. Den Feta darüberbröckeln.",
+      "Im Ofen backen: Die Pfanne in den heissen Ofen stellen und bei 1–2 Portionen 8–10 Minuten, bei 3–4 Portionen 10–12 Minuten backen (ab 5 Portionen eine zweite Pfanne oder Form, Zeit wie bei 3–4). Die Crevetten sollen in einer Schicht liegen. Die Crevetten sind fertig, wenn sie rosa-weiss und nicht mehr glasig sind, der Feta leicht Farbe hat. Roh oder glasig dürfen sie nicht mehr sein. Die Pfanne nur mit dem Ofenhandschuh anfassen, der Griff ist heiss.",
+      "Anrichten: Die Pfanne 2 Minuten ruhen lassen und direkt am Tisch servieren."
     ]
   },
   {
@@ -1189,18 +1829,33 @@
       { "id": "olivenoel", "g": 20 },
       { "id": "balsamico", "g": 5 }
     ],
+    "tools": [
+      "Spiessli (Holz oder Metall)",
+      "Grosse Bratpfanne (ca. 28 cm)",
+      "Schüssel",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Sparschäler",
+      "Bratschaufel",
+      "Zange",
+      "Sieb",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Speckscheiben halbieren, jede Crevette mit einem Stück Speck umwickeln und auf Spiessli stecken.",
-      "Die Hälfte des Öls erhitzen und die Spiessli rundum 4 bis 5 Minuten braten, bis der Speck knusprig ist.",
-      "Cherrytomaten halbieren und mit Rucola mischen.",
-      "Restliches Öl und Balsamico darüberträufeln, Parmesan darüberhobeln. Spiessli darauf anrichten."
+      "Crevetten vorbereiten: Die Crevetten in ein Sieb geben, kurz kalt abspülen und mit Küchenpapier gut trocken tupfen. Nasse Crevetten spritzen und braten nicht gut an.",
+      "Speck: Die Specktranchen in der Mitte durchschneiden. Jede Crevette mit einem Stück Speck einmal fest umwickeln. Die Enden des Specks sollen unter der Crevette liegen, damit sie sich nicht lösen.",
+      "Aufspiessen: Die umwickelten Crevetten auf die Spiessli stecken, dabei den Speck an der Naht mit aufspiessen. Nicht zu eng stecken, damit sie gleichmässig braten. Mit Pfeffer würzen, Salz weglassen, der Speck ist schon salzig.",
+      "Salat: Den Rucola waschen und gut trocken schütteln. Die Cherrytomaten halbieren. Beides in der Schüssel mischen. Den Parmesan mit dem Sparschäler in dünne Späne hobeln und beiseitelegen.",
+      "Spiessli braten: Die Hälfte des Olivenöls in der Pfanne auf mittlerer bis hoher Hitze (Stufe 6–7 von 9) erhitzen, bis es leicht flimmert. Die Spiessli hineinlegen und 4–5 Minuten braten. Alle 1–2 Minuten wenden, bis der Speck knusprig ist und die Crevetten ganz rosa-weiss und fest sind. Graue oder glasige Stellen heisst: noch nicht fertig.",
+      "Dressing: Das restliche Olivenöl und den Balsamico über Rucola und Tomaten träufeln, eine kleine Prise Salz zugeben und locker mischen.",
+      "Anrichten: Den Salat auf einen Teller geben, die Parmesanspäne darüberlegen und die Spiessli darauf anrichten. Sofort servieren, solange der Speck knusprig ist."
     ]
   },
   {
     "id": "paella-pfanne-erbsen",
     "name": "Paella-Pfanne mit Crevetten, Poulet und Erbsen",
     "kind": "hauptgericht",
-    "minutes": 35,
+    "minutes": 40,
     "meals": ["mittag", "abend"],
     "takeaway": true,
     "ingredients": [
@@ -1215,12 +1870,23 @@
       { "id": "paprika", "g": 3 },
       { "id": "bouillon", "g": 50 }
     ],
+    "tools": [
+      "Weite Bratpfanne mit Deckel (ca. 28 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Bratschaufel oder Holzlöffel",
+      "Teller",
+      "Dose für die Portion zum Mitnehmen"
+    ],
     "steps": [
-      "Poulet in Würfel schneiden, Peperoni in Streifen, Zwiebel und Knoblauch hacken.",
-      "Öl in einer weiten Pfanne erhitzen, Poulet rundum anbraten und salzen.",
-      "Zwiebel, Knoblauch und Peperoni dazugeben und 5 Minuten mitbraten. Paprika darüberstäuben.",
-      "Pelati und Bouillon dazugeben und 10 Minuten köcheln lassen.",
-      "Crevetten und Erbsen beigeben und zugedeckt 5 Minuten garen. Mit Salz abschmecken."
+      "Vorbereiten: Pouletschenkel in 2 cm grosse Würfel schneiden. Peperoni halbieren, Kerngehäuse entfernen und in 1 cm breite Streifen schneiden. Zwiebel schälen und fein hacken. Knoblauch schälen und fein hacken. Crevetten bei Bedarf auftauen und trocken tupfen.",
+      "Poulet anbraten: Olivenöl in der Pfanne auf hoher Hitze (Stufe 7–8 von 9) 1–2 Minuten heiss werden lassen. Pouletwürfel hineingeben, 4–5 Minuten rundum anbraten (nicht dauernd rühren) und salzen. Sie müssen aussen goldbraun sein.",
+      "Gemüse: Hitze auf mittel (Stufe 5–6 von 9) stellen. Zwiebel, Knoblauch und Peperoni dazugeben und 5 Minuten mitbraten, bis die Zwiebel glasig ist. Paprika darüberstäuben und 30 Sekunden unterrühren (nicht länger, sonst wird er bitter).",
+      "Sauce: Gehackte Tomaten und Gemüsebouillon dazugiessen, dabei den braunen Belag vom Pfannenboden lösen. Deckel auflegen und 10 Minuten auf kleiner bis mittlerer Hitze (Stufe 3–4 von 9) köcheln lassen. Das Poulet ist gar, wenn ein Stück innen nicht mehr rosa ist.",
+      "Crevetten und Erbsen: Crevetten und die gefrorenen Erbsen in die Pfanne geben und unterheben. Deckel auflegen und 5 Minuten garen, bis die Crevetten rosa und fest sind (nicht mehr glasig oder grau) und die Erbsen heiss sind. Nicht länger, sonst werden die Crevetten gummig.",
+      "Abschmecken: Mit Salz und Pfeffer abschmecken.",
+      "Anrichten: Auf einen Teller geben und gleich essen.",
+      "Zum Mitnehmen: Portion abkühlen lassen, in eine Dose geben, im Kühlschrank aufbewahren und in der Mikrowelle 2–3 Minuten erwärmen."
     ]
   },
   {
@@ -1238,18 +1904,31 @@
       { "id": "butter", "g": 10 },
       { "id": "parmesan", "g": 15 }
     ],
+    "tools": [
+      "Grosse Bratpfanne (ca. 28 cm)",
+      "Feine Raffel",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Bratschaufel",
+      "Teller",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Knoblauch fein hacken. Butter erhitzen und die Crevetten 2 Minuten braten, herausnehmen.",
-      "Knoblauch kurz andünsten, Rahm dazugiessen und 3 Minuten einköcheln lassen.",
-      "Abgeriebene Zitronenschale, Zitronensaft und Parmesan einrühren.",
-      "Spinat dazugeben und zusammenfallen lassen. Crevetten wieder beigeben und heiss werden lassen. Salzen und pfeffern."
+      "Vorbereiten: Knoblauch schälen und fein hacken. Von der Zitrone zuerst die gelbe Schale fein abreiben (nicht das Weisse), dann die Zitrone halbieren und auspressen. Parmesan fein reiben. Blattspinat falls nötig waschen und abtropfen lassen. Crevetten mit Küchenpapier gut trockentupfen.",
+      "Crevetten braten: Die Pfanne auf hoher Hitze (Stufe 7–8 von 9) 2 Minuten heiss werden lassen. Butter hineingeben. Sobald sie schäumt, die Crevetten in einer Schicht verteilen und 1 Minute nicht bewegen, wenden und 1 weitere Minute braten. Sie sind fertig, wenn sie rosa und fest sind. Salzen und auf einen Teller geben.",
+      "Knoblauch: Hitze auf mittel (Stufe 5 von 9) zurückdrehen. Knoblauch in der Pfanne 30 Sekunden dünsten, bis es duftet. Nicht braun werden lassen, sonst wird er bitter.",
+      "Rahm: Den Rahm dazugiessen und den Belag vom Pfannenboden lösen. 3 Minuten leise köcheln lassen, bis die Sauce etwas dicker ist und den Löffel überzieht.",
+      "Zitrone und Käse: Pfanne auf kleine Hitze (Stufe 2–3 von 9) stellen. Zitronenschale, Zitronensaft und Parmesan einrühren, bis der Käse geschmolzen ist.",
+      "Spinat: Den Blattspinat handvoll für handvoll in die Sauce geben und unterheben. 1–2 Minuten ziehen lassen, bis er zusammengefallen ist.",
+      "Fertigstellen: Crevetten samt Saft vom Teller zurück in die Pfanne geben und nur 1 Minute erwärmen, nicht mehr kochen, sonst werden sie gummig. Mit Salz und Pfeffer abschmecken.",
+      "Anrichten: Alles zusammen auf einen tiefen Teller geben und sofort essen."
     ]
   },
   {
     "id": "champignon-rahmpfanne-spiegelei",
     "name": "Champignon-Rahmpfanne mit Spiegeleiern und Gruyère",
     "kind": "hauptgericht",
-    "minutes": 20,
+    "minutes": 25,
     "meals": ["mittag", "abend"],
     "ingredients": [
       { "id": "champignons", "g": 250 },
@@ -1260,12 +1939,24 @@
       { "id": "spinat", "g": 80 },
       { "id": "schnittlauch", "g": 5 }
     ],
+    "tools": [
+      "Grosse Bratpfanne (ca. 28 cm)",
+      "Kleine Bratpfanne (ca. 20 cm)",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Raffel (feine Seite)",
+      "Tasse",
+      "Bratschaufel",
+      "Kochlöffel",
+      "Küchenpapier",
+      "Deckel für die kleine Pfanne (nach Wunsch)"
+    ],
     "steps": [
-      "Champignons in Scheiben schneiden.",
-      "Zwei Drittel der Butter in einer Bratpfanne erhitzen, Champignons 6 bis 8 Minuten kräftig braten, salzen und pfeffern.",
-      "Spinat dazugeben und zusammenfallen lassen. Frischkäse einrühren, bis eine cremige Sauce entsteht.",
-      "Restliche Butter in einer zweiten Pfanne erhitzen und die Eier als Spiegeleier braten.",
-      "Gruyère über die Champignons reiben, Spiegeleier darauflegen und mit Schnittlauch bestreuen."
+      "Vorbereiten: Champignons mit Küchenpapier abreiben (nicht waschen), das trockene Stielende abschneiden und in 5 mm dicke Scheiben schneiden. Spinat waschen und gut trocken tupfen. Gruyère fein reiben. Schnittlauch in feine Röllchen schneiden. Alles bereitstellen.",
+      "Champignons braten: Zwei Drittel der Butter in der grossen Pfanne auf mittlerer bis hoher Hitze (Stufe 6–7 von 9) schmelzen. Sobald sie schäumt, die Champignons hineingeben. Die ersten 2 Minuten nicht rühren, dann ab und zu wenden. Insgesamt 6–8 Minuten braten, bis das Wasser verdampft und die Champignons goldbraun sind. Erst gegen Ende salzen und pfeffern, Salz zieht sonst Wasser.",
+      "Sauce: Hitze auf mittel (Stufe 4–5 von 9) zurückdrehen. Den Spinat dazugeben und 1–2 Minuten rühren, bis er zusammenfällt. Den Frischkäse einrühren, bis eine cremige Sauce entsteht. Die Hitze auf klein (Stufe 2 von 9) stellen, um die Pfanne warm zu halten.",
+      "Spiegeleier: Die restliche Butter in der kleinen Pfanne auf mittlerer Hitze (Stufe 4–5 von 9) schmelzen. Die Eier einzeln in eine Tasse aufschlagen und vorsichtig in die Pfanne gleiten lassen. Leicht salzen und 3–4 Minuten braten, bis das Eiweiss ganz weiss und fest ist und das Eigelb noch weich. Für ein schnelleres Stocken die Pfanne zudecken.",
+      "Anrichten: Die Champignon-Spinat-Sauce auf einen Teller geben und den Gruyère darüberstreuen. Die Spiegeleier daraufsetzen und mit Schnittlauch bestreuen."
     ]
   },
   {
@@ -1279,10 +1970,20 @@
       { "id": "erythrit", "g": 10 },
       { "id": "schokolade-85", "g": 8 }
     ],
+    "tools": [
+      "Kleiner Topf",
+      "Hitzebeständige Schüssel (passt auf den Topf)",
+      "Schmales hohes Gefäss (zum Schlagen des Rahms)",
+      "Handmixer oder Schwingbesen",
+      "Gummispachtel",
+      "Kleine Gläser oder Schälchen",
+      "Feines Sieb"
+    ],
     "steps": [
-      "Schokolade über dem Wasserbad schmelzen und kurz abkühlen lassen.",
-      "Rahm mit Erythrit und Kakaopulver steif schlagen.",
-      "Schokolade sorgfältig unterziehen, in Gläser füllen und mindestens 1 Stunde kühl stellen."
+      "Schokolade schmelzen: Den kleinen Topf etwa 2 cm hoch mit Wasser füllen und auf kleine Hitze (Stufe 2–3 von 9) stellen. Die Schokolade in Stücke brechen und in die Schüssel geben. Die Schüssel auf den Topf setzen. Sie darf das Wasser nicht berühren. Unter Rühren schmelzen, bis sie glatt ist, dann vom Topf nehmen und 5 Minuten abkühlen lassen (sie soll nur noch lauwarm sein, sonst fällt der Rahm zusammen).",
+      "Rahm schlagen: Den sehr kalten Rahm in das schmale hohe Gefäss geben. Erythrit und Kakaopulver durch ein feines Sieb daraufgeben. Mit dem Handmixer auf hoher Stufe 2–3 Minuten schlagen, bis der Rahm steif ist. Er ist fertig, wenn beim Herausziehen des Mixers Spitzen stehen bleiben. Nicht länger schlagen, sonst wird er körnig.",
+      "Mischen: Die lauwarme Schokolade zum Rahm geben. Mit dem Gummispachtel vorsichtig von unten nach oben unterheben, bis keine hellen Streifen mehr sichtbar sind. Nicht kräftig rühren, sonst verliert die Mousse ihre Luftigkeit.",
+      "Kühlen: Die Mousse in Gläser füllen und mindestens 1 Stunde im Kühlschrank kühl stellen (diese Zeit zählt nicht zur Zubereitungszeit). Sie ist fertig, wenn sie fest und cremig ist."
     ]
   },
   {
@@ -1297,18 +1998,28 @@
       { "id": "erythrit", "g": 8 },
       { "id": "himbeeren", "g": 50 }
     ],
+    "tools": [
+      "Kleine Schüssel",
+      "Kleiner Topf",
+      "Schwingbesen",
+      "Kelle",
+      "Gläser oder Förmchen",
+      "Gabel",
+      "Teller"
+    ],
     "steps": [
-      "Gelatine in kaltem Wasser 5 Minuten einweichen.",
-      "Rahm, Mandeldrink und Erythrit aufkochen, vom Herd nehmen.",
-      "Gelatine ausdrücken und in der warmen Masse auflösen. In Gläser füllen und mindestens 4 Stunden kühl stellen.",
-      "Himbeeren auftauen lassen, mit einer Gabel zerdrücken und auf der Panna cotta verteilen."
+      "Gelatine einweichen: Die Gelatineblätter in die kleine Schüssel mit reichlich kaltem Wasser legen und 5 Minuten einweichen. Sie werden weich und biegsam.",
+      "Rahm erwärmen: Vollrahm, Mandeldrink und Erythrit in den Topf geben. Auf mittlerer Hitze (Stufe 5 von 9) unter Rühren mit dem Schwingbesen erhitzen, bis es einmal kurz aufkocht und Blasen am Rand aufsteigen. Dann den Topf sofort vom Herd nehmen.",
+      "Gelatine auflösen: Die Gelatine aus dem Wasser nehmen und mit den Händen gut ausdrücken. In die heisse Masse geben und 1 Minute mit dem Schwingbesen rühren, bis nichts mehr zu sehen ist. Die Masse 2 Minuten abkühlen lassen.",
+      "Abfüllen: Die Masse mit der Kelle in die Gläser giessen. Zugedeckt oder mit Folie abgedeckt mindestens 4 Stunden im Kühlschrank stocken lassen, bis die Masse fest ist und beim Schütteln wackelt.",
+      "Himbeeren: Frische Himbeeren vorsichtig waschen und abtropfen lassen; tiefgekühlte auf einem Teller auftauen lassen (am besten schon beim Abfüllen aus dem Tiefkühler nehmen). Mit der Gabel zerdrücken und kurz vor dem Servieren auf der Panna cotta verteilen."
     ]
   },
   {
     "id": "quarkcreme-erdbeeren",
     "name": "Quarkcrème mit Erdbeeren",
     "kind": "dessert",
-    "minutes": 10,
+    "minutes": 15,
     "ingredients": [
       { "id": "rahmquark", "g": 80 },
       { "id": "vollrahm", "g": 20 },
@@ -1316,35 +2027,59 @@
       { "id": "erdbeeren", "g": 60 },
       { "id": "zitrone", "g": 3 }
     ],
+    "tools": [
+      "Schüssel",
+      "Schwingbesen oder Handmixer",
+      "Hohes Gefäss oder zweite Schüssel",
+      "Gummispachtel oder Löffel",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Dessertglas oder Schälchen"
+    ],
     "steps": [
-      "Rahmquark mit Erythrit und einem Spritzer Zitronensaft glatt rühren.",
-      "Rahm steif schlagen und unter den Quark ziehen.",
-      "Erdbeeren in Stücke schneiden und auf der Crème verteilen."
+      "Quarkbasis: Rahmquark und Erythrit in die Schüssel geben, einen Spritzer Zitronensaft dazupressen (die Zitrone halbieren und über der Schüssel auspressen, Kerne herausfischen). Mit dem Löffel 1 Minute glatt rühren, bis sich das Erythrit aufgelöst hat.",
+      "Rahm schlagen: Vollrahm (gut gekühlt) in das hohe Gefäss giessen und mit dem Schwingbesen oder Handmixer 2–3 Minuten schlagen, bis er steif ist und beim Anheben Spitzen bildet.",
+      "Unterheben: Den Rahm in zwei Portionen mit dem Spachtel vorsichtig unter den Quark ziehen (von unten nach oben heben, nicht kräftig rühren, sonst fällt der Rahm zusammen).",
+      "Erdbeeren: Erdbeeren waschen, den grünen Strunk abschneiden und in 1 cm grosse Stücke schneiden. Crème in ein Glas oder Schälchen füllen und die Erdbeeren darauf verteilen. Sofort essen oder bis zu 2 Stunden kühl stellen."
     ]
   },
   {
     "id": "kokosmakronen",
     "name": "Kokosmakronen mit Schoggiboden",
     "kind": "dessert",
-    "minutes": 30,
+    "minutes": 40,
     "ingredients": [
       { "id": "kokosraspeln", "g": 25 },
       { "id": "eier", "g": 12 },
       { "id": "erythrit", "g": 10 },
       { "id": "schokolade-85", "g": 5 }
     ],
+    "tools": [
+      "Backblech (ca. 30 × 40 cm; ab 5 Portionen zwei Bleche)",
+      "Backpapier",
+      "Schüssel",
+      "Schwingbesen oder Handmixer",
+      "Kleine Tasse",
+      "Zwei Teelöffel",
+      "Kleiner Topf",
+      "Kleine hitzefeste Schüssel (passt auf den Topf)",
+      "Kuchengitter",
+      "Küchenwaage"
+    ],
     "steps": [
-      "Ofen auf 160 Grad vorheizen. Blech mit Backpapier belegen.",
-      "Ei mit Erythrit schaumig schlagen und die Kokosraspeln untermischen. 5 Minuten quellen lassen.",
-      "Mit zwei Teelöffeln kleine Häufchen aufs Blech setzen und 15 bis 18 Minuten goldgelb backen.",
-      "Auskühlen lassen. Schokolade schmelzen und die Unterseite der Makronen eintauchen."
+      "Ofen vorbereiten: Den Backofen auf 160 °C Ober-/Unterhitze vorheizen (Umluft 140 °C), Rost auf die mittlere Rille. Das Blech mit Backpapier belegen.",
+      "Ei abmessen: Das Ei in der Tasse verquirlen. Bei einer Person wird nur ein kleiner Teil gebraucht: die Menge aus der Zutatenliste auf der Küchenwaage abwiegen. Den Rest anderweitig verwenden oder wegwerfen.",
+      "Teig: Das abgewogene Ei mit dem Erythrit in der Schüssel 2–3 Minuten schaumig schlagen, bis die Masse heller und blasig ist. Die Kokosraspeln daruntermischen. 5 Minuten quellen lassen, damit die Raspeln die Flüssigkeit aufnehmen und der Teig zusammenhält.",
+      "Formen: Mit zwei Teelöffeln kleine Häufchen auf das Blech setzen (mit etwas Abstand). Bei 1–2 Portionen sind es wenige Häufchen, bei 3–4 Portionen füllen sie ein Blech; ab 5 Portionen verteilst du sie auf zwei Bleche. Mit nassen Fingern leicht zusammendrücken, damit sie nicht zerfallen.",
+      "Backen: 15–18 Minuten backen. Die Zeit hängt nur von der Grösse der Häufchen ab, nicht von der Menge: mehr Portionen heisst mehr Makronen, nicht längere Backzeit. Zwei Bleche gleichzeitig auf der oberen und der mittleren Rille backen und nach der Hälfte der Zeit tauschen. Sie sind fertig, wenn sie goldgelb sind. Die Ränder werden zuerst braun. Herausnehmen und auf dem Kuchengitter vollständig auskühlen lassen (ca. 15 Minuten).",
+      "Schoggiboden: Etwas Wasser im kleinen Topf erhitzen (nicht kochen). Die Schokolade in die Schüssel geben, auf den Topf setzen (die Schüssel darf das Wasser nicht berühren) und unter Rühren schmelzen lassen. Die Unterseite der Makronen eintauchen, abstreifen und mit der Schokolade nach oben auf Backpapier legen, bis sie fest ist."
     ]
   },
   {
     "id": "zitronen-kaesekuchen",
     "name": "Zitronen-Käsekuchen ohne Boden",
     "kind": "dessert",
-    "minutes": 70,
+    "minutes": 90,
     "ingredients": [
       { "id": "frischkaese", "g": 50 },
       { "id": "rahmquark", "g": 40 },
@@ -1352,11 +2087,25 @@
       { "id": "erythrit", "g": 12 },
       { "id": "zitrone", "g": 10 }
     ],
+    "tools": [
+      "Kleine Springform (ca. 12–15 cm für 1–2 Portionen, ca. 18–20 cm für 3–4 Portionen, ca. 22–24 cm ab 5 Portionen) oder Auflaufförmchen",
+      "Backpapier",
+      "Schüssel",
+      "Schwingbesen oder Gummischaber",
+      "Raffel (feine Seite)",
+      "Tasse",
+      "Gabel",
+      "Küchenwaage",
+      "Zitronenpresse oder Gabel zum Auspressen",
+      "Kochlöffel"
+    ],
     "steps": [
-      "Ofen auf 160 Grad vorheizen. Eine kleine Springform mit Backpapier auslegen.",
-      "Frischkäse, Quark und Erythrit glatt rühren. Abgeriebene Zitronenschale und Saft dazugeben.",
-      "Eier einzeln unterrühren, nur so lange, bis die Masse glatt ist.",
-      "In die Form füllen und 45 bis 50 Minuten backen. Im ausgeschalteten Ofen bei leicht geöffneter Tür auskühlen lassen, dann kühl stellen."
+      "Vorbereiten: Den Backofen auf 160 °C Ober-/Unterhitze vorheizen (Umluft 140 °C), Einschubhöhe mittlere Rille. Den Boden der Form mit Backpapier auslegen (die Form passend zur Portionenzahl wählen, damit die Masse etwa 2–3 cm hoch steht). Frischkäse, Quark und Eier 30 Minuten vorher aus dem Kühlschrank nehmen, dann lassen sich die Zutaten glatter verrühren.",
+      "Zitrone: Die Zitrone heiss waschen und abtrocknen. Mit der feinen Seite der Raffel nur das Gelbe der Schale abreiben (das Weisse darunter ist bitter). Dann die Zitrone halbieren und auspressen.",
+      "Masse rühren: Frischkäse, Quark und Erythrit in der Schüssel mit dem Schwingbesen glatt rühren, bis keine Klümpchen mehr da sind. Zitronenschale und Saft dazugeben und kurz unterrühren.",
+      "Eier: Die Eier in der Tasse mit der Gabel verquirlen und die Menge aus der Zutatenliste auf der Waage abmessen (bei einer Portion ist es nur ein Teil eines Eis). Die Eier unterrühren, nur so lange, bis die Masse glatt ist. Zu langes Rühren bringt Luft hinein, dann hebt sich der Kuchen und reisst später.",
+      "Backen: Die Masse in die Form füllen und glatt streichen. Bei 1–2 Portionen 30–35 Minuten backen, bei 3–4 Portionen in der grösseren Form 40–45 Minuten (ab 5 Portionen 45–55 Minuten). Er ist fertig, wenn der Rand fest und hellgelb ist und die Mitte beim leichten Rütteln noch wackelt. Den Ofen ausschalten, die Tür einen Spalt weit öffnen (einen Kochlöffel zwischen Tür und Ofen klemmen) und den Kuchen 30 Minuten im Ofen auskühlen lassen. So reisst er nicht.",
+      "Kühlen: Den Kuchen aus dem Ofen nehmen, zugedeckt in den Kühlschrank stellen und mindestens 3 Stunden, besser über Nacht, kühlen. Erst dann mit einem Messer am Rand entlangfahren und aus der Form lösen."
     ]
   },
   {
@@ -1373,12 +2122,25 @@
       { "id": "schokolade-85", "g": 5 },
       { "id": "backpulver", "g": 0.5 }
     ],
+    "tools": [
+      "Ofenform (ca. 15 × 15 cm für 1–2 Portionen, ca. 20 × 20 cm für 3–4 Portionen, ca. 20 × 30 cm ab 5 Portionen) oder Cocotte-Förmchen",
+      "Backpapier",
+      "Kleiner Topf",
+      "Zwei Schüsseln",
+      "Schwingbesen oder Handmixer",
+      "Gummispachtel",
+      "Tasse",
+      "Holzstäbchen oder Zahnstocher",
+      "Ofenhandschuh",
+      "Küchenwaage"
+    ],
     "steps": [
-      "Ofen auf 175 Grad vorheizen. Eine kleine Form mit Backpapier auslegen.",
-      "Butter und Schokolade zusammen schmelzen.",
-      "Eier mit Erythrit schaumig rühren, Schokoladenbutter einrühren.",
-      "Gemahlene Mandeln, Kakaopulver und Backpulver mischen und unterrühren.",
-      "In die Form streichen und 18 bis 20 Minuten backen. Der Kern soll noch feucht sein."
+      "Ofen und Form: Den Ofen auf 175 °C Ober-/Unterhitze vorheizen (Umluft 155 °C), Einschub in der mittleren Rille. Die Form (passend zur Portionenzahl, der Teig soll etwa 1,5 cm hoch stehen) mit Backpapier auslegen, damit der Brownie nicht kleben bleibt.",
+      "Schokolade schmelzen: Die Butter und die Schokolade in Stücken in den kleinen Topf geben und auf kleine Hitze (Stufe 2 von 9) unter Rühren schmelzen, bis alles glatt ist. Vom Herd nehmen und 3 Minuten abkühlen lassen.",
+      "Eier schaumig rühren: Das Ei in einer Tasse verquirlen und davon die Menge aus der Zutatenliste auf der Küchenwaage abwiegen (nur ein Teil eines Eis). In eine Schüssel geben, mit dem Erythrit 2 Minuten schaumig rühren, bis die Masse heller wird. Dann die lauwarme Schokoladenbutter dazugiessen und gut verrühren.",
+      "Trockene Zutaten: In der zweiten Schüssel die Mandeln, das Kakaopulver und das Backpulver mischen. Zur Eiermasse geben und mit dem Spachtel nur kurz unterrühren, bis keine trockenen Stellen mehr sichtbar sind.",
+      "Backen: Den Teig in die Form giessen, glatt streichen und bei 1–2 Portionen 12–15 Minuten backen, bei 3–4 Portionen 15–20 Minuten (ab 5 Portionen in der grossen Form 18–22 Minuten), jeweils ab 3 Minuten vor Ende der Zeit prüfen. Fertig ist er, wenn der Rand fest ist, der Kern aber noch leicht feucht. Mit einem Holzstäbchen in die Mitte stechen: Es sollen feuchte Krümel daran hängen, aber kein flüssiger Teig. Mit dem Ofenhandschuh herausnehmen.",
+      "Abkühlen: Den Brownie mindestens 10 Minuten in der Form abkühlen lassen, erst dann herausnehmen und anschneiden. Er wird beim Abkühlen noch fester."
     ]
   },
   {
@@ -1392,28 +2154,52 @@
       { "id": "erythrit", "g": 8 },
       { "id": "heidelbeeren", "g": 40 }
     ],
+    "tools": [
+      "Schüssel",
+      "Schwingbesen oder Löffel",
+      "Gabel",
+      "Kleiner Teller",
+      "Dessertgläser"
+    ],
     "steps": [
-      "Mascarpone, Joghurt und Erythrit glatt rühren.",
-      "Die Hälfte der Heidelbeeren mit einer Gabel zerdrücken und marmoriert unterziehen.",
-      "In Gläser füllen und mit den restlichen Beeren garnieren."
+      "Creme: Die Mascarpone, den Joghurt und das Erythrit in die Schüssel geben. Mit dem Schwingbesen 1–2 Minuten rühren, bis die Masse glatt ist und keine Klümpchen mehr hat.",
+      "Beeren: Die Heidelbeeren kurz waschen und abtropfen lassen. Die Hälfte auf dem Teller mit der Gabel grob zerdrücken. Die andere Hälfte ganz lassen.",
+      "Marmorieren: Die zerdrückten Beeren mit 2–3 Zügen der Gabel unter die Creme ziehen. Nicht ganz mischen, es sollen blaue Streifen bleiben.",
+      "Anrichten: Die Creme in die Gläser füllen und die restlichen ganzen Heidelbeeren darauflegen. Sofort essen oder bis zu 2 Stunden kühl stellen."
     ]
   },
   {
     "id": "mandel-zimt-guetzli",
     "name": "Mandel-Zimt-Guetzli",
     "kind": "dessert",
-    "minutes": 30,
+    "minutes": 40,
     "ingredients": [
       { "id": "mandeln-gemahlen", "g": 25 },
       { "id": "eier", "g": 8 },
       { "id": "erythrit", "g": 12 },
       { "id": "zimt", "g": 1 }
     ],
+    "tools": [
+      "Backblech (ca. 30 × 40 cm; ab 5 Portionen zwei Bleche)",
+      "Backpapier (2 Bögen)",
+      "Schüssel",
+      "Löffel",
+      "Wallholz (Nudelholz)",
+      "Ausstechförmchen (Sterne oder Kreise)",
+      "Gabel oder Schwingbesen",
+      "Kuchengitter oder Teller",
+      "Küchenwaage",
+      "Kleine Tasse",
+      "Bratschaufel",
+      "Messer"
+    ],
     "steps": [
-      "Ofen auf 170 Grad vorheizen. Blech mit Backpapier belegen.",
-      "Gemahlene Mandeln, Erythrit und Zimt mischen. Ei dazugeben und zu einem festen Teig kneten.",
-      "Teig zwischen Backpapier 5 mm dick auswallen und Sterne oder Kreise ausstechen.",
-      "10 bis 12 Minuten hellbraun backen und auf dem Blech auskühlen lassen."
+      "Ofen: Den Ofen auf 170 °C Ober-/Unterhitze vorheizen (Umluft 150 °C), Einschub mittlere Rille. Das Blech mit Backpapier belegen.",
+      "Ei verquirlen: Das Ei in einer kleinen Tasse mit der Gabel verquirlen. Vom Ei braucht es nur den Anteil aus der Zutatenliste: auf der Küchenwaage abwiegen, den Rest nicht verwenden.",
+      "Teig: Gemahlene Mandeln, Erythrit und Zimt in der Schüssel mischen. Das verquirlte Ei dazugeben und mit dem Löffel, dann mit den Händen zu einem festen Teig kneten. Ist er noch bröselig, kurz weiterkneten, bis er zusammenhält.",
+      "Auswallen: Den Teig zwischen zwei Bögen Backpapier legen und mit dem Wallholz etwa 5 mm dick auswallen. Oberes Papier abziehen und Sterne oder Kreise ausstechen. Mit einer Bratschaufel oder dem Messer auf das Blech legen. Teigreste zusammendrücken und nochmals auswallen.",
+      "Backen: 10–12 Minuten backen, bis die Guetzli leicht hellbraun sind. Die Zeit hängt nur von der Dicke ab, nicht von der Menge: mehr Portionen heisst mehr Guetzli. Bei 3–4 Portionen füllt der Teig etwa ein Blech; ab 5 Portionen zwei Bleche auf der oberen und der mittleren Rille backen und nach der Hälfte der Zeit tauschen. Achtung: Sie brennen schnell an, ab Minute 9 im Auge behalten.",
+      "Auskühlen: Guetzli auf dem Blech 10 Minuten auskühlen lassen. Sie sind noch weich, werden aber beim Auskühlen fest."
     ]
   },
   {
@@ -1428,11 +2214,22 @@
       { "id": "kakaopulver", "g": 2 },
       { "id": "erythrit", "g": 8 }
     ],
+    "tools": [
+      "Kleine Schüssel",
+      "Zweite Schüssel",
+      "Schwingbesen oder Handmixer",
+      "Kleines Glas oder Dessertglas",
+      "Teelöffel",
+      "Feines Sieb (zum Bestäuben)",
+      "Tasse",
+      "Espressomaschine oder Mokkakanne"
+    ],
     "steps": [
-      "Espresso kochen und abkühlen lassen.",
-      "Mascarpone mit Erythrit und der Hälfte des Espressos glatt rühren.",
-      "Rahm steif schlagen und unterziehen.",
-      "Restlichen Espresso in ein Glas geben, Crème daraufschichten und mit Kakaopulver bestäuben. 1 Stunde kühl stellen."
+      "Espresso: Den Espresso kochen und in eine Tasse giessen. Er muss ganz abgekühlt sein (ca. 10 Minuten), sonst wird die Crème flüssig.",
+      "Mascarpone-Crème: Mascarpone und Erythrit in die erste Schüssel geben. Die Hälfte des Espressos dazugeben und mit dem Schwingbesen glatt rühren, bis keine Klümpchen mehr da sind.",
+      "Rahm schlagen: Den Rahm in der zweiten Schüssel mit dem Schwingbesen oder Handmixer steif schlagen. Er ist steif, wenn sich beim Hochziehen des Besens Spitzen bilden, die stehen bleiben. Nicht länger, sonst wird er zu Butter. Dann den Rahm mit dem Teelöffel vorsichtig unter die Mascarpone-Masse heben, nicht kräftig rühren.",
+      "Schichten: Den restlichen Espresso ins Glas giessen. Die Crème vorsichtig darauf geben und glatt streichen. Kakaopulver durch das Sieb darüberstäuben.",
+      "Kühlen: Mindestens 1 Stunde im Kühlschrank kalt stellen. Erst dann essen."
     ]
   },
   {
@@ -1447,82 +2244,131 @@
       { "id": "erythrit", "g": 8 },
       { "id": "vollrahm", "g": 20 }
     ],
+    "tools": [
+      "Kleine Schüssel oder Glas",
+      "Schwingbesen oder Gabel",
+      "Hohe Schüssel zum Schlagen",
+      "Handmixer oder Schwingbesen",
+      "Teller oder Folie zum Zudecken",
+      "Löffel"
+    ],
     "steps": [
-      "Mandeldrink, Kakaopulver und Erythrit glatt rühren.",
-      "Chiasamen einrühren, nach 10 Minuten nochmals umrühren.",
-      "Zugedeckt mindestens 2 Stunden oder über Nacht kühl stellen.",
-      "Rahm steif schlagen und auf den Pudding geben."
+      "Schoggi-Milch: Kakaopulver und Erythrit in die Schüssel geben, zuerst nur einen kleinen Schluck vom Mandeldrink dazugiessen und zu einer glatten Paste rühren (so gibt es keine Kakaoklümpchen). Dann den restlichen Mandeldrink dazugiessen und glatt rühren.",
+      "Chia einrühren: Die Chiasamen dazugeben und 1 Minute kräftig rühren, damit sie sich verteilen.",
+      "Quellen lassen: 10 Minuten stehen lassen, dann nochmals gut umrühren. So klumpen die Chiasamen nicht zusammen.",
+      "Kühlen: Zugedeckt mindestens 2 Stunden oder über Nacht in den Kühlschrank stellen. Der Pudding ist fertig, wenn er dick ist und sich mit dem Löffel essen lässt.",
+      "Rahm: Den kalten Rahm in die hohe Schüssel giessen und mit dem Handmixer 2–3 Minuten schlagen, bis er steif ist und die Spitzen stehen bleiben. Auf den Pudding geben."
     ]
   },
   {
     "id": "baumnuesse-schoggi",
     "name": "Baumnüsse mit dunkler Schoggi",
     "kind": "snack",
-    "minutes": 1,
+    "minutes": 2,
     "ingredients": [
       { "id": "baumnuesse", "g": 20 },
       { "id": "schokolade-85", "g": 10 }
     ],
+    "tools": [
+      "Schälchen",
+      "Messer oder Hände zum Brechen der Schokolade"
+    ],
     "steps": [
-      "Baumnüsse und Schokolade in ein Schälchen geben."
+      "Schokolade vorbereiten: Die Schokolade in kleine Stücke brechen, so wird sie langsamer gegessen und hält länger.",
+      "Anrichten: Die Baumnüsse in das Schälchen geben und die Schokoladenstücke dazulegen.",
+      "Geniessen: Abwechslungsweise eine Baumnuss und ein Stück Schokolade essen. Die Schokolade langsam im Mund schmelzen lassen."
     ]
   },
   {
     "id": "kaesewuerfel-oliven",
     "name": "Gruyère-Würfel mit Oliven",
     "kind": "snack",
-    "minutes": 3,
+    "minutes": 5,
     "ingredients": [
       { "id": "gruyere", "g": 40 },
       { "id": "oliven", "g": 20 }
     ],
+    "tools": [
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Kleiner Teller",
+      "Zahnstocher (nach Wunsch)",
+      "Sieb",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Käse in Würfel schneiden und mit den Oliven anrichten."
+      "Käse schneiden: Den Gruyère in 1 cm grosse Würfel schneiden. Dazu zuerst Scheiben von 1 cm Dicke schneiden, diese dann in Streifen und die Streifen in Würfel.",
+      "Oliven: Die schwarzen Oliven in einem Sieb abtropfen lassen und mit Küchenpapier leicht abtupfen.",
+      "Anrichten: Käsewürfel und Oliven auf einem kleinen Teller anrichten. Nach Wunsch jeweils einen Käsewürfel und eine Olive auf einen Zahnstocher stecken."
     ]
   },
   {
     "id": "gurke-frischkaese",
     "name": "Gurkenschiffli mit Frischkäse",
     "kind": "snack",
-    "minutes": 5,
+    "minutes": 10,
     "ingredients": [
       { "id": "gurke", "g": 150 },
       { "id": "frischkaese", "g": 40 },
       { "id": "schnittlauch", "g": 3 }
     ],
+    "tools": [
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Kleiner Löffel",
+      "Kleine Schüssel"
+    ],
     "steps": [
-      "Gurke längs halbieren und die Kerne mit einem Löffel herauskratzen.",
-      "Frischkäse mit gehacktem Schnittlauch, Salz und Pfeffer verrühren und in die Gurke füllen."
+      "Gurke vorbereiten: Gurke waschen, Enden abschneiden und der Länge nach halbieren. Die Kerne mit einem kleinen Löffel herauskratzen, sodass zwei Mulden (Schiffli) entstehen.",
+      "Füllung: Schnittlauch in feine Röllchen schneiden. Frischkäse, Schnittlauch, eine Prise Salz und Pfeffer in der Schüssel gut verrühren. Mit Salz und Pfeffer abschmecken.",
+      "Füllen: Die Creme mit dem Löffel in die Gurkenmulden füllen und glatt streichen. Nach Wunsch in Stücke schneiden. Sofort essen."
     ]
   },
   {
     "id": "mozzarella-rohschinken",
     "name": "Mozzarella im Rohschinken",
     "kind": "snack",
-    "minutes": 3,
+    "minutes": 5,
     "ingredients": [
       { "id": "mozzarella", "g": 60 },
       { "id": "rohschinken", "g": 20 }
     ],
+    "tools": [
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Teller",
+      "Küchenpapier"
+    ],
     "steps": [
-      "Mozzarella in Stücke schneiden, mit Rohschinken umwickeln und pfeffern."
+      "Vorbereiten: Mozzarella aus der Verpackung nehmen, das Wasser abgiessen und mit Küchenpapier trockentupfen. Dann in mundgerechte Stücke schneiden (ca. 3 cm). Den Rohschinken in Streifen teilen, passend zu den Stücken.",
+      "Wickeln: Jedes Mozzarellastück mit einem Rohschinkenstreifen umwickeln. Auf einen Teller legen und mit frisch gemahlenem Pfeffer würzen. Sofort essen oder im Kühlschrank bis zum Essen aufbewahren."
     ]
   },
   {
     "id": "gefuellte-eier",
     "name": "Gefüllte Eier",
     "kind": "snack",
-    "minutes": 15,
+    "minutes": 20,
     "ingredients": [
       { "id": "eier", "g": 110 },
       { "id": "mayonnaise", "g": 10 },
       { "id": "senf", "g": 3 },
       { "id": "paprika", "g": 0.5 }
     ],
+    "tools": [
+      "Kleiner Topf",
+      "Kleine Schüssel",
+      "Schneidebrett",
+      "Scharfes Messer",
+      "Kleiner Löffel",
+      "Gabel",
+      "Teller"
+    ],
     "steps": [
-      "Eier 10 Minuten hart kochen, abschrecken und schälen.",
-      "Längs halbieren, Eigelb herauslösen und mit Mayonnaise und Senf glatt rühren. Salzen.",
-      "Masse in die Eiweisshälften füllen und mit Paprika bestäuben."
+      "Eier kochen: Im Topf Wasser auf hoher Hitze (Stufe 7–8 von 9) zum Kochen bringen. Die Eier mit einem Löffel vorsichtig hineingleiten lassen, Hitze auf mittel (Stufe 5 von 9) stellen und 10 Minuten kochen.",
+      "Abschrecken und schälen: Die Eier 5 Minuten unter kaltem Wasser abschrecken. Die Schale rundum anklopfen und abziehen.",
+      "Füllung: Die Eier der Länge nach halbieren und das Eigelb mit dem kleinen Löffel herauslösen. Die Eiweisshälften auf einen Teller legen. Das Eigelb in der Schüssel mit der Gabel zerdrücken, Mayonnaise und Senf dazugeben und glatt rühren. Mit einer Prise Salz abschmecken.",
+      "Füllen: Die Masse mit dem Löffel in die Eiweisshälften füllen und mit etwas Paprika bestäuben. Bis zum Servieren kühl stellen."
     ]
   },
   {
@@ -1535,24 +2381,38 @@
       { "id": "frischkaese", "g": 20 },
       { "id": "radieschen", "g": 50 }
     ],
+    "tools": [
+      "Schneidebrett",
+      "Kleines Messer",
+      "Teller"
+    ],
     "steps": [
-      "Salamischeiben mit Frischkäse bestreichen und aufrollen.",
-      "Radieschen halbieren und dazu servieren."
+      "Radieschen vorbereiten: Die Radieschen waschen, Wurzel und Blattansatz abschneiden und der Länge nach halbieren.",
+      "Salami bestreichen: Die Salamischeiben einzeln flach auf das Brett legen. Den Frischkäse mit dem Messer dünn auf jede Scheibe streichen, bis etwa 1 cm zum Rand.",
+      "Aufrollen: Jede Scheibe von einer Seite her eng aufrollen. Mit der Nahtstelle nach unten auf den Teller legen, damit sie nicht aufgehen.",
+      "Anrichten: Die Radieschenhälften daneben legen. Sofort essen oder bis zum Essen kühl stellen."
     ]
   },
   {
     "id": "paprika-mandeln",
     "name": "Geröstete Paprika-Mandeln",
     "kind": "snack",
-    "minutes": 10,
+    "minutes": 12,
     "ingredients": [
       { "id": "mandeln", "g": 30 },
       { "id": "olivenoel", "g": 2 },
       { "id": "paprika", "g": 1 }
     ],
+    "tools": [
+      "Kleine Bratpfanne (ca. 20 cm)",
+      "Kochlöffel oder Bratschaufel",
+      "Schüssel",
+      "Teller"
+    ],
     "steps": [
-      "Mandeln in einer trockenen Pfanne unter Rühren 5 Minuten rösten.",
-      "Vom Herd nehmen, mit Öl, Paprika und einer Prise Salz mischen und auskühlen lassen."
+      "Mandeln rösten: Die Mandeln in die trockene Pfanne geben, ohne Fett. Auf mittlerer Hitze (Stufe 5 von 9) 5 Minuten unter ständigem Rühren rösten. Sie sind fertig, wenn sie goldbraun sind und nussig duften. Nicht weggehen, sie verbrennen schnell.",
+      "Würzen: Die Pfanne vom Herd nehmen und die Mandeln sofort in die Schüssel geben. Olivenöl, Paprika und eine Prise Salz zugeben und kräftig mischen, bis alle Mandeln gleichmässig rot überzogen sind.",
+      "Auskühlen: Die Mandeln auf einem Teller ausbreiten und 5 Minuten auskühlen lassen. So werden sie knusprig."
     ]
   }
 ]
