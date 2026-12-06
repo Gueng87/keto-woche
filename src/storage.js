@@ -26,7 +26,7 @@ function validPersons(p) {
 }
 
 function validDayInput(d) {
-  return isObj(d) && isIso(d.date) && DAY_TYPES.includes(d.type) && validPersons(d.persons) && typeof d.takeaway === "boolean";
+  return isObj(d) && isIso(d.date) && DAY_TYPES.includes(d.type) && validPersons(d.persons) && typeof d.takeaway === "boolean" && (d.out === undefined || typeof d.out === "boolean");
 }
 
 function validPlan(p) {

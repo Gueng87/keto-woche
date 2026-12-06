@@ -33,7 +33,8 @@ export function startDays(days, todayIso, persons) {
   return days && days.length && days[0].date >= todayIso ? days : freshDays(todayIso, persons);
 }
 
-// Neue Woche ab startIso: nur Tagesart und Mitnehmen vom gleichen Wochentag der letzten Eingabe übernehmen.
+// Neue Woche ab startIso: nur Tagesart und Mitnehmen vom gleichen Wochentag der letzten Eingabe übernehmen
+// (Abend auswärts nicht: Ausgehen ist kein Wochenmuster).
 // Die Personen kommen immer aus den Standard-Personen (bei Spätdienst Abend minus 1).
 // Nach einem Nachtdienst isst er mittags mit: Mittag + 1 am Folgetag (Tag 0 auch bei nightBefore).
 export function carryOverDays(prevDays, startIso, persons, nightBefore = false) {
@@ -71,11 +72,12 @@ export function nightBeforeOf(plan, firstIso) {
 }
 
 // Startdatum ändern: 7 neue Daten, jeder Wochentag behält seine Einstellungen.
+// Abend auswärts gilt für ein Datum, nicht für einen Wochentag: es bleibt nur an einem unveränderten Datum.
 export function shiftStart(days, startIso) {
   return days.map((_, i) => {
     const date = addDays(startIso, i);
     const old = days.find((x) => weekday(x.date) === weekday(date)) ?? days[i];
-    return { date, type: old.type, persons: { ...old.persons }, takeaway: old.takeaway };
+    return { date, type: old.type, persons: { ...old.persons }, takeaway: old.takeaway, out: days.some((x) => x.date === date && x.out) };
   });
 }
 

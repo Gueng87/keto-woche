@@ -11,6 +11,7 @@ export const LOAD_FAILED = "Die Rezepte konnten nicht geladen werden. Bitte mit 
 export const DATA_BROKEN = "Die Daten der App sind beschädigt.";
 export const PLAN_LOST = "Der gespeicherte Plan liess sich nicht laden. Plane die Woche bitte neu.";
 export const NO_OTHER = "Keine andere Idee gefunden.";
+export const NO_FITTING_RECIPE = "Kein passendes Rezept gefunden.";
 export const EMPTY_HINT = "Kein passendes Rezept. Unter Einstellungen kannst du ‹mag ich nicht› zurücksetzen.";
 
 export function el(tag, props = {}, ...children) {
@@ -76,6 +77,7 @@ export function renderDayForm(days, handlers, today, nightBefore = false) {
     if (day.type === "spaet" || day.type === "nacht") {
       card.append(el("button", { type: "button", class: "schalter", "aria-pressed": String(day.takeaway), onclick: () => handlers.onTakeaway(i, !day.takeaway) }, "Portion für die Pause mitkochen"));
     }
+    if (handlers.onOut) card.append(el("button", { type: "button", class: "schalter", "aria-pressed": String(!!day.out), onclick: () => handlers.onOut(i, !day.out) }, "Abend auswärts"));
     form.append(card);
   });
   form.append(el("button", { type: "button", class: "haupt", onclick: () => handlers.onPlan() }, "Woche planen"));
@@ -145,6 +147,12 @@ function mealRow(day, meal, recipesById, handlers) {
     if (recipe && !meal.placeholder) row.append(el("button", { type: "button", class: "name", onclick: () => handlers.onOpen(recipe, meal, day) }, recipe.name));
     return row;
   }
+  if (meal.out) {
+    row.append(el("div", { class: "platz" }, "Abend: auswärts"));
+    if (handlers.note && handlers.note.date === day.date && handlers.note.slot === "abend") row.append(el("p", { class: "leer" }, NO_FITTING_RECIPE));
+    if (handlers.onOut) row.append(el("div", { class: "reihe" }, el("button", { type: "button", onclick: () => handlers.onOut(day.date, false) }, "Doch zu Hause")));
+    return row;
+  }
   row.append(el("div", { class: "platz" }, label));
   if (meal.empty || !recipe) {
     row.append(el("p", { class: "leer" }, meal.persons > 0 ? EMPTY_HINT : "Niemand isst mit."));
@@ -171,6 +179,7 @@ function mealRow(day, meal, recipesById, handlers) {
       el("button", { type: "button", onclick: () => handlers.onOther(day.date, meal.slot) }, "Anderes"),
       el("button", { type: "button", onclick: () => handlers.onDislike(day.date, meal.slot, meal.recipeId) }, "mag ich nicht"),
     ));
+    if (meal.slot === "abend" && handlers.onOut) row.append(el("div", { class: "reihe" }, el("button", { type: "button", onclick: () => handlers.onOut(day.date, true) }, "Wir gehen aus")));
   }
   return row;
 }

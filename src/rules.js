@@ -4,6 +4,7 @@ export const DAY_KCAL = 1700;
 export const DAY_CARBS = 50;
 export const CARB_CATCHUP_MAX = 15;
 export const PAUSE_PLACEHOLDER = { kcal: 600, carbs: 10 };
+export const EAT_OUT = { kcal: 900, carbs: 25 }; // Richtwert für einen Abend auswärts (keto-tauglich bestellt)
 export const MAX_MINUTES_WORKDAY = 40;
 export const MAX_MINUTES_QUICK = 25; // nur das Abendessen am Mitteldienst
 export const DAY_TYPES = ["frei", "frueh", "mittel", "spaet", "nacht"];

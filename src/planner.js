@@ -19,6 +19,7 @@ export function defaultDays(startIso) {
     type: "frei",
     persons: { ...DEFAULT_PERSONS },
     takeaway: true,
+    out: false,
   }));
 }
 
@@ -59,6 +60,8 @@ export function prepare(ctx, firstDate) {
 }
 
 const emptyMeal = (slot, persons) => ({ slot, recipeId: null, factor: 1, persons, counts: false, empty: true });
+// Abend auswärts: kein Rezept; zählt für den Nutzer nur, wenn er am Abend mitisst (nicht am Spätdienst).
+export const outMeal = (persons, type) => ({ slot: "abend", recipeId: null, out: true, persons, counts: type !== "spaet", factor: 1 });
 export const placeholderPause = () => ({ slot: "pause", recipeId: null, factor: 1, persons: 1, counts: true, placeholder: true });
 const recipeMeal = (slot, recipeId, persons, counts) => ({ slot, recipeId, factor: 1, persons, counts });
 const isActive = (m) => m.counts && !m.empty;
@@ -134,7 +137,7 @@ function choose(list, env, carb) {
 }
 
 // Wählt ein Hauptgericht für mittag oder abend.
-function pickMain(env, meals, { slot, maxMinutes, takeawayOnly = false, times = 1, counts, target, exclude }) {
+export function pickMain(env, meals, { slot, maxMinutes, takeawayOnly = false, times = 1, counts, target, exclude }) {
   const load = dayLoad(meals, env);
   const list = candidates(env, {
     kind: "hauptgericht", slot, maxMinutes, takeawayOnly, exclude,
@@ -156,7 +159,7 @@ function dessertDays(days, rng) {
   const chosen = new Set();
   const pool = [];
   days.forEach((d, i) => {
-    if (d.type === "spaet" || d.type === "nacht" || !(d.persons.abend > 0)) return;
+    if (d.out || d.type === "spaet" || d.type === "nacht" || !(d.persons.abend > 0)) return;
     if (d.type === "frei" && isWeekend(d.date)) chosen.add(i);
     else pool.push(i);
   });
@@ -218,14 +221,18 @@ function planDay(input, env, week, prevCarbs, withDessert, afterNight) {
   // Nacht mit Mitnehmen: erst ein mitnehmbares Abendessen; gibt es keines, ein normales mit gekaufter Pause.
   let dinner = null;
   let takeawayDinner = false;
-  if (fromDinner) {
+  if (input.out && persons.abend > 0) {
+    dinner = outMeal(persons.abend, type);
+    meals.push(dinner);
+    if (fromDinner) meals.push(buy());
+  } else if (fromDinner) {
     dinner = addMain("abend", true, { takeawayOnly: true, times: 2 }, true);
     takeawayDinner = !!dinner;
     if (!dinner) dinner = addMain("abend", true);
   } else {
     dinner = addMain("abend", type !== "spaet");
   }
-  if (fromDinner) {
+  if (fromDinner && !dinner?.out) {
     meals.push(takeawayDinner ? { ...recipeMeal("pause", dinner.id, 1, true), fromDinner: true } : buy());
   }
 
@@ -235,7 +242,7 @@ function planDay(input, env, week, prevCarbs, withDessert, afterNight) {
     week.extras.add(r.id);
     meals.push(recipeMeal(kind, r.id, n, true));
   };
-  if (withDessert && dinner) extra("dessert", persons.abend);
+  if (withDessert && dinner && !dinner.out) extra("dessert", persons.abend);
   if (weekendFree) extra("snack", 1);
 
   return { date, type, meals: applyFactors(meals.sort(bySlot), env.nutr) };
@@ -261,7 +268,7 @@ export function planWeek(days, ctx) {
 
 // ---- Tauschen ----
 
-const copyPlan = (plan) => ({ ...plan, days: plan.days.map((d) => ({ ...d, meals: d.meals.map((m) => ({ ...m })) })) });
+export const copyPlan = (plan) => ({ ...plan, days: plan.days.map((d) => ({ ...d, meals: d.meals.map((m) => ({ ...m })) })) });
 
 // Neues Rezept für einen Platz; beim Mitnehmen-Mittag (Spät) oder -Abend (Nacht) folgt die Pause.
 // Ohne passende Alternative (oder bei leerem Platz/Platzhalter) bleibt der Plan, wie er ist.

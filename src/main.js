@@ -2,6 +2,7 @@
 import { validateIngredients, validateRecipes, validatePauseProducts } from "./model.js";
 import { loadState, saveState } from "./storage.js";
 import { planWeek, swapMeal, suggestSnacks } from "./planner.js";
+import { setEveningOut } from "./evening-out.js";
 import { shoppingList } from "./shopping.js";
 import { numbersFor, nutritionIndex } from "./nutrition.js";
 import { todayIso } from "./dates.js";
@@ -133,6 +134,7 @@ async function start() {
         onType: (i, type) => { formDays = setDayTypeAt(formDays, i, type); state.days = formDays; persist(); render(); },
         onPersons: (i, slot, delta) => change(i, (d) => ({ ...d, persons: stepPersons(d.persons, slot, delta) })),
         onTakeaway: (i, value) => change(i, (d) => ({ ...d, takeaway: value })),
+        onOut: (i, value) => change(i, (d) => ({ ...d, out: value })),
         onPlan: safe(() => {
           const plan = planWeek(formDays, { ...ctx(), nightBefore: nightBefore() });
           state.days = formDays;
@@ -197,6 +199,16 @@ async function start() {
         state.plan = dislikeSlot(old, date, slot, ctx());
         remember(old, state.plan);
         note = null;
+        persist();
+        render();
+      }),
+      onOut: safe((date, out) => {
+        const old = state.plan;
+        const takeaway = state.days?.find((d) => d.date === date)?.takeaway === true;
+        state.plan = setEveningOut(old, date, out, { ...ctx(), takeaway });
+        remember(old, state.plan);
+        // Ohne passendes Rezept bleibt der Abend auswärts: Hinweis.
+        note = !out && state.plan.days.find((d) => d.date === date)?.meals.some((m) => m.slot === "abend" && m.out) ? { date, slot: "abend" } : null;
         persist();
         render();
       }),

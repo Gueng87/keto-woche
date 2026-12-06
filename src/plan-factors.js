@@ -1,6 +1,6 @@
 // Portionsfaktoren und Tageswerte eines Plantags (nur die Portion des Nutzers).
 import {
-  DAY_KCAL, DAY_CARBS, CARB_CATCHUP_MAX, PAUSE_PLACEHOLDER, FACTOR_MIN, FACTOR_MAX, FACTOR_STEP, LUNCH_SHARE,
+  DAY_KCAL, DAY_CARBS, CARB_CATCHUP_MAX, PAUSE_PLACEHOLDER, EAT_OUT, FACTOR_MIN, FACTOR_MAX, FACTOR_STEP, LUNCH_SHARE,
 } from "./rules.js";
 
 // Tagesziel für Kohlenhydrate nach einem Vortag mit prevCarbs Gramm.
@@ -22,10 +22,11 @@ export function pauseSource(m) {
   return null;
 }
 
-const isVariable = (m) => m.slot === "mittag" || m.slot === "abend" || pauseSource(m) !== null;
+const isVariable = (m) => !m.out && (m.slot === "mittag" || m.slot === "abend" || pauseSource(m) !== null);
 
 // Nährwerte einer Mahlzeit in der Grundportion (Faktor 1). nutr: Map recipeId → { kcal, carbs, ... }
 export function baseValues(m, nutr) {
+  if (m.out) return EAT_OUT;
   if (m.placeholder) return PAUSE_PLACEHOLDER;
   if (m.basket) {
     // Korb-Pause: Summe der Produkte; unbekannte IDs zählen 0. Ohne fromLunch/fromDinner ist sie fest (Faktor 1).
@@ -41,7 +42,7 @@ export function baseValues(m, nutr) {
 }
 
 // Gibt die Mahlzeiten mit neu berechneten Faktoren zurück (neue Objekte, Eingabe unverändert).
-// Frühstück, Platzhalter, Dessert und Snack zählen mit Faktor 1; den Rest teilen sich Mittag und Abend
+// Frühstück, Platzhalter, Abend auswärts, Dessert und Snack zählen mit Faktor 1; den Rest teilen sich Mittag und Abend
 // (LUNCH_SHARE) bzw. bei Spätdienst Mittag und Pause je zur Hälfte. Bei Nachtdienst mit Pause vom Abend
 // bekommt das Mittagessen ein Drittel; Abend und Pause haben denselben Faktor. Was nicht zählt, hat Faktor 1.
 export function applyFactors(meals, nutr) {
@@ -50,7 +51,7 @@ export function applyFactors(meals, nutr) {
   for (const m of active) if (!isVariable(m)) budget -= baseValues(m, nutr).kcal;
 
   const lunch = active.find((m) => m.slot === "mittag");
-  const dinner = active.find((m) => m.slot === "abend");
+  const dinner = active.find((m) => m.slot === "abend" && !m.out);
   const pause = active.find((m) => pauseSource(m) === "mittag");
   const dinnerPause = dinner && active.find((m) => pauseSource(m) === "abend");
   const factors = new Map();
